@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-11-28T09:29:38.033Z",
-  "completedDay": "2026-11-28",
+  "startedAt": "2026-11-29T13:15:11.004Z",
+  "completedDay": "2026-11-29",
   "organizations": [
     {
       "id": "ice-house",
@@ -81,8 +81,8 @@
           "end": "2026-11-29",
           "sourceUrl": "https://portervillebarntheater.com/barnwiki/ride-the-cyclone-2026/",
           "evidence": [
-            "Run Dates: November 13, 14, 20, 21, 27, 28 ( Friday &#038; Saturday Evenings @7pm ) November 15, 22, 29 ( Sunday Matinees @2pm )",
-            "Ride the Cyclone (2026) &#8211; Porterville Barn Theater"
+            "Ride the Cyclone (2026)",
+            "Run Dates: November 13, 14, 20, 21, 27, 28 ( Friday &#038; Saturday Evenings @7pm ) November 15, 22, 29 ( Sunday Matinees @2pm )"
           ]
         }
       ],
@@ -164,41 +164,37 @@
         "https://www.gcplayers.com/see-a-show",
         "https://www.gcplayers.com/seasonlineup27",
         "https://www.gcplayers.com/gcp-audition-calendar",
+        "https://www.gcplayers.com/rr-auditions",
         "https://gcplayers.simpletix.com/",
         "https://rogerrockas.com/wp-content/plugins/events-manager/includes/css/events_manager.css?ver=5.99912",
         "https://rogerrockas.com/wp-content/plugins/events-manager-pro/includes/css/events-manager-pro.css?ver=2.7",
         "https://rogerrockas.com/shows/categories/roger-rockas/",
         "https://rogerrockas.com/dinner-shows/seating-map/"
       ],
-      "failures": [
-        {
-          "url": "https://www.gcplayers.com/rr-auditions",
-          "error": "page too large"
-        }
-      ],
+      "failures": [],
       "candidates": [
-        {
-          "title": "Shrek the Musical",
-          "kind": "performance",
-          "venue": "Roger Rocka's Dinner Theater",
-          "start": "2026-11-20",
-          "end": "2027-01-17",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "Nov 20 to Jan 17 Shrek the Musical Fri, Nov 20, 2026 8:00 PM Sun, Jan 17, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
-            "Shrek the Musical will be playing November 20, 2026 - January 17, 2027 at Roger Rocka’s Dinner Theater."
-          ]
-        },
         {
           "title": "Little Women: A Victorian Christmas",
           "kind": "performance",
           "venue": "2nd Space Theatre",
-          "start": "2026-11-05",
+          "start": "2026-11-29",
           "end": "2026-12-20",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
             "Nov 5 to Dec 20 Little Women: A Victorian Christmas Thu, Nov 5, 2026 7:30 PM Sun, Dec 20, 2026 4:00 PM 2nd Space Theatre (map)",
             "Little Women: A Victorian Christmas Card will be playing November 5 - December 20 at 2nd Space Theatre."
+          ]
+        },
+        {
+          "title": "Shrek the Musical",
+          "kind": "performance",
+          "venue": "Roger Rocka's Dinner Theater",
+          "start": "2026-11-29",
+          "end": "2027-01-17",
+          "sourceUrl": "https://www.gcplayers.com/see-a-show",
+          "evidence": [
+            "Nov 20 to Jan 17 Shrek the Musical Fri, Nov 20, 2026 8:00 PM Sun, Jan 17, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
+            "Shrek the Musical will be playing November 20, 2026 - January 17, 2027 at Roger Rocka’s Dinner Theater."
           ]
         },
         {
@@ -286,7 +282,7 @@
           ]
         },
         {
-          "title": "Disney's The Little Mermaid",
+          "title": "Disney’s The Little Mermaid",
           "kind": "performance",
           "venue": "Roger Rocka's Dinner Theater",
           "start": "2027-07-23",
@@ -322,7 +318,7 @@
           ]
         },
         {
-          "title": "It's a Wonderful Life: A Live Radio Play",
+          "title": "It’s a Wonderful Life: A Live Radio Play",
           "kind": "performance",
           "venue": "2nd Space Theatre",
           "start": "2027-11-04",
@@ -353,7 +349,7 @@
           "end": "2026-12-12",
           "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
           "evidence": [
-            "Dec 12 OPEN AUDITIONS - Private Lives & Ripcord Saturday, December 12, 2026 10:00 AM 12:00 PM 2nd Space Theatre (map)",
+            "OPEN AUDITIONS - Private Lives & Ripcord Saturday, December 12, 2026 10:00 AM 12:00 PM 2nd Space Theatre (map)",
             "Auditions for Private Lives and Ripcord will be held on December 12, 2026 at 2nd Space Theatre at 10AM."
           ]
         },
@@ -365,7 +361,7 @@
           "end": "2027-01-09",
           "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
           "evidence": [
-            "Jan 9 OPEN AUDITIONS - Little Shop of Horrors & Clue Saturday, January 9, 2027 10:00 AM 1:00 PM Roger Rocka's Dinner Theater (map)",
+            "OPEN AUDITIONS - Little Shop of Horrors & Clue Saturday, January 9, 2027 10:00 AM 1:00 PM Roger Rocka's Dinner Theater (map)",
             "Auditions for Little Shop of Horrors and Clue will be held on January 9, 2027 at Roger Rocka’s Dinner Theater at 10AM."
           ]
         },
@@ -377,16 +373,11 @@
           "end": "2027-01-30",
           "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
           "evidence": [
-            "Jan 30 OPEN AUDITIONS - Junior Company Saturday, January 30, 2027 9:00 AM 11:00 AM Roger Rocka's Dinner Theater (map)"
+            "OPEN AUDITIONS - Junior Company Saturday, January 30, 2027 9:00 AM 11:00 AM Roger Rocka's Dinner Theater (map)"
           ]
         }
       ],
       "changes": [
-        {
-          "title": "Shrek the Musical",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
         {
           "title": "Sherlock Holmes and the Adventure of the Fallen Soufflé",
           "action": "retained",
@@ -398,7 +389,7 @@
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
         {
-          "title": "Little Shop of Horrors",
+          "title": "Ripcord",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
@@ -413,7 +404,7 @@
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
         {
-          "title": "Disney's The Little Mermaid",
+          "title": "Disney’s The Little Mermaid",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
@@ -428,19 +419,14 @@
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
         {
-          "title": "It's a Wonderful Life: A Live Radio Play",
+          "title": "It’s a Wonderful Life: A Live Radio Play",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
         {
           "title": "OPEN AUDITIONS - Private Lives & Ripcord",
-          "action": "updated",
-          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar"
-        },
-        {
-          "title": "OPEN AUDITIONS - Little Shop of Horrors & Clue",
-          "action": "updated",
-          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar"
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         }
       ]
     },
@@ -708,5 +694,5 @@
   "socialStatus": "Not checked: official social API access is not configured.",
   "posterStatus": "Existing posters preserved; new artwork needs separate verification.",
   "expirations": [],
-  "completedAt": "2026-11-28T09:30:37.118Z"
+  "completedAt": "2026-11-29T13:16:14.024Z"
 }
