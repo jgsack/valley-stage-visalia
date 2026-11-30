@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "November 29, 2026",
+  "checkedAt": "November 30, 2026",
   "verifiedAt": "November 28, 2026",
-  "reviewedAt": "November 29, 2026",
-  "reviewSummary": "Last updated: November 29, 2026",
+  "reviewedAt": "November 30, 2026",
+  "reviewSummary": "Last updated: November 30, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -289,22 +289,6 @@
       "status": "soon",
       "sourceUrl": "https://www.selmaartscenter.com/season-2026",
       "detailsUrl": "https://www.selmaartscenter.com/season-2026"
-    },
-    {
-      "id": "ride-the-cyclone-porterville",
-      "title": "Ride the Cyclone",
-      "theater": "Porterville Barn Theater",
-      "city": "Porterville",
-      "distance": 31,
-      "run": "November 13–29",
-      "next": "Sun, Nov 29 · 2:00 PM",
-      "performanceCount": "9 performances",
-      "description": "Six teenagers from a Canadian chamber choir awaken in limbo after a roller-coaster accident and compete for one chance to return to life.",
-      "status": "now",
-      "sourceUrl": "https://portervillebarntheater.com/barnwiki/ride-the-cyclone-2026/",
-      "detailsUrl": "https://portervillebarntheater.com/barnwiki/ride-the-cyclone-2026/",
-      "image": "/posters/porterville-ride-the-cyclone.png",
-      "imageMode": "contain"
     },
     {
       "id": "christmas-double-feature-kings-players",
