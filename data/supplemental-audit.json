@@ -2,6 +2,15 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2026-12-01",
+      "result": "Added Selma Shrek JR February 18–28, Frozen March 26–April 17 and Come From Away May 28–June 19, 2027 from fully opened MTI primary licensor lists. No times/artwork inferred. Advanced GCP Little Women/Shrek to December 3 at7:30PM and Kings to December 3 at7PM. Barn Ride the Cyclone expired after November29. COS Carol retained as now playing tonight at7PM.",
+      "evidence": ["https://www.mtishows.com/productions-map.php?show_id=1461", "https://www.mtishows.com/productions-map.php?node_id=19244147&t=1776616922", "https://www.mtishows.com/productions-map.php?node_id=19615692&t=1776538810", "https://app.arts-people.com/?show=359440"],
+      "verification": "Full MTI rows explicitly identify Selma Arts Center, Selma CA, with all three exact runs. Embedded licensor data identifies City of Selma Recreation/Community Services Dept and 1935 High Street. Publication rests on full primary records, not search snippets. Remaining indexed season and placement-audition leads withheld.",
+      "schools": "All40 district/four-school calendar months December2026–July2027 returned200, no new theatrical show/acting call. COS377407 remains generic dance-class recital without a proper title; withheld. TCOE summer Singin' in the Rain remains undated; Ludus403.",
+      "access": "Direct IceHouse3, Encore3, Kings homepage, Selma5, ATG3 and CenterStage4 website feeds403; accessible official alternatives checked. Social discovery incomplete due to temporary blocks, fetch failures and cache misses. Barn linked Sound of Music form401, no dates verified.",
+      "ticketNuance": "Encore378197 retains six December4–13 times but its current raw heading says Spellbound Preshow: All Shows with Snowfall/Springtime casts, not Lion/Witch title. Retained the previously verified production without asserting current independent title corroboration."
+    },
+    {
       "checkedAt": "2026-11-29",
       "schools": "All 40 district and school calendar months through June 2027 returnedHTTP200 without retries; existing schedules unchanged. COS Carol December 1 at 7 PM confirmed; TCOE summer Singin' in the Rain remains undated and Ludus403. COS ticket377407 newly lists a December 12 dance-class recital at 1/7 PM under a generic COS Theatre heading; withheld without a proper official production title, not treated as a missing play. School/COS/TCOE social retrieval remains incomplete.",
       "discoveryFollowup": "https://app.arts-people.com/?show=377407; Kings homepage explicitly links https://www.instagram.com/hanfordkingsplayers/ (cache miss today).",
