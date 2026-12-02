@@ -2,6 +2,13 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2026-12-02",
+      "result": "Expired COS A Christmas Carol after December 1. No new verified shows, auditions, schedule changes or eligible artwork. The 57 retained listings remain plausible and unchanged; Selma's three newly added runs are reconfirmed by full MTI primary records. Kings December 3–6 are all sold out, not canceled.",
+      "schoolAccess": "All40 district/four-school calendar month URLs December2026–July2027, all4 school homepages and the district venue page returnedHTTP403. Rendered VAPA/Redwood/El Diamante alternatives were inaccessible. Retained previously verified school dates without claiming today's reconfirmation. This is an access regression, not evidence of no new announcements.",
+      "access": "All24 southern URLs and four CenterStage website feeds200. Selma5/directATG3/TCOELudus403; readable ATG alternatives checked. Legacy Fresno URLs redirect to Events Fresno. Official social discovery remains incomplete due to temporary blocks, fetch failures and cache misses. Barn Sound of Music form401 with no dates; COS377407 remains generic untitled dance recital, withheld.",
+      "evidence": ["https://app.arts-people.com/?show=359440", "https://app.arts-people.com/?show=309075", "https://www.vusd.org/departments/student-services/vapa/calendar"]
+    },
+    {
       "checkedAt": "2026-12-01",
       "result": "Added Selma Shrek JR February 18–28, Frozen March 26–April 17 and Come From Away May 28–June 19, 2027 from fully opened MTI primary licensor lists. No times/artwork inferred. Advanced GCP Little Women/Shrek to December 3 at7:30PM and Kings to December 3 at7PM. Barn Ride the Cyclone expired after November29. COS Carol retained as now playing tonight at7PM.",
       "evidence": ["https://www.mtishows.com/productions-map.php?show_id=1461", "https://www.mtishows.com/productions-map.php?node_id=19244147&t=1776616922", "https://www.mtishows.com/productions-map.php?node_id=19615692&t=1776538810", "https://app.arts-people.com/?show=359440"],

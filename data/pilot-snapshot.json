@@ -1156,7 +1156,7 @@
     },
     {
       "name": "COS Theatre Arts",
-      "note": "The official performing-arts Facebook page confirms four productions in the newly announced 2026–27 theatre season.",
+      "note": "December 2: A Christmas Carol closed December 1 and is expired. The official production page retains the March 11–20 and April 30–May 8 spring runs. A generically titled dance-class recital is withheld pending a proper production title.",
       "waiting": false
     },
     {
@@ -1166,27 +1166,27 @@
     },
     {
       "name": "Redwood High School",
-      "note": "November 11: Redwood's official school calendar confirms Drama One Acts May 26–28, 2027. Its all-day entries do not supply curtain times or a venue.",
+      "note": "December 2: school and district calendar access returned HTTP403. Retained previously verified Drama One Acts May 26–28, 2027, without claiming reconfirmation today. Its all-day entries supply no curtain times or venue.",
       "waiting": false
     },
     {
       "name": "Mt. Whitney High School",
-      "note": "November 4: visually verified the official school homepage Musical Auditions flyer for Once Upon a Mattress, opening February 2027. Auditions Wednesday November 4; no time or audition venue published. Packet pickup Room 16 or B-27 is not treated as the audition venue. The preceding vocal/dance workshop weekday sequence confirms November 2026 in the announced 2026–27 production cycle.",
+      "note": "December 2: school and district calendar access returned HTTP403. Retained the previously verified Once Upon a Mattress announcement for February 2027; exact performance dates remain unverified. The November audition is expired.",
       "waiting": false
     },
     {
       "name": "Golden West High School",
-      "note": "The district VAPA calendar confirms Golden West One Acts November 5–6 at 7:30 PM and The Nutcracker December 16–17 at 7:00 PM, both at Rotary Theater. Dates verified October 18, 2026; the next six calendar months are included in automatic checks.",
+      "note": "December 2: school and district calendar access returned HTTP403. Retained the previously verified Nutcracker December 16–17 at 7 PM at Rotary Theater, without claiming reconfirmation today.",
       "waiting": false
     },
     {
       "name": "El Diamante High School",
-      "note": "November 11: the school calendar confirms four Winter Musical performances January 21–23 and three Drama Spring Show performances April 8–10, 2027. Titles not announced. Identical April 8 calendar entries count as one performance.",
+      "note": "December 2: school and district calendar access returned HTTP403. Retained previously verified Winter Musical January 21–23 and Spring Show April 8–10, 2027, without claiming reconfirmation today. Titles remain unannounced; duplicate April 8 entries count once.",
       "waiting": false
     },
     {
       "name": "Kings Players",
-      "note": "November 28: homepage recovered HTTP200 and linked Arts People inventory confirms the remaining Christmas Double Feature schedule. November 28 and 29 are sold out, not canceled.",
+      "note": "December 2: official inventory still schedules the December 3–6 Christmas Double Feature performances, all currently sold out, not canceled. Next scheduled performance December 3 at 7 PM.",
       "waiting": false
     },
     {
