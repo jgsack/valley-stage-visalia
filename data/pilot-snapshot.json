@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "December 1, 2026",
+  "checkedAt": "December 2, 2026",
   "verifiedAt": "December 1, 2026",
-  "reviewedAt": "December 1, 2026",
-  "reviewSummary": "Last updated: December 1, 2026",
+  "reviewedAt": "December 2, 2026",
+  "reviewSummary": "Last updated: December 2, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -166,7 +166,9 @@
       "detailsUrl": "https://www.selmaartscenter.com/season-2027",
       "organizationId": "selma-arts",
       "verifiedDate": "2026-12-01",
-      "evidence": ["Shrek The Musical Jr | Selma Arts Center | Selma, CA | Feb 18, 2027 to Feb 28, 2027"]
+      "evidence": [
+        "Shrek The Musical Jr | Selma Arts Center | Selma, CA | Feb 18, 2027 to Feb 28, 2027"
+      ]
     },
     {
       "id": "frozen-selma-2027",
@@ -183,7 +185,9 @@
       "detailsUrl": "https://www.selmaartscenter.com/season-2027",
       "organizationId": "selma-arts",
       "verifiedDate": "2026-12-01",
-      "evidence": ["Frozen | Selma Arts Center | Selma, CA | Mar 26, 2027 to Apr 17, 2027"]
+      "evidence": [
+        "Frozen | Selma Arts Center | Selma, CA | Mar 26, 2027 to Apr 17, 2027"
+      ]
     },
     {
       "id": "come-from-away-selma-2027",
@@ -200,7 +204,9 @@
       "detailsUrl": "https://www.selmaartscenter.com/season-2027",
       "organizationId": "selma-arts",
       "verifiedDate": "2026-12-01",
-      "evidence": ["Come From Away | Selma Arts Center | Selma, CA | May 28, 2027 to Jun 19, 2027"]
+      "evidence": [
+        "Come From Away | Selma Arts Center | Selma, CA | May 28, 2027 to Jun 19, 2027"
+      ]
     },
     {
       "id": "encore-lion-witch-wardrobe-2026",
@@ -219,26 +225,6 @@
       "imageMode": "contain",
       "organizationId": "encore",
       "verifiedDate": "2026-11-21"
-    },
-    {
-      "id": "cos-a-christmas-carol-2026",
-      "title": "A Christmas Carol",
-      "theater": "College of the Sequoias Theatre",
-      "city": "Visalia",
-      "distance": 3,
-      "run": "December 1, 2026",
-      "next": "Tue, Dec 1 · 7:00 PM",
-      "performanceCount": "1 performance",
-      "description": "Chris Mangels performs a one-night-only concert reading of Charles Dickens' classic at the COS Theatre to benefit the Theatre Arts Department. Tickets: standard $16, senior $14 and student $12.",
-      "status": "now",
-      "sourceUrl": "https://app.arts-people.com/?show=359440",
-      "detailsUrl": "https://app.arts-people.com/?show=359440",
-      "organizationId": "cos",
-      "verifiedDate": "2026-11-18",
-      "evidence": [
-        "Professor Chris Mangels performs his one man show of the beloved classic A Christmas Carol",
-        "Tue, Dec 1st, 2026 at 7:00 pm"
-      ]
     },
     {
       "id": "redwood-drama-one-acts-2027",

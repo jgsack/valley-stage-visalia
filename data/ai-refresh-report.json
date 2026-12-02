@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-01T14:20:58.766Z",
-  "completedDay": "2026-12-01",
+  "startedAt": "2026-12-02T14:31:34.139Z",
+  "completedDay": "2026-12-02",
   "organizations": [
     {
       "id": "ice-house",
@@ -79,18 +79,14 @@
       "id": "reedley-river-city",
       "pages": [
         "https://www.rctcreedley.com/",
+        "https://www.rctcreedley.com/2026-season",
         "https://www.rctcreedley.com/box-office-hours-1",
         "https://ci.ovationtix.com/36374",
         "https://ci.ovationtix.com/36374/production/1264343",
         "https://ci.ovationtix.com/36374/production/1264344",
         "https://ci.ovationtix.com/36374/production/1264345"
       ],
-      "failures": [
-        {
-          "url": "https://www.rctcreedley.com/2026-season",
-          "error": "page too large"
-        }
-      ],
+      "failures": [],
       "candidates": [],
       "changes": []
     },
@@ -146,6 +142,9 @@
       "id": "roger-rockas",
       "pages": [
         "https://rogerrockas.com/",
+        "https://www.gcplayers.com/see-a-show",
+        "https://www.gcplayers.com/seasonlineup27",
+        "https://www.gcplayers.com/gcp-audition-calendar",
         "https://www.gcplayers.com/rr-auditions",
         "https://gcplayers.simpletix.com/",
         "https://rogerrockas.com/wp-content/plugins/events-manager/includes/css/events_manager.css?ver=5.99912",
@@ -153,53 +152,73 @@
         "https://rogerrockas.com/shows/categories/roger-rockas/",
         "https://rogerrockas.com/dinner-shows/seating-map/"
       ],
-      "failures": [
-        {
-          "url": "https://www.gcplayers.com/see-a-show",
-          "error": "page too large"
-        },
-        {
-          "url": "https://www.gcplayers.com/seasonlineup27",
-          "error": "page too large"
-        },
-        {
-          "url": "https://www.gcplayers.com/gcp-audition-calendar",
-          "error": "page too large"
-        }
-      ],
+      "failures": [],
       "candidates": [
         {
-          "title": "Little Shop of Horrors",
-          "kind": "audition",
-          "venue": "Roger Rocka's Dinner Theater at 1226 N Wishon Ave, Fresno, CA 93728",
-          "start": "2027-01-09",
-          "end": "2027-01-09",
-          "sourceUrl": "https://www.gcplayers.com/rr-auditions",
+          "title": "Shrek the Musical",
+          "kind": "performance",
+          "venue": "Roger Rocka's Dinner Theater",
+          "start": "2026-11-20",
+          "end": "2027-01-17",
+          "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
-            "Good Company Players’ Upcoming Musical Auditions SATURDAY, JANUARY 9 AT 10AM IN ROGER ROCKA’S DINNER THEATER AT 1226 N WISHON AVE, FRESNO, CA 93728 Little Shop of Horrors Performs April 9 - May 23, 2027"
+            "Shrek the Musical will be playing November 20, 2026 - January 17, 2027 at Roger Rocka’s Dinner Theater."
           ]
         },
         {
-          "title": "Clue",
+          "title": "Open Auditions - Private Lives & Ripcord",
           "kind": "audition",
-          "venue": "Roger Rocka's Dinner Theater at 1226 N Wishon Ave, Fresno, CA 93728",
+          "venue": "2nd Space Theatre",
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
+          "evidence": [
+            "OPEN AUDITIONS - Private Lives & Ripcord Saturday, December 12, 2026 10:00 AM 12:00 PM 2nd Space Theatre",
+            "Auditions for Private Lives and Ripcord will be held on December 12, 2026 at 2nd Space Theatre at 10AM."
+          ]
+        },
+        {
+          "title": "Open Auditions - Little Shop of Horrors & Clue",
+          "kind": "audition",
+          "venue": "Roger Rocka's Dinner Theater",
           "start": "2027-01-09",
           "end": "2027-01-09",
-          "sourceUrl": "https://www.gcplayers.com/rr-auditions",
+          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
           "evidence": [
-            "Good Company Players’ Upcoming Musical Auditions SATURDAY, JANUARY 9 AT 10AM IN ROGER ROCKA’S DINNER THEATER AT 1226 N WISHON AVE, FRESNO, CA 93728",
-            "Clue Performs May 28 - July 18, 2027"
+            "OPEN AUDITIONS - Little Shop of Horrors & Clue Saturday, January 9, 2027 10:00 AM 1:00 PM Roger Rocka's Dinner Theater",
+            "Auditions for Little Shop of Horrors and Clue will be held on January 9, 2027 at Roger Rocka’s Dinner Theater at 10AM."
+          ]
+        },
+        {
+          "title": "Open Auditions - Junior Company",
+          "kind": "audition",
+          "venue": "Roger Rocka's Dinner Theater",
+          "start": "2027-01-30",
+          "end": "2027-01-30",
+          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
+          "evidence": [
+            "OPEN AUDITIONS - Junior Company Saturday, January 30, 2027 9:00 AM 11:00 AM Roger Rocka's Dinner Theater"
           ]
         }
       ],
       "changes": [
         {
-          "title": "Little Shop of Horrors",
-          "action": "withheld",
-          "reason": "possible duplicate"
+          "title": "Shrek the Musical",
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
         {
-          "title": "Clue",
+          "title": "Open Auditions - Private Lives & Ripcord",
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
+        },
+        {
+          "title": "Open Auditions - Little Shop of Horrors & Clue",
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
+        },
+        {
+          "title": "Open Auditions - Junior Company",
           "action": "withheld",
           "reason": "possible duplicate"
         }
@@ -256,6 +275,17 @@
           ]
         },
         {
+          "title": "World Ballet Company: The Sleeping Beauty with a Live Orchestra",
+          "kind": "performance",
+          "venue": "Saroyan Theatre",
+          "start": "2027-02-12",
+          "end": "2027-02-12",
+          "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
+          "evidence": [
+            "World Ballet Company: The Sleeping Beauty with a Live Orchestra World Ballet Company: The Sleeping Beauty with a Live Orchestra Dance Saroyan Theatre Fri, Feb 12, 2027"
+          ]
+        },
+        {
           "title": "The Bodyguard",
           "kind": "performance",
           "venue": "Saroyan Theatre",
@@ -301,6 +331,11 @@
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
         {
+          "title": "Shen Yun",
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
+        },
+        {
           "title": "A Beautiful Noise: The Neil Diamond Musical",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
@@ -323,20 +358,20 @@
       ],
       "candidates": [
         {
-          "title": "The Miraculous Journey of Edward Tulane",
+          "title": "Contemporary Dance Ensemble",
           "kind": "performance",
-          "venue": "Fresno State University Theatre",
-          "start": "2026-12-01",
-          "end": "2026-12-01",
+          "venue": "University Theatre, Fresno State",
+          "start": "2027-02-12",
+          "end": "2027-02-20",
           "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
           "evidence": [
-            "The Miraculous Journey of Edward Tulane adapted by Dwayne Hartford from the book by Kate DiCamillo directed by J. Daniel Herring November 13 - 21, 2026"
+            "The Contemporary Dance Ensemble artistic director, Kenneth Balint Feb. 12 - 20, 2027"
           ]
         },
         {
           "title": "Yo Te Esperaba: An Abolition Story",
           "kind": "performance",
-          "venue": "Fresno State University Theatre",
+          "venue": "University Theatre, Fresno State",
           "start": "2027-03-11",
           "end": "2027-03-14",
           "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
@@ -347,7 +382,7 @@
         {
           "title": "The Shawshank Redemption",
           "kind": "performance",
-          "venue": "Fresno State University Theatre",
+          "venue": "University Theatre, Fresno State",
           "start": "2027-04-30",
           "end": "2027-05-08",
           "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
@@ -357,6 +392,11 @@
         }
       ],
       "changes": [
+        {
+          "title": "Contemporary Dance Ensemble",
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
+        },
         {
           "title": "Yo Te Esperaba: An Abolition Story",
           "action": "retained",
@@ -371,66 +411,165 @@
     },
     {
       "id": "redwood-high",
-      "pages": [
-        "https://redwood.vusd.org/",
-        "https://www.vusd.org/departments/student-services/vapa/calendar",
-        "https://www.vusd.org/departments/business-services/business-functions/facilities/construction-projects/vusd-invests/lj-williams-theater",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-01-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-02-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-03-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-04-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-05-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-06-01"
+      "pages": [],
+      "failures": [
+        {
+          "url": "https://redwood.vusd.org/",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/business-services/business-functions/facilities/construction-projects/vusd-invests/lj-williams-theater",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-01-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-02-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-03-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-04-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-05-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-06-01",
+          "error": "HTTP 403"
+        }
       ],
-      "failures": [],
       "candidates": [],
       "changes": []
     },
     {
       "id": "mt-whitney-high",
-      "pages": [
-        "https://mtwhitney.vusd.org/",
-        "https://www.vusd.org/departments/student-services/vapa/calendar",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-01-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-02-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-03-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-04-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-05-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-06-01"
+      "pages": [],
+      "failures": [
+        {
+          "url": "https://mtwhitney.vusd.org/",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-01-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-02-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-03-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-04-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-05-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-06-01",
+          "error": "HTTP 403"
+        }
       ],
-      "failures": [],
       "candidates": [],
       "changes": []
     },
     {
       "id": "golden-west-high",
-      "pages": [
-        "https://goldenwest.vusd.org/",
-        "https://www.vusd.org/departments/student-services/vapa/calendar",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-01-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-02-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-03-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-04-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-05-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-06-01"
+      "pages": [],
+      "failures": [
+        {
+          "url": "https://goldenwest.vusd.org/",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-01-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-02-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-03-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-04-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-05-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-06-01",
+          "error": "HTTP 403"
+        }
       ],
-      "failures": [],
       "candidates": [],
       "changes": []
     },
     {
       "id": "el-diamante-high",
-      "pages": [
-        "https://eldiamante.vusd.org/",
-        "https://www.vusd.org/departments/student-services/vapa/calendar",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-01-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-02-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-03-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-04-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-05-01",
-        "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-06-01"
+      "pages": [],
+      "failures": [
+        {
+          "url": "https://eldiamante.vusd.org/",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-01-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-02-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-03-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-04-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-05-01",
+          "error": "HTTP 403"
+        },
+        {
+          "url": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2027-06-01",
+          "error": "HTTP 403"
+        }
       ],
-      "failures": [],
       "candidates": [],
       "changes": []
     },
@@ -479,6 +618,12 @@
   ],
   "socialStatus": "Not checked: official social API access is not configured.",
   "posterStatus": "Existing posters preserved; new artwork needs separate verification.",
-  "expirations": [],
-  "completedAt": "2026-12-01T14:21:52.577Z"
+  "expirations": [
+    {
+      "id": "cos-a-christmas-carol-2026",
+      "title": "A Christmas Carol",
+      "run": "December 1, 2026"
+    }
+  ],
+  "completedAt": "2026-12-02T14:32:26.254Z"
 }
