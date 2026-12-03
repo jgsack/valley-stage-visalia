@@ -2,6 +2,17 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2026-12-03",
+      "northAccess": "All31 configured northern feeds checked: Selma5/directATG3 returned403, readable ATG alternatives succeeded. GCP6/Broadway5/FresnoState2/CenterStage5 initially200; CenterStage homepage later intermittently403. Legacy venue URLs redirect to Events Fresno. MTI full records reconfirm all three saved Selma2027 runs. Social accounts remained blocked/inaccessible.",
+      "lateVerifiedAddition": "Added World Ballet Company Swan Lake at Saroyan June10,2027 from full primary producer tour list and its venue page's Other Shows section. Signup only, no time or sales claim, no reused2026poster. Enriched Fresno State Yo Te Esperaba with individual ArtsPeople343668 schedule: March11/12/13 at7:30PM and March14 at2PM, four staged readings.",
+      "linkCorrection": "Lion/Witch details now links its official production page instead of ticket378197, whose current heading says Spellbound Preshow. Preserved prior verified production dates without treating mismatched ticket metadata as fresh title corroboration or a cancellation.",
+      "renderedRecovery": "Rendered VAPA root independently reconfirmed Golden West Nutcracker December16–17 at7PM, RotaryTheater, despite direct403s. Individual Redwood/El Diamante month alternatives remained inaccessible; those previous dates are not claimed reverified.",
+      "result": "Added newly announced World Ballet Company Swan Lake at Saroyan June10,2027, with date-only details and signup rather than ticket sales. Added Yo Te Esperaba's verified first-reading time and specific ticket link. Retained tonight's GCP7:30PM and sold-out Kings7PM performances. No new auditions, expirations or eligible artwork; 58 listings retained. No cancellation inferred from sold-out inventory or inaccessible pages.",
+      "schools": "All40 calendar month requests December2026–July2027, four school homepages and district venue page again returned403. Previously verified school dates retained, not reconfirmed today. COS spring season remains readable; its unnamed December12 dance-class recital is still withheld. TCOE summer Singin' in the Rain remains undated; Ludus403.",
+      "access": "Encore homepage/shows/auditions returned503 directly; readable official homepage alternative still confirms December8/9 Seussical auditions at5:30PM. Other21 southern configured URLs200. Official social discovery remains incomplete due to temporary blocks and retrieval failures.",
+      "evidence": ["https://www.encoretulare.org/", "https://app.arts-people.com/?show=309075", "https://www.vusd.org/departments/student-services/vapa/calendar"]
+    },
+    {
       "checkedAt": "2026-12-02",
       "result": "Expired COS A Christmas Carol after December 1. No new verified shows, auditions, schedule changes or eligible artwork. The 57 retained listings remain plausible and unchanged; Selma's three newly added runs are reconfirmed by full MTI primary records. Kings December 3–6 are all sold out, not canceled.",
       "schoolAccess": "All40 district/four-school calendar month URLs December2026–July2027, all4 school homepages and the district venue page returnedHTTP403. Rendered VAPA/Redwood/El Diamante alternatives were inaccessible. Retained previously verified school dates without claiming today's reconfirmation. This is an access regression, not evidence of no new announcements.",
