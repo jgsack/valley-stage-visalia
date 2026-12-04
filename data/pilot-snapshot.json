@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "December 3, 2026",
-  "verifiedAt": "December 3, 2026",
-  "reviewedAt": "December 3, 2026",
-  "reviewSummary": "Last updated: December 3, 2026",
+  "checkedAt": "December 4, 2026",
+  "verifiedAt": "December 4, 2026",
+  "reviewedAt": "December 4, 2026",
+  "reviewSummary": "Last updated: December 4, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -166,7 +166,10 @@
       "detailsUrl": "https://worldballetcompany.com/tickets/?prfmns=47",
       "organizationId": "broadway-fresno-saroyan",
       "verifiedDate": "2026-12-03",
-      "evidence": ["Swan Lake | Saroyan Theatre | Jun 10, 2027", "Producer tour list: June 10, 2027, Fresno CA, Saroyan Theatre; notification signup instead of ticket sales."]
+      "evidence": [
+        "Swan Lake | Saroyan Theatre | Jun 10, 2027",
+        "Producer tour list: June 10, 2027, Fresno CA, Saroyan Theatre; notification signup instead of ticket sales."
+      ]
     },
     {
       "id": "shrek-jr-selma-2027",
@@ -1128,6 +1131,26 @@
         "Encore Theatre Company 324 S. N Street, Tulare, CA 93274"
       ],
       "verifiedDate": "2026-11-25"
+    },
+    {
+      "id": "fresno-state-66be6d8457a3",
+      "title": "Spring 2027 Mainstage Auditions",
+      "theater": "Fresno State Theatre Arts",
+      "city": "Fresno",
+      "distance": 48,
+      "run": "January 25, 2027",
+      "next": "Mon, Jan 25",
+      "performanceCount": "See audition details",
+      "description": "Spring 2027 Mainstage Auditions at John W. Wright Theatre, Speech Arts Building, Fresno State. See the official page for the complete schedule and details.",
+      "status": "auditions",
+      "sourceUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
+      "detailsUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
+      "organizationId": "fresno-state",
+      "aiManaged": true,
+      "evidence": [
+        "Spring 2027 Mainstage Auditions Monday, January 25, 2027 | 6:00 PM – 9:00 PM John W. Wright Theatre | Speech Arts Building | Fresno State"
+      ],
+      "verifiedDate": "2026-12-04"
     }
   ],
   "sources": [
