@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-04T10:00:18.067Z",
-  "completedDay": "2026-12-04",
+  "startedAt": "2026-12-05T09:51:33.001Z",
+  "completedDay": "2026-12-05",
   "organizations": [
     {
       "id": "ice-house",
@@ -59,8 +59,8 @@
         "https://portervillebarntheater.com/barnwiki/plays-by-season/",
         "https://portervillebarntheater.com/barnwiki/the-philadelphia-story-2026/",
         "https://portervillebarntheater.com/barnwiki/ride-the-cyclone-2026/",
-        "https://portervillebarntheater.com/auditions/",
-        "https://portervillebarntheater.com/product-category/events/"
+        "https://portervillebarntheater.com/product-category/events/",
+        "https://portervillebarntheater.com/product-category/events/77th-season-2026/page/2/"
       ],
       "failures": [
         {
@@ -91,14 +91,25 @@
         {
           "title": "Seussical the Musical",
           "kind": "performance",
-          "venue": "Historic 1903 Reedley Opera House, 1720 10th Street, Reedley CA",
+          "venue": "Historic 1903 Reedley Opera House",
           "start": "2026-12-05",
           "end": "2026-12-20",
           "sourceUrl": "https://www.rctcreedley.com/2026-season",
           "evidence": [
-            "Seussical the Musical December 5 - 20",
-            "2026 SEASON CALENDAR",
-            "Reedley’s River City Theater 2026 Season"
+            "Reedley’s River City Theater 2026 Season",
+            "Seussical the Musical December 5 - 20"
+          ]
+        },
+        {
+          "title": "Guys and Dolls",
+          "kind": "performance",
+          "venue": "Historic 1903 Reedley Opera House",
+          "start": "2026-12-05",
+          "end": "2026-12-20",
+          "sourceUrl": "https://www.rctcreedley.com/2026-season",
+          "evidence": [
+            "Reedley’s River City Theater 2026 Season",
+            "Guys and Dolls February 27 - March 15"
           ]
         }
       ],
@@ -175,10 +186,10 @@
       "failures": [],
       "candidates": [
         {
-          "title": "Little Women: A Victorian Christmas",
+          "title": "Little Women: A Victorian Christmas Card",
           "kind": "performance",
           "venue": "2nd Space Theatre",
-          "start": "2026-12-04",
+          "start": "2026-12-05",
           "end": "2026-12-20",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
@@ -190,24 +201,12 @@
           "title": "Shrek the Musical",
           "kind": "performance",
           "venue": "Roger Rocka's Dinner Theater",
-          "start": "2026-12-04",
+          "start": "2026-12-05",
           "end": "2027-01-17",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
             "Nov 20 to Jan 17 Shrek the Musical Fri, Nov 20, 2026 8:00 PM Sun, Jan 17, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
             "Shrek the Musical will be playing November 20, 2026 - January 17, 2027 at Roger Rocka’s Dinner Theater."
-          ]
-        },
-        {
-          "title": "OPEN AUDITIONS - Private Lives & Ripcord",
-          "kind": "audition",
-          "venue": "2nd Space Theatre",
-          "start": "2026-12-12",
-          "end": "2026-12-12",
-          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
-          "evidence": [
-            "Dec 12 OPEN AUDITIONS - Private Lives & Ripcord Saturday, December 12, 2026 10:00 AM 12:00 PM 2nd Space Theatre (map)",
-            "Auditions for Private Lives and Ripcord will be held on December 12, 2026 at 2nd Space Theatre at 10AM."
           ]
         },
         {
@@ -223,18 +222,6 @@
           ]
         },
         {
-          "title": "OPEN AUDITIONS - Little Shop of Horrors & Clue",
-          "kind": "audition",
-          "venue": "Roger Rocka's Dinner Theater",
-          "start": "2027-01-09",
-          "end": "2027-01-09",
-          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
-          "evidence": [
-            "Jan 9 OPEN AUDITIONS - Little Shop of Horrors & Clue Saturday, January 9, 2027 10:00 AM 1:00 PM Roger Rocka's Dinner Theater (map)",
-            "Auditions for Little Shop of Horrors and Clue will be held on January 9, 2027 at Roger Rocka’s Dinner Theater at 10AM."
-          ]
-        },
-        {
           "title": "Les Misérables",
           "kind": "performance",
           "venue": "Roger Rocka's Dinner Theater",
@@ -244,17 +231,6 @@
           "evidence": [
             "Jan 22 to Apr 4 Les Misérables Fri, Jan 22, 2027 8:00 PM Sun, Apr 4, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
             "Les Misérables will be playing January 22 - April 4 at Roger Rocka’s Dinner Theater."
-          ]
-        },
-        {
-          "title": "OPEN AUDITIONS - Junior Company",
-          "kind": "audition",
-          "venue": "Roger Rocka's Dinner Theater",
-          "start": "2027-01-30",
-          "end": "2027-01-30",
-          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
-          "evidence": [
-            "Jan 30 OPEN AUDITIONS - Junior Company Saturday, January 30, 2027 9:00 AM 11:00 AM Roger Rocka's Dinner Theater (map)"
           ]
         },
         {
@@ -318,7 +294,7 @@
           ]
         },
         {
-          "title": "Disney’s The Little Mermaid",
+          "title": "Disney's The Little Mermaid",
           "kind": "performance",
           "venue": "Roger Rocka's Dinner Theater",
           "start": "2027-07-23",
@@ -327,6 +303,41 @@
           "evidence": [
             "Jul 23 to Sep 19 Disney’s The Little Mermaid Fri, Jul 23, 2027 8:00 PM Sun, Sep 19, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
             "Disney’s The Little Mermaid will be playing July 23 - September 19 at Roger Rocka’s Dinner Theater."
+          ]
+        },
+        {
+          "title": "OPEN AUDITIONS - Private Lives & Ripcord",
+          "kind": "audition",
+          "venue": "2nd Space Theatre",
+          "start": "2026-12-12",
+          "end": "2026-12-12",
+          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
+          "evidence": [
+            "Dec 12 OPEN AUDITIONS - Private Lives & Ripcord Saturday, December 12, 2026 10:00 AM 12:00 PM 2nd Space Theatre (map)",
+            "Auditions for Private Lives and Ripcord will be held on December 12, 2026 at 2nd Space Theatre at 10AM."
+          ]
+        },
+        {
+          "title": "OPEN AUDITIONS - Little Shop of Horrors & Clue",
+          "kind": "audition",
+          "venue": "Roger Rocka's Dinner Theater",
+          "start": "2027-01-09",
+          "end": "2027-01-09",
+          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
+          "evidence": [
+            "Jan 9 OPEN AUDITIONS - Little Shop of Horrors & Clue Saturday, January 9, 2027 10:00 AM 1:00 PM Roger Rocka's Dinner Theater (map)",
+            "Auditions for Little Shop of Horrors and Clue will be held on January 9, 2027 at Roger Rocka’s Dinner Theater at 10AM."
+          ]
+        },
+        {
+          "title": "OPEN AUDITIONS - Junior Company",
+          "kind": "audition",
+          "venue": "Roger Rocka's Dinner Theater",
+          "start": "2027-01-30",
+          "end": "2027-01-30",
+          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
+          "evidence": [
+            "Jan 30 OPEN AUDITIONS - Junior Company Saturday, January 30, 2027 9:00 AM 11:00 AM Roger Rocka's Dinner Theater (map)"
           ]
         },
         {
@@ -354,7 +365,7 @@
           ]
         },
         {
-          "title": "It’s a Wonderful Life: A Live Radio Play",
+          "title": "It's a Wonderful Life: A Live Radio Play",
           "kind": "performance",
           "venue": "2nd Space Theatre",
           "start": "2027-11-04",
@@ -380,17 +391,12 @@
       ],
       "changes": [
         {
-          "title": "OPEN AUDITIONS - Private Lives & Ripcord",
+          "title": "Shrek the Musical",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
         {
           "title": "Sherlock Holmes and the Adventure of the Fallen Soufflé",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "OPEN AUDITIONS - Little Shop of Horrors & Clue",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
@@ -420,9 +426,14 @@
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
         {
-          "title": "Disney’s The Little Mermaid",
+          "title": "Disney's The Little Mermaid",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
+        },
+        {
+          "title": "OPEN AUDITIONS - Junior Company",
+          "action": "withheld",
+          "reason": "possible duplicate"
         },
         {
           "title": "An Old-Fashioned Family Murder",
@@ -435,12 +446,7 @@
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
         {
-          "title": "It’s a Wonderful Life: A Live Radio Play",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "The Addams Family",
+          "title": "It's a Wonderful Life: A Live Radio Play",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         }
@@ -504,7 +510,7 @@
           "end": "2027-02-12",
           "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
           "evidence": [
-            "World Ballet Company: The Sleeping Beauty with a Live Orchestra Dance Saroyan Theatre Fri, Feb 12, 2027"
+            "World Ballet Company: The Sleeping Beauty with a Live Orchestra World Ballet Company: The Sleeping Beauty with a Live Orchestra Dance Saroyan Theatre Fri, Feb 12, 2027"
           ]
         },
         {
@@ -519,6 +525,17 @@
           ]
         },
         {
+          "title": "Shen Yun",
+          "kind": "performance",
+          "venue": "Saroyan Theatre",
+          "start": "2027-03-20",
+          "end": "2027-03-21",
+          "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
+          "evidence": [
+            "Shen Yun Shen Yun Dance Saroyan Theatre Sat, Mar 20 - Sun, Mar 21, 2027"
+          ]
+        },
+        {
           "title": "A Beautiful Noise: The Neil Diamond Musical",
           "kind": "performance",
           "venue": "Saroyan Theatre",
@@ -526,7 +543,7 @@
           "end": "2027-06-09",
           "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
           "evidence": [
-            "A Beautiful Noise: The Neil Diamond Musical Musicals Saroyan Theatre Tue, Jun 8 - Wed, Jun 9, 2027"
+            "A Beautiful Noise: The Neil Diamond Musical A Beautiful Noise: The Neil Diamond Musical Musicals Saroyan Theatre Tue, Jun 8 - Wed, Jun 9, 2027"
           ]
         }
       ],
@@ -557,34 +574,17 @@
         "https://cah.fresnostate.edu/theatrearts/news-events/openhouse.html",
         "https://cah.fresnostate.edu/theatrearts/documents/productioncontentsummarytulane.html"
       ],
-      "failures": [],
+      "failures": [
+        {
+          "url": "https://cah.fresnostate.edu/theatrearts/documents/yteauditioninfo.pdf",
+          "error": "unsupported document format"
+        }
+      ],
       "candidates": [
-        {
-          "title": "Yo Te Esperaba: An Abolition Story",
-          "kind": "performance",
-          "venue": "University Theatre, Fresno State",
-          "start": "2027-03-11",
-          "end": "2027-03-14",
-          "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
-          "evidence": [
-            "Yo Te Esperaba: An Abolition Story developed by Donkeysaddle Projects in partnership with \"A,\" an ICE detainee survivor directed by Gina Sandí-Díaz March 11 - 14, 2027"
-          ]
-        },
-        {
-          "title": "The Shawshank Redemption",
-          "kind": "performance",
-          "venue": "University Theatre, Fresno State",
-          "start": "2027-04-30",
-          "end": "2027-05-08",
-          "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
-          "evidence": [
-            "The Shawshank Redemption adapted for the stage by Owen O'Neil and Dave Johns based on the novella by Stephen King directed by Thomas-Whit Ellis April 30 - May 8, 2027"
-          ]
-        },
         {
           "title": "Spring 2027 Mainstage Auditions",
           "kind": "audition",
-          "venue": "John W. Wright Theatre, Speech Arts Building, Fresno State",
+          "venue": "John W. Wright Theatre | Speech Arts Building | Fresno State",
           "start": "2027-01-25",
           "end": "2027-01-25",
           "sourceUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
@@ -595,19 +595,9 @@
       ],
       "changes": [
         {
-          "title": "Yo Te Esperaba: An Abolition Story",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "The Shawshank Redemption",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
           "title": "Spring 2027 Mainstage Auditions",
-          "action": "added",
-          "sourceUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html"
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         }
       ]
     },
@@ -821,5 +811,5 @@
   "socialStatus": "Not checked: official social API access is not configured.",
   "posterStatus": "Existing posters preserved; new artwork needs separate verification.",
   "expirations": [],
-  "completedAt": "2026-12-04T10:01:19.121Z"
+  "completedAt": "2026-12-05T09:52:14.165Z"
 }
