@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "December 5, 2026",
+  "checkedAt": "December 6, 2026",
   "verifiedAt": "December 5, 2026",
-  "reviewedAt": "December 5, 2026",
-  "reviewSummary": "Last updated: December 5, 2026",
+  "reviewedAt": "December 6, 2026",
+  "reviewSummary": "Last updated: December 6, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -166,7 +166,10 @@
       "detailsUrl": "https://portervillebarntheater.com/the-barn-theaters-christmas-cabaret-2026-btyp-fundraiser/",
       "organizationId": "porterville-barn",
       "verifiedDate": "2026-12-05",
-      "evidence": ["The Barn Theater’s Christmas Cabaret 2026 – BTYP Fundraiser", "Friday, December 18th @ 7pm; $5 entry at the door; 42 S Plano, Porterville CA | The Barn Theater"]
+      "evidence": [
+        "The Barn Theater’s Christmas Cabaret 2026 – BTYP Fundraiser",
+        "Friday, December 18th @ 7pm; $5 entry at the door; 42 S Plano, Porterville CA | The Barn Theater"
+      ]
     },
     {
       "id": "world-ballet-swan-lake-saroyan-2027",
