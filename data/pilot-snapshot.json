@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "December 6, 2026",
-  "verifiedAt": "December 5, 2026",
+  "verifiedAt": "December 6, 2026",
   "reviewedAt": "December 6, 2026",
   "reviewSummary": "Last updated: December 6, 2026",
   "socialDiscovery": {
@@ -255,7 +255,7 @@
       "city": "Tulare",
       "distance": 10,
       "run": "December 4–13, 2026",
-      "next": "Sat, Dec 5 · 6:30 PM",
+      "next": "Sun, Dec 6 · 2:00 PM",
       "performanceCount": "6 performances",
       "description": "Encore's Stages production, adapted by Don Quinn from the story by C. S. Lewis and directed by Megan Elick Jackson. December 4, 5, 11 and 12 at 6:30 PM; December 6 and 13 at 2:00 PM. At Encore Theatre, 324 S. N Street, Tulare.",
       "status": "now",
@@ -344,9 +344,9 @@
       "city": "Fresno",
       "distance": 46,
       "run": "November 5–December 20",
-      "next": "Sat, Dec 5 · 8:00 PM",
+      "next": "Thu, Dec 10 · 7:30 PM",
       "performanceCount": "Thursday–Sunday performances",
-      "description": "Jo, Meg, Beth, and Amy's timeless story unfolds against a Civil War-era Christmas backdrop in this returning holiday production.",
+      "description": "Jo, Meg, Beth, and Amy's timeless story unfolds against a Civil War-era Christmas backdrop in this returning holiday production. The ticket seller's next listed date is December 10; its current calendar does not list a December 6 performance.",
       "status": "now",
       "sourceUrl": "https://www.gcplayers.com/see-a-show/little-women",
       "detailsUrl": "https://www.simpletix.com/e/little-women-a-victorian-christmas-card-tickets-215196",
@@ -374,7 +374,7 @@
       "city": "Hanford",
       "distance": 22,
       "run": "November 20–December 6",
-      "next": "Sat, Dec 5 · 2:00 PM",
+      "next": "Sun, Dec 6 · 2:00 PM",
       "performanceCount": "10 performances",
       "description": "Two holiday one-acts pair O. Henry's tender Gift of the Magi with the comedy Scrooge Has Left the Building. November 20, 21, 27, 28 and December 3, 4 at 7 PM; November 22, 29 and December 5, 6 at 2 PM.",
       "status": "now",
@@ -388,7 +388,7 @@
       "city": "Lindsay",
       "distance": 17,
       "run": "December 4–13",
-      "next": "Sat, Dec 5 · 7:00 PM",
+      "next": "Sun, Dec 6 · 2:00 PM",
       "performanceCount": "6 performances",
       "description": "Lindsay's holiday production gives young performers a chance to tell the classic Nutcracker story.",
       "status": "now",
@@ -404,7 +404,7 @@
       "city": "Reedley",
       "distance": 34,
       "run": "December 5–20",
-      "next": "Sat, Dec 5 · 7:00 PM",
+      "next": "Sun, Dec 6 · 2:00 PM",
       "performanceCount": "8 performances",
       "description": "The Cat in the Hat guides Jojo through a colorful musical adventure featuring Horton, the Whos, and other Dr. Seuss favorites.",
       "status": "now",
@@ -688,7 +688,7 @@
       "city": "Fresno",
       "distance": 46,
       "run": "November 20, 2026–January 17, 2027",
-      "next": "Sat, Dec 5 · 8:00 PM",
+      "next": "Sun, Dec 6 · 1:30 PM",
       "performanceCount": "Run announced",
       "description": "The irreverent fairy-tale musical follows Shrek, Donkey, and Princess Fiona on a big-hearted quest that turns storybook expectations upside down.",
       "status": "now",
@@ -982,18 +982,19 @@
       "city": "Fresno",
       "distance": 44,
       "run": "February 18, 2027",
-      "next": "Thu, Feb 18",
+      "next": "Thu, Feb 18 · 6:00 PM",
       "performanceCount": "See performance calendar",
       "description": "Elmo's Got the Moves: Sesame Street at Saroyan Theatre. See the official page for the complete schedule and details.",
       "status": "soon",
-      "sourceUrl": "https://events.fresnoconventioncenter.com/",
+      "sourceUrl": "https://us.atgtickets.com/events/sesame-street-live-elmos-got-moves/saroyan-theatre/",
       "detailsUrl": "https://us.atgtickets.com/events/sesame-street-live-elmos-got-moves/saroyan-theatre/",
       "organizationId": "broadway-fresno-saroyan",
-      "aiManaged": true,
+      "aiManaged": false,
       "evidence": [
-        "Elmo's Got the Moves: Sesame Street @Saroyan Theatre February 18, 2027 Show Time : 6:00 PM"
+        "Elmo's Got the Moves: Sesame Street @Saroyan Theatre February 18, 2027 Show Time : 6:00 PM",
+        "December 6 review: ATG Schedule Thurs, Feb 18, 2027 6:00 PM PT; Upcoming performances Thu, Feb 18, 2027 6:00 PM PT; specific Buy tickets label also 6:00 PM PT."
       ],
-      "verifiedDate": "2026-10-04"
+      "verifiedDate": "2026-12-06"
     },
     {
       "id": "roger-rockas-e4d05dad792f",
@@ -1176,12 +1177,12 @@
   "sources": [
     {
       "name": "Ice House Theatre",
-      "note": "November 28: all three configured website pages recovered HTTP200. Holiday Cabaret December 11–13 is unchanged. The Normal Heart closed November 21 and remains expired. Audition page still shows an old June call; no new dated audition verified.",
+      "note": "December 6: all three configured website feeds returned HTTP403; readable official alternatives still confirm Holiday Cabaret December 11–13. Its four ticketed performance times remain unchanged. The Normal Heart remains expired; no new dated acting call verified.",
       "waiting": false
     },
     {
       "name": "Encore Theatre",
-      "note": "December 5: website feeds return HTTP200. The homepage confirms Seussical auditions December 8/9 at 5:30 PM by grade group. Retained the previously verified Lion/Witch/Wardrobe run and December 5 at 6:30 PM schedule, without claiming fresh corroboration: its production URL returns a generic loading shell and ticket378197 displays Spellbound Preshow. Confirm purchase details with Encore.",
+      "note": "December 6: three website feeds returned HTTP403; readable alternatives retain the Seussical December 8/9 audition announcement at 5:30 PM by grade group. Retained the prior verified Lion/Witch/Wardrobe December 6 at 2 PM schedule without claiming fresh title corroboration: its production URL is a generic loading shell and ticket378197 displays Spellbound Preshow. Confirm purchase details with Encore.",
       "waiting": false
     },
     {
@@ -1196,7 +1197,7 @@
     },
     {
       "name": "Reedley River City Theatre",
-      "note": "December 5: Seussical opens today at 7 PM; the official season lists December 5–20 and the FAQ confirms Friday/Saturday 7 PM and Sunday 2 PM curtains. Earlier 2026 productions remain expired. Ticket pages return JavaScript shells, not evidence of no performances.",
+      "note": "December 6: Seussical continues December 5–20, with today's 2 PM matinee corroborated by the official season and Sunday curtain-time FAQ. Earlier 2026 productions remain expired. Ticket pages return JavaScript shells, not evidence of no performances.",
       "waiting": false
     },
     {
@@ -1206,12 +1207,12 @@
     },
     {
       "name": "Roger Rocka's / GCP",
-      "note": "October 31: official GCP calendar confirms January 30, 2027 Junior Company auditions, 9–11 AM. Expired September auditions were preventing this new call from passing duplicate detection; dated expired records now retire before matching.",
+      "note": "December 6: Shrek's Sunday curtain is 1:30 PM, not its 11 AM brunch arrival. Little Women's specific ticket calendar next lists December 10 at 7:30 PM and omits December 6; no cancellation is inferred from the omission. Future audition calls remain listed separately from performances.",
       "waiting": false
     },
     {
       "name": "Saroyan Theatre",
-      "note": "December 5: legacy venue URLs redirect to Events Fresno's JavaScript calendar shell. Broadway's five configured feeds returned HTTP403; ATG is reachable. Swan Lake June 10, 2027 is now absent from both producer pages that previously verified it; retained the prior announcement cautiously because no cancellation was published. Simon, Elmo and Shen Yun Sunday time conflicts remain unresolved.",
+      "note": "December 6: restored Elmo's February 18 curtain to 6 PM after ATG's schedule and specific ticket labels agreed. Simon's 7/7:30 PM conflict remains unresolved. Swan Lake June 10 is still absent from both producer pages, with no cancellation announced; retained cautiously. Broadway feeds returned HTTP403; ATG access is intermittent but readable official alternatives work. Legacy venue URLs redirect to a JavaScript calendar shell.",
       "waiting": false
     },
     {
@@ -1246,7 +1247,7 @@
     },
     {
       "name": "Kings Players",
-      "note": "December 5: official inventory schedules Christmas Double Feature December 5 and 6 at 2 PM. Both remaining performances are sold out, not canceled.",
+      "note": "December 6: the homepage returned HTTP403, but official ticket inventory confirms today's final Christmas Double Feature matinee at 2 PM. It is sold out, not canceled; retained through its published closing date.",
       "waiting": false
     },
     {
