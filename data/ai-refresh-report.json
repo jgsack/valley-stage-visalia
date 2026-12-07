@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-06T08:16:52.666Z",
-  "completedDay": "2026-12-06",
+  "startedAt": "2026-12-07T14:22:29.906Z",
+  "completedDay": "2026-12-07",
   "organizations": [
     {
       "id": "ice-house",
@@ -87,27 +87,8 @@
         "https://ci.ovationtix.com/36374/production/1264345"
       ],
       "failures": [],
-      "candidates": [
-        {
-          "title": "Seussical the Musical",
-          "kind": "performance",
-          "venue": "Historic 1903 Reedley Opera House, 1720 10th Street, Reedley CA",
-          "start": "2026-12-05",
-          "end": "2026-12-20",
-          "sourceUrl": "https://www.rctcreedley.com/2026-season",
-          "evidence": [
-            "Reedley’s River City Theater 2026 Season",
-            "Seussical the Musical December 5 - 20"
-          ]
-        }
-      ],
-      "changes": [
-        {
-          "title": "Seussical the Musical",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        }
-      ]
+      "candidates": [],
+      "changes": []
     },
     {
       "id": "selma-arts",
@@ -161,6 +142,7 @@
       "id": "roger-rockas",
       "pages": [
         "https://rogerrockas.com/",
+        "https://www.gcplayers.com/see-a-show",
         "https://www.gcplayers.com/seasonlineup27",
         "https://www.gcplayers.com/gcp-audition-calendar",
         "https://www.gcplayers.com/rr-auditions",
@@ -170,48 +152,45 @@
         "https://rogerrockas.com/shows/categories/roger-rockas/",
         "https://rogerrockas.com/dinner-shows/seating-map/"
       ],
-      "failures": [
-        {
-          "url": "https://www.gcplayers.com/see-a-show",
-          "error": "page too large"
-        }
-      ],
+      "failures": [],
       "candidates": [
         {
-          "title": "Little Women: A Victorian Christmas Card",
+          "title": "Shrek the Musical",
           "kind": "performance",
-          "venue": "2nd Space Theatre",
-          "start": "2026-12-06",
-          "end": "2026-12-06",
-          "sourceUrl": "https://gcplayers.simpletix.com/",
+          "venue": "Roger Rocka's Dinner Theater",
+          "start": "2026-11-20",
+          "end": "2027-01-17",
+          "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
-            "Little Women: A Victorian Christmas Card 12/6/2026 2:00&#x202F;PM"
+            "Shrek the Musical will be playing November 20, 2026 - January 17, 2027 at Roger Rocka’s Dinner Theater."
           ]
         },
         {
-          "title": "Open Auditions - Private Lives & Ripcord",
+          "title": "Private Lives and Ripcord Auditions",
           "kind": "audition",
           "venue": "2nd Space Theatre",
           "start": "2026-12-12",
           "end": "2026-12-12",
           "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
           "evidence": [
-            "OPEN AUDITIONS - Private Lives & Ripcord Saturday, December 12, 2026 10:00 AM 12:00 PM 2nd Space Theatre"
+            "OPEN AUDITIONS - Private Lives & Ripcord Saturday, December 12, 2026 10:00 AM 12:00 PM 2nd Space Theatre",
+            "Auditions for Private Lives and Ripcord will be held on December 12, 2026 at 2nd Space Theatre at 10AM."
           ]
         },
         {
-          "title": "Open Auditions - Little Shop of Horrors & Clue",
+          "title": "Little Shop of Horrors & Clue Auditions",
           "kind": "audition",
           "venue": "Roger Rocka's Dinner Theater",
           "start": "2027-01-09",
           "end": "2027-01-09",
           "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
           "evidence": [
-            "OPEN AUDITIONS - Little Shop of Horrors & Clue Saturday, January 9, 2027 10:00 AM 1:00 PM Roger Rocka's Dinner Theater"
+            "OPEN AUDITIONS - Little Shop of Horrors & Clue Saturday, January 9, 2027 10:00 AM 1:00 PM Roger Rocka's Dinner Theater",
+            "Auditions for Little Shop of Horrors and Clue will be held on January 9, 2027 at Roger Rocka’s Dinner Theater at 10AM."
           ]
         },
         {
-          "title": "Open Auditions - Junior Company",
+          "title": "Junior Company Auditions",
           "kind": "audition",
           "venue": "Roger Rocka's Dinner Theater",
           "start": "2027-01-30",
@@ -224,24 +203,24 @@
       ],
       "changes": [
         {
-          "title": "Little Women: A Victorian Christmas Card",
+          "title": "Shrek the Musical",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
         {
-          "title": "Open Auditions - Private Lives & Ripcord",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
+          "title": "Private Lives and Ripcord Auditions",
+          "action": "added",
+          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar"
         },
         {
-          "title": "Open Auditions - Little Shop of Horrors & Clue",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "Open Auditions - Junior Company",
+          "title": "Little Shop of Horrors & Clue Auditions",
           "action": "withheld",
           "reason": "possible duplicate"
+        },
+        {
+          "title": "Junior Company Auditions",
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         }
       ]
     },
@@ -292,18 +271,7 @@
           "end": "2027-02-04",
           "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
           "evidence": [
-            "Jersey Boys Musicals Saroyan Theatre Tue, Feb 2 - Thu, Feb 4, 2027"
-          ]
-        },
-        {
-          "title": "World Ballet Company: The Sleeping Beauty with a Live Orchestra",
-          "kind": "performance",
-          "venue": "Saroyan Theatre",
-          "start": "2027-02-12",
-          "end": "2027-02-12",
-          "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
-          "evidence": [
-            "World Ballet Company: The Sleeping Beauty with a Live Orchestra Dance Saroyan Theatre Fri, Feb 12, 2027"
+            "Jersey Boys Jersey Boys Musicals Saroyan Theatre Tue, Feb 2 - Thu, Feb 4, 2027"
           ]
         },
         {
@@ -314,7 +282,7 @@
           "end": "2027-03-16",
           "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
           "evidence": [
-            "The Bodyguard Musicals Saroyan Theatre Mon, Mar 15 - Tue, Mar 16, 2027"
+            "The Bodyguard The Bodyguard Musicals Saroyan Theatre Mon, Mar 15 - Tue, Mar 16, 2027"
           ]
         },
         {
@@ -325,7 +293,7 @@
           "end": "2027-03-21",
           "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
           "evidence": [
-            "Shen Yun Dance Saroyan Theatre Sat, Mar 20 - Sun, Mar 21, 2027"
+            "Shen Yun Shen Yun Dance Saroyan Theatre Sat, Mar 20 - Sun, Mar 21, 2027"
           ]
         },
         {
@@ -336,7 +304,7 @@
           "end": "2027-06-09",
           "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
           "evidence": [
-            "A Beautiful Noise: The Neil Diamond Musical Musicals Saroyan Theatre Tue, Jun 8 - Wed, Jun 9, 2027"
+            "A Beautiful Noise: The Neil Diamond Musical A Beautiful Noise: The Neil Diamond Musical Musicals Saroyan Theatre Tue, Jun 8 - Wed, Jun 9, 2027"
           ]
         }
       ],
@@ -347,17 +315,7 @@
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
         {
-          "title": "World Ballet Company: The Sleeping Beauty with a Live Orchestra",
-          "action": "withheld",
-          "reason": "possible duplicate"
-        },
-        {
           "title": "The Bodyguard",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "Shen Yun",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
@@ -387,7 +345,7 @@
         {
           "title": "Yo Te Esperaba: An Abolition Story",
           "kind": "performance",
-          "venue": "Fresno State University Theatre",
+          "venue": "Dennis and Cheryl Woods Theatre",
           "start": "2027-03-11",
           "end": "2027-03-14",
           "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
@@ -398,7 +356,7 @@
         {
           "title": "The Shawshank Redemption",
           "kind": "performance",
-          "venue": "Fresno State University Theatre",
+          "venue": "John W. Wright Theatre",
           "start": "2027-04-30",
           "end": "2027-05-08",
           "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
@@ -421,11 +379,6 @@
       "changes": [
         {
           "title": "Yo Te Esperaba: An Abolition Story",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "The Shawshank Redemption",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
@@ -645,6 +598,12 @@
   ],
   "socialStatus": "Not checked: official social API access is not configured.",
   "posterStatus": "Existing posters preserved; new artwork needs separate verification.",
-  "expirations": [],
-  "completedAt": "2026-12-06T08:17:36.245Z"
+  "expirations": [
+    {
+      "id": "christmas-double-feature-kings-players",
+      "title": "A Christmas Double Feature",
+      "run": "November 20–December 6"
+    }
+  ],
+  "completedAt": "2026-12-07T14:23:19.274Z"
 }
