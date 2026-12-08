@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "December 7, 2026",
+  "checkedAt": "December 8, 2026",
   "verifiedAt": "December 7, 2026",
-  "reviewedAt": "December 7, 2026",
-  "reviewSummary": "Last updated: December 7, 2026",
+  "reviewedAt": "December 8, 2026",
+  "reviewSummary": "Last updated: December 8, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -166,7 +166,10 @@
       "detailsUrl": "https://tickets.cmtworks.com/eventperformances.asp?evt=118",
       "organizationId": "cmt-fresno",
       "verifiedDate": "2026-12-07",
-      "evidence": ["Official event118 is Matilda - 2026, Children's Musical Theaterworks, Veterans Memorial Auditorium, 2425 Fresno St., Fresno CA93721.", "Public official performance inventory737/741/738/742: December11,2026 7:30PM; December12 2PM/7:30PM; December13 2PM. All TimeZone PST."]
+      "evidence": [
+        "Official event118 is Matilda - 2026, Children's Musical Theaterworks, Veterans Memorial Auditorium, 2425 Fresno St., Fresno CA93721.",
+        "Public official performance inventory737/741/738/742: December11,2026 7:30PM; December12 2PM/7:30PM; December13 2PM. All TimeZone PST."
+      ]
     },
     {
       "id": "hunchback-reedley-2027",
@@ -183,7 +186,10 @@
       "detailsUrl": "https://www.mtishows.com/productions-map.php?node_id=134613&t=1750633618",
       "organizationId": "reedley-river-city",
       "verifiedDate": "2026-12-07",
-      "evidence": ["The Hunchback Of Notre Dame | Reedley Opera House | Reedley, CA | Mar 5, 2027 to Mar 21, 2027", "MTI production231111 identifies Reedley River City Theatre Company, 1720 10th Street, Reedley CA93654."]
+      "evidence": [
+        "The Hunchback Of Notre Dame | Reedley Opera House | Reedley, CA | Mar 5, 2027 to Mar 21, 2027",
+        "MTI production231111 identifies Reedley River City Theatre Company, 1720 10th Street, Reedley CA93654."
+      ]
     },
     {
       "id": "music-man-reedley-2027",
@@ -200,7 +206,10 @@
       "detailsUrl": "https://mtishows.com/productions-map.php?node_id=517&t=1757178347",
       "organizationId": "reedley-river-city",
       "verifiedDate": "2026-12-07",
-      "evidence": ["The Music Man | Reedley Opera House | Reedley, CA | Jul 23, 2027 to Aug 8, 2027", "MTI production238575 identifies Reedley River City Theatre Company, 1720 10th Street, Reedley CA93654."]
+      "evidence": [
+        "The Music Man | Reedley Opera House | Reedley, CA | Jul 23, 2027 to Aug 8, 2027",
+        "MTI production238575 identifies Reedley River City Theatre Company, 1720 10th Street, Reedley CA93654."
+      ]
     },
     {
       "id": "christmas-carol-reedley-2027",
@@ -217,7 +226,10 @@
       "detailsUrl": "https://www.mtishows.com/productions-map.php?show_id=849",
       "organizationId": "reedley-river-city",
       "verifiedDate": "2026-12-07",
-      "evidence": ["A Christmas Carol | Reedley Opera House | Reedley, CA | Dec 3, 2027 to Dec 19, 2027", "MTI production231258 identifies Reedley River City Theatre Company, 1720 10th Street, Reedley CA93654."]
+      "evidence": [
+        "A Christmas Carol | Reedley Opera House | Reedley, CA | Dec 3, 2027 to Dec 19, 2027",
+        "MTI production231258 identifies Reedley River City Theatre Company, 1720 10th Street, Reedley CA93654."
+      ]
     },
     {
       "id": "barn-christmas-cabaret-2026",
