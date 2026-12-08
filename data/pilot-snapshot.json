@@ -596,7 +596,7 @@
       "run": "April 16–25, 2027",
       "next": "Fri, Apr 16 · 7:30 PM",
       "performanceCount": "6 performances",
-      "description": "A cheerleading sleepover turns into a pop-rock murder mystery in this energetic musical comedy.",
+      "description": "A cheerleading sleepover turns into a pop-rock murder mystery. Lindsay's explicitly dated 2026–27 season lists April 16–25, 2027; an undated detail page gives different dates. Confirm the schedule with Lindsay before attending.",
       "status": "soon",
       "sourceUrl": "https://www.lindsaycommunitytheater.com/theater-season",
       "detailsUrl": "https://www.lindsaycommunitytheater.com/theater-season",
@@ -964,7 +964,7 @@
       "run": "January 27–28, 2027",
       "next": "Wed, Jan 27 · 7:00 PM",
       "performanceCount": "2 audition evenings",
-      "description": "Auditions for Lindsay's spring pop-rock musical mystery.",
+      "description": "Auditions for Lindsay's spring pop-rock musical mystery. The 2026–27 season lists January 27–28 at 7:00 PM; an undated detail page gives different dates. Confirm with Lindsay before attending.",
       "status": "auditions",
       "sourceUrl": "https://www.lindsaycommunitytheater.com/theater-season",
       "detailsUrl": "https://www.lindsaycommunitytheater.com/theater-season",
@@ -1243,17 +1243,17 @@
   "sources": [
     {
       "name": "Ice House Theatre",
-      "note": "December 6: all three configured website feeds returned HTTP403; readable official alternatives still confirm Holiday Cabaret December 11–13. Its four ticketed performance times remain unchanged. The Normal Heart remains expired; no new dated acting call verified.",
+      "note": "December 8: all three configured website feeds recovered HTTP200. Holiday Cabaret December 11–13 and its four ticketed times remain unchanged. The Normal Heart remains expired; no new dated acting call verified.",
       "waiting": false
     },
     {
       "name": "Encore Theatre",
-      "note": "December 7: three website feeds returned HTTP403; readable alternatives confirm Seussical auditions December 8/9 at 5:30 PM by grade group. Retained the prior verified Lion/Witch/Wardrobe title and December 11 at 6:30 PM schedule without fresh title corroboration; current ticket378197 still displays Spellbound Preshow. Confirm purchase details with Encore.",
+      "note": "December 8: website feeds recovered HTTP200. The homepage confirms Seussical auditions December 8, grades 3–6, and December 9, grades 7–12, both at 5:30 PM. Retained the prior verified Lion/Witch/Wardrobe title and December 11 at 6:30 PM schedule without fresh title corroboration; the production URL is a generic loading shell and ticket378197 still displays Spellbound Preshow. Confirm purchases with Encore.",
       "waiting": false
     },
     {
       "name": "Lindsay Community Theater",
-      "note": "November 6: specific Aladdin page lists May 21–30, corroborated as 2027 by MTI's licensed production listing, replacing the general season's May 15–24. Audition dates remain unresolved: specific page March 15–16 at 4 PM versus season March 16–17. Listing discloses the conflict without asserting either date as confirmed. All configured pages accessible; current social posts remain unverified because access is blocked.",
+      "note": "December 8: all configured feeds are accessible. Tigers' dated 2026–27 season lists April 16–25 and January 27/28 auditions at 7 PM; an undated detail page instead lists March performances and February auditions. Retained the clearly dated season cautiously and added confirmation warnings, not an inferred replacement year. Aladdin's May 21–30 run remains corroborated by MTI; its audition-date conflict is unresolved. Current social posts remain inaccessible.",
       "waiting": false
     },
     {
@@ -1278,7 +1278,7 @@
     },
     {
       "name": "Saroyan Theatre",
-      "note": "December 7: Broadway's five feeds recovered HTTP200; direct ATG feeds returned HTTP403 but readable official alternatives retain Elmo February 18 at 6 PM. Simon's 7/7:30 PM conflict remains unresolved. Swan Lake June 10 is still absent from both producer pages, with no cancellation announced; retained cautiously. Legacy venue URLs redirect to a JavaScript calendar shell.",
+      "note": "December 8: direct ATG feeds recovered HTTP200; Broadway's five feeds returned HTTP403. Readable official alternatives retain the existing stage inventory and Elmo February 18 at 6 PM. Simon's 7/7:30 PM conflict remains unresolved. Swan Lake June 10 is still absent from both producer pages, with no cancellation announced; retained cautiously. Legacy venue URLs redirect to a JavaScript calendar shell.",
       "waiting": false
     },
     {
@@ -1293,37 +1293,37 @@
     },
     {
       "name": "Redwood High School",
-      "note": "December 7: direct school and district calendar requests returned HTTP403. A readable homepage supplies no new theater dates; future-calendar alternatives remain inaccessible. Retained previously verified Drama One Acts May 26–28, 2027, without claiming reconfirmation today. Its all-day entries supply no curtain times or venue.",
+      "note": "December 8: direct school and district calendar requests returned HTTP403. A readable homepage supplies no new theater dates; future-calendar alternatives remain inaccessible. Retained previously verified Drama One Acts May 26–28, 2027, without claiming reconfirmation today. Its all-day entries supply no curtain times or venue.",
       "waiting": false
     },
     {
       "name": "Mt. Whitney High School",
-      "note": "December 7: direct school/district calendar requests returned HTTP403 and readable homepage alternatives failed. Retained the previously verified Once Upon a Mattress announcement for February 2027 without fresh corroboration; exact performance dates remain unverified. The November audition is expired.",
+      "note": "December 8: direct school/district calendar requests returned HTTP403. The readable homepage recovered but supplies no new theater dates. Retained the prior Once Upon a Mattress announcement for February 2027 without fresh corroboration; exact performance dates remain unverified. The November audition is expired.",
       "waiting": false
     },
     {
       "name": "Golden West High School",
-      "note": "December 7: direct school and district requests returned HTTP403, but the readable VAPA calendar independently reconfirms The Nutcracker December 16–17 at 7 PM at Rotary Theater.",
+      "note": "December 8: direct school and district requests returned HTTP403, but the readable VAPA calendar independently reconfirms The Nutcracker December 16–17 at 7 PM at Rotary Theater.",
       "waiting": false
     },
     {
       "name": "El Diamante High School",
-      "note": "December 7: school/district calendar requests returned HTTP403 and readable alternatives failed. Retained previously verified Winter Musical January 21–23 and Spring Show April 8–10, 2027, without claiming reconfirmation today. Titles remain unannounced; duplicate April 8 entries count once.",
+      "note": "December 8: direct school/district calendar requests returned HTTP403. The readable homepage recovered without new theater dates; future-calendar alternatives remain inaccessible. Retained prior Winter Musical January 21–23 and Spring Show April 8–10, 2027, without fresh corroboration. Titles remain unannounced; duplicate April 8 entries count once.",
       "waiting": false
     },
     {
       "name": "Kings Players",
-      "note": "December 7: Christmas Double Feature closed December 6 and is expired. The specific ticket inventory has no remaining performances. The homepage returned HTTP403; monitoring continues for future shows and auditions.",
+      "note": "December 8: the homepage recovered HTTP200. Christmas Double Feature closed December 6 and remains expired; its specific ticket inventory has no remaining performances. Monitoring continues for future shows and auditions.",
       "waiting": false
     },
     {
       "name": "TCOE Theatre Company",
-      "note": "November 8: the official TCOE tickets page now explicitly confirms November 19 and 20 at 7 PM and November 21 at 1 PM and 7 PM at LJ Williams Theater. This corroborates the current 1 PM matinee inventory over older StudentEvents text. Linked Ludus ticketing still returns HTTP 403 to direct requests.",
+      "note": "December 8: public TCOE pages are accessible; linked Ludus returned HTTP403. Summer 2027 Singin' in the Rain remains announced without exact performance or audition dates. General/tentative summer timing and untitled camp culminating performances do not establish a dated production. November Dragon performances remain expired.",
       "waiting": false
     },
     {
       "name": "CenterStage Clovis Community Theatre",
-      "note": "December 7: four website feeds returned HTTP403; readable official alternatives add no newly dated future show or acting call. Linked Arts People inventory is reachable but Bandstand has no remaining performances and remains expired.",
+      "note": "December 8: all four website feeds recovered HTTP200 and linked Arts People inventory is reachable. Season and volunteer pages add no newly dated future show or acting call; Bandstand has no remaining performances and remains expired.",
       "waiting": false
     },
     {
