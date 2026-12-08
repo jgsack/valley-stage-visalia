@@ -339,6 +339,24 @@
       "secondaryHosts": [
         "app.arts-people.com"
       ]
+    },
+    {
+      "id": "cmt-fresno",
+      "name": "Children's Musical Theaterworks",
+      "city": "Fresno",
+      "distanceMiles": 40,
+      "status": "active",
+      "officialUrls": [
+        "https://www.cmtworks.org/",
+        "https://www.cmtworks.org/2020-season",
+        "https://www.cmtworks.org/auditions",
+        "https://tickets.cmtworks.com/",
+        "https://tickets.cmtworks.com/eventperformances.asp?evt=118",
+        "https://tickets.cmtworks.com/include/widgets/events/performancelist.asp?action=perf&page=1"
+      ],
+      "socialDiscoveryTerms": ["audition", "auditions", "casting", "season", "show", "Matilda"],
+      "officialSocialAccounts": [{"platform":"facebook","handle":"@CMTworks","url":"https://www.facebook.com/pg/CMTworks/"}],
+      "secondaryHosts": ["tickets.cmtworks.com"]
     }
   ],
   "requiredFields": [

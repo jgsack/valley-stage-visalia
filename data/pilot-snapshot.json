@@ -152,6 +152,74 @@
   },
   "shows": [
     {
+      "id": "matilda-cmt-fresno-2026",
+      "title": "Matilda",
+      "theater": "Children's Musical Theaterworks",
+      "city": "Fresno",
+      "distance": 40,
+      "run": "December 11–13, 2026",
+      "next": "Fri, Dec 11 · 7:30 PM",
+      "performanceCount": "4 listed performances",
+      "description": "Children's Musical Theaterworks presents Matilda at Veterans Memorial Auditorium, 2425 Fresno Street. Remaining ticketed performances: December 11 at 7:30 PM, December 12 at 2:00 and 7:30 PM, and December 13 at 2:00 PM. The listed range describes verified remaining dates, not an inferred opening date.",
+      "status": "soon",
+      "sourceUrl": "https://tickets.cmtworks.com/eventperformances.asp?evt=118",
+      "detailsUrl": "https://tickets.cmtworks.com/eventperformances.asp?evt=118",
+      "organizationId": "cmt-fresno",
+      "verifiedDate": "2026-12-07",
+      "evidence": ["Official event118 is Matilda - 2026, Children's Musical Theaterworks, Veterans Memorial Auditorium, 2425 Fresno St., Fresno CA93721.", "Public official performance inventory737/741/738/742: December11,2026 7:30PM; December12 2PM/7:30PM; December13 2PM. All TimeZone PST."]
+    },
+    {
+      "id": "hunchback-reedley-2027",
+      "title": "The Hunchback of Notre Dame",
+      "theater": "Reedley's River City Theatre Company",
+      "city": "Reedley",
+      "distance": 34,
+      "run": "March 5–21, 2027",
+      "next": "Fri, Mar 5",
+      "performanceCount": "Run announced",
+      "description": "Reedley River City Theatre Company presents The Hunchback of Notre Dame at Reedley Opera House, 1720 10th Street. The licensor confirms the March 5–21 run; individual performance dates and curtain times have not yet been verified.",
+      "status": "soon",
+      "sourceUrl": "https://www.mtishows.com/productions-map.php?node_id=134613&t=1750633618",
+      "detailsUrl": "https://www.mtishows.com/productions-map.php?node_id=134613&t=1750633618",
+      "organizationId": "reedley-river-city",
+      "verifiedDate": "2026-12-07",
+      "evidence": ["The Hunchback Of Notre Dame | Reedley Opera House | Reedley, CA | Mar 5, 2027 to Mar 21, 2027", "MTI production231111 identifies Reedley River City Theatre Company, 1720 10th Street, Reedley CA93654."]
+    },
+    {
+      "id": "music-man-reedley-2027",
+      "title": "The Music Man",
+      "theater": "Reedley's River City Theatre Company",
+      "city": "Reedley",
+      "distance": 34,
+      "run": "July 23–August 8, 2027",
+      "next": "Fri, Jul 23",
+      "performanceCount": "Run announced",
+      "description": "Reedley River City Theatre Company presents The Music Man at Reedley Opera House, 1720 10th Street. The licensor confirms July 23–August 8; individual performance dates and curtain times have not yet been verified.",
+      "status": "soon",
+      "sourceUrl": "https://mtishows.com/productions-map.php?node_id=517&t=1757178347",
+      "detailsUrl": "https://mtishows.com/productions-map.php?node_id=517&t=1757178347",
+      "organizationId": "reedley-river-city",
+      "verifiedDate": "2026-12-07",
+      "evidence": ["The Music Man | Reedley Opera House | Reedley, CA | Jul 23, 2027 to Aug 8, 2027", "MTI production238575 identifies Reedley River City Theatre Company, 1720 10th Street, Reedley CA93654."]
+    },
+    {
+      "id": "christmas-carol-reedley-2027",
+      "title": "A Christmas Carol",
+      "theater": "Reedley's River City Theatre Company",
+      "city": "Reedley",
+      "distance": 34,
+      "run": "December 3–19, 2027",
+      "next": "Fri, Dec 3",
+      "performanceCount": "Run announced",
+      "description": "Reedley River City Theatre Company presents A Christmas Carol at Reedley Opera House, 1720 10th Street. The licensor confirms December 3–19; individual performance dates and curtain times have not yet been verified.",
+      "status": "soon",
+      "sourceUrl": "https://www.mtishows.com/productions-map.php?show_id=849",
+      "detailsUrl": "https://www.mtishows.com/productions-map.php?show_id=849",
+      "organizationId": "reedley-river-city",
+      "verifiedDate": "2026-12-07",
+      "evidence": ["A Christmas Carol | Reedley Opera House | Reedley, CA | Dec 3, 2027 to Dec 19, 2027", "MTI production231258 identifies Reedley River City Theatre Company, 1720 10th Street, Reedley CA93654."]
+    },
+    {
       "id": "barn-christmas-cabaret-2026",
       "title": "Christmas Cabaret – BTYP Fundraiser",
       "theater": "Porterville Barn Theater",
@@ -255,7 +323,7 @@
       "city": "Tulare",
       "distance": 10,
       "run": "December 4–13, 2026",
-      "next": "Sun, Dec 6 · 2:00 PM",
+      "next": "Fri, Dec 11 · 6:30 PM",
       "performanceCount": "6 performances",
       "description": "Encore's Stages production, adapted by Don Quinn from the story by C. S. Lewis and directed by Megan Elick Jackson. December 4, 5, 11 and 12 at 6:30 PM; December 6 and 13 at 2:00 PM. At Encore Theatre, 324 S. N Street, Tulare.",
       "status": "now",
@@ -374,7 +442,7 @@
       "city": "Lindsay",
       "distance": 17,
       "run": "December 4–13",
-      "next": "Sun, Dec 6 · 2:00 PM",
+      "next": "Fri, Dec 11 · 7:00 PM",
       "performanceCount": "6 performances",
       "description": "Lindsay's holiday production gives young performers a chance to tell the classic Nutcracker story.",
       "status": "now",
@@ -390,7 +458,7 @@
       "city": "Reedley",
       "distance": 34,
       "run": "December 5–20",
-      "next": "Sun, Dec 6 · 2:00 PM",
+      "next": "Fri, Dec 11 · 7:00 PM",
       "performanceCount": "8 performances",
       "description": "The Cat in the Hat guides Jojo through a colorful musical adventure featuring Horton, the Whos, and other Dr. Seuss favorites.",
       "status": "now",
@@ -674,7 +742,7 @@
       "city": "Fresno",
       "distance": 46,
       "run": "November 20, 2026–January 17, 2027",
-      "next": "Sun, Dec 6 · 1:30 PM",
+      "next": "Thu, Dec 10 · 7:30 PM",
       "performanceCount": "Run announced",
       "description": "The irreverent fairy-tale musical follows Shrek, Donkey, and Princess Fiona on a big-hearted quest that turns storybook expectations upside down.",
       "status": "now",
@@ -1158,27 +1226,6 @@
         "Spring 2027 Mainstage Auditions Monday, January 25, 2027 | 6:00 PM – 9:00 PM John W. Wright Theatre | Speech Arts Building | Fresno State"
       ],
       "verifiedDate": "2026-12-04"
-    },
-    {
-      "id": "roger-rockas-7d5e766f13d4",
-      "title": "Private Lives and Ripcord Auditions",
-      "theater": "Roger Rocka's / Good Company Players",
-      "city": "Fresno",
-      "distance": 46,
-      "run": "December 12, 2026",
-      "next": "Sat, Dec 12",
-      "performanceCount": "See audition details",
-      "description": "Private Lives and Ripcord Auditions at 2nd Space Theatre. See the official page for the complete schedule and details.",
-      "status": "auditions",
-      "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
-      "detailsUrl": "https://www.gcplayers.com/gcp-audition-calendar",
-      "organizationId": "roger-rockas",
-      "aiManaged": true,
-      "evidence": [
-        "OPEN AUDITIONS - Private Lives & Ripcord Saturday, December 12, 2026 10:00 AM 12:00 PM 2nd Space Theatre",
-        "Auditions for Private Lives and Ripcord will be held on December 12, 2026 at 2nd Space Theatre at 10AM."
-      ],
-      "verifiedDate": "2026-12-07"
     }
   ],
   "sources": [
@@ -1189,7 +1236,7 @@
     },
     {
       "name": "Encore Theatre",
-      "note": "December 6: three website feeds returned HTTP403; readable alternatives retain the Seussical December 8/9 audition announcement at 5:30 PM by grade group. Retained the prior verified Lion/Witch/Wardrobe December 6 at 2 PM schedule without claiming fresh title corroboration: its production URL is a generic loading shell and ticket378197 displays Spellbound Preshow. Confirm purchase details with Encore.",
+      "note": "December 7: three website feeds returned HTTP403; readable alternatives confirm Seussical auditions December 8/9 at 5:30 PM by grade group. Retained the prior verified Lion/Witch/Wardrobe title and December 11 at 6:30 PM schedule without fresh title corroboration; current ticket378197 still displays Spellbound Preshow. Confirm purchase details with Encore.",
       "waiting": false
     },
     {
@@ -1204,7 +1251,7 @@
     },
     {
       "name": "Reedley River City Theatre",
-      "note": "December 6: Seussical continues December 5–20, with today's 2 PM matinee corroborated by the official season and Sunday curtain-time FAQ. Earlier 2026 productions remain expired. Ticket pages return JavaScript shells, not evidence of no performances.",
+      "note": "December 7: Seussical continues December 5–20; next listed evening December 11 at 7 PM. Full MTI primary records newly confirm Reedley's 2027 Hunchback March 5–21, Music Man July 23–August 8 and Christmas Carol December 3–19, explicitly identifying River City Theatre Company at Reedley Opera House. No times or artwork inferred for those future runs. A secondary Hunchback audition lead already expired December 6.",
       "waiting": false
     },
     {
@@ -1219,7 +1266,7 @@
     },
     {
       "name": "Saroyan Theatre",
-      "note": "December 6: restored Elmo's February 18 curtain to 6 PM after ATG's schedule and specific ticket labels agreed. Simon's 7/7:30 PM conflict remains unresolved. Swan Lake June 10 is still absent from both producer pages, with no cancellation announced; retained cautiously. Broadway feeds returned HTTP403; ATG access is intermittent but readable official alternatives work. Legacy venue URLs redirect to a JavaScript calendar shell.",
+      "note": "December 7: Broadway's five feeds recovered HTTP200; direct ATG feeds returned HTTP403 but readable official alternatives retain Elmo February 18 at 6 PM. Simon's 7/7:30 PM conflict remains unresolved. Swan Lake June 10 is still absent from both producer pages, with no cancellation announced; retained cautiously. Legacy venue URLs redirect to a JavaScript calendar shell.",
       "waiting": false
     },
     {
@@ -1234,27 +1281,27 @@
     },
     {
       "name": "Redwood High School",
-      "note": "December 5: direct school and district calendar requests returned HTTP403. A readable homepage alternative supplies no new theater dates. Retained previously verified Drama One Acts May 26–28, 2027, without claiming reconfirmation today. Its all-day entries supply no curtain times or venue.",
+      "note": "December 7: direct school and district calendar requests returned HTTP403. A readable homepage supplies no new theater dates; future-calendar alternatives remain inaccessible. Retained previously verified Drama One Acts May 26–28, 2027, without claiming reconfirmation today. Its all-day entries supply no curtain times or venue.",
       "waiting": false
     },
     {
       "name": "Mt. Whitney High School",
-      "note": "December 5: direct school and district calendar requests returned HTTP403. A readable homepage alternative supplies no new theater dates. Retained the previously verified Once Upon a Mattress announcement for February 2027; exact performance dates remain unverified. The November audition is expired.",
+      "note": "December 7: direct school/district calendar requests returned HTTP403 and readable homepage alternatives failed. Retained the previously verified Once Upon a Mattress announcement for February 2027 without fresh corroboration; exact performance dates remain unverified. The November audition is expired.",
       "waiting": false
     },
     {
       "name": "Golden West High School",
-      "note": "December 5: direct school and district requests returned HTTP403, but the readable VAPA calendar independently reconfirms The Nutcracker December 16–17 at 7 PM at Rotary Theater.",
+      "note": "December 7: direct school and district requests returned HTTP403, but the readable VAPA calendar independently reconfirms The Nutcracker December 16–17 at 7 PM at Rotary Theater.",
       "waiting": false
     },
     {
       "name": "El Diamante High School",
-      "note": "December 5: school and district calendar requests returned HTTP403. The readable homepage supplies no new theater dates and future-calendar alternatives remain inaccessible. Retained previously verified Winter Musical January 21–23 and Spring Show April 8–10, 2027, without claiming reconfirmation today. Titles remain unannounced; duplicate April 8 entries count once.",
+      "note": "December 7: school/district calendar requests returned HTTP403 and readable alternatives failed. Retained previously verified Winter Musical January 21–23 and Spring Show April 8–10, 2027, without claiming reconfirmation today. Titles remain unannounced; duplicate April 8 entries count once.",
       "waiting": false
     },
     {
       "name": "Kings Players",
-      "note": "December 6: the homepage returned HTTP403, but official ticket inventory confirms today's final Christmas Double Feature matinee at 2 PM. It is sold out, not canceled; retained through its published closing date.",
+      "note": "December 7: Christmas Double Feature closed December 6 and is expired. The specific ticket inventory has no remaining performances. The homepage returned HTTP403; monitoring continues for future shows and auditions.",
       "waiting": false
     },
     {
@@ -1264,7 +1311,12 @@
     },
     {
       "name": "CenterStage Clovis Community Theatre",
-      "note": "November 28: all four website feeds recovered HTTP200; linked Arts People inventory is reachable. Bandstand closed November 21 and remains expired. No new dated acting audition verified.",
+      "note": "December 7: four website feeds returned HTTP403; readable official alternatives add no newly dated future show or acting call. Linked Arts People inventory is reachable but Bandstand has no remaining performances and remains expired.",
+      "waiting": false
+    },
+    {
+      "name": "Children's Musical Theaterworks",
+      "note": "December 7: newly monitored. Official event118 and its public ticket widget confirm four remaining Matilda performances December 11–13 at Fresno's Veterans Memorial Auditorium. A conflicting licensor Music Man record is withheld. A linked Spelling Bee audition form has no explicit year, so no dated call is inferred. Distance is approximately 40 straight-line miles from Visalia.",
       "waiting": false
     }
   ]

@@ -56,6 +56,19 @@ test("expired curated auditions cannot suppress the next season's call", () => {
   merge(snapshot,source,[fresh],"2026-10-31");
   assert.equal(snapshot.shows.length,1);
 });
+
+test("audition title aliases normalize open prefixes and ampersands without duplicating a curated call", () => {
+  const curated={id:"private-ripcord",title:"OPEN AUDITIONS - Private Lives & Ripcord",theater:"Test Theatre",organizationId:source.id,run:"December 12, 2026",next:"Sat, Dec 12 · 10:00 AM",performanceCount:"Open audition · 10:00 AM–noon",status:"auditions",sourceUrl:pages[0].url,aiManaged:false};
+  const snapshot={shows:[curated]};
+  const fresh={...event,title:"Private Lives and Ripcord Auditions",kind:"audition",start:"2026-12-12",end:"2026-12-12"};
+  assert.equal(merge(snapshot,source,[fresh],"2026-12-07")[0].action,"retained");
+  assert.deepEqual(snapshot.shows,[curated]);
+  assert.equal(snapshot.shows[0].next,"Sat, Dec 12 · 10:00 AM");
+  assert.equal(merge(snapshot,source,[{...fresh,title:"Private Lives and Ripcord"}],"2026-12-07")[0].action,"retained");
+  assert.equal(snapshot.shows.length,1);
+  assert.equal(merge(snapshot,source,[{...fresh,kind:"performance"}],"2026-12-07")[0].action,"added");
+  assert.equal(snapshot.shows.length,2);
+});
 test("expiration respects inclusive end dates, lists, years and undated announcements", () => {
   assert.equal(publishedRunEnd("October 7, 8 & 10, 2026"),"2026-10-10");
   assert.equal(publishedRunEnd("November 20, 2026–January 17, 2027"),"2027-01-17");

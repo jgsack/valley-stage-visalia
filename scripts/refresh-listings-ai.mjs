@@ -5,7 +5,7 @@ import { resolve } from "node:path";
 
 export const today = () => new Intl.DateTimeFormat("en-CA", {timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 const clean = s => String(s ?? "").replace(/\s+/g," ").trim();
-const key = s => clean(s).toLowerCase().replace(/[^a-z0-9]/g,"").replace(/^the/,"").replace(/auditions?|themusical/g,"").replace(/^lafnutcracker$/, "livelyartsfoundationthenutcracker");
+const key = s => clean(s).toLowerCase().replace(/&/g,"and").replace(/^open\s+auditions?\b[\s:–-]+(?=\S)/,"").replace(/[^a-z0-9]/g,"").replace(/^the/,"").replace(/auditions?|themusical/g,"").replace(/^lafnutcracker$/, "livelyartsfoundationthenutcracker");
 // Legacy yearless records belong to 2026, as in the public date filter.
 export function publishedRunEnd(run) {
   const months = ["January","February","March","April","May","June","July","August","September","October","November","December"];
