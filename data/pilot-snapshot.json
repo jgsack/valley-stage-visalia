@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "December 9, 2026",
-  "verifiedAt": "December 7, 2026",
+  "verifiedAt": "December 9, 2026",
   "reviewedAt": "December 9, 2026",
   "reviewSummary": "Last updated: December 9, 2026",
   "socialDiscovery": {
@@ -151,6 +151,23 @@
     ]
   },
   "shows": [
+    {
+      "id": "nutty-nutcracker-selma-2026",
+      "title": "A Nutty Nutcracker",
+      "theater": "Selma Arts Center",
+      "city": "Selma",
+      "distance": 31,
+      "run": "December 12–13, 2026",
+      "next": "Sat, Dec 12 · 4:00 PM",
+      "performanceCount": "3 performances · sold out",
+      "description": "The Dancing School presents a family ballet at Selma Arts Center, 1935 High Street. Performances are December 12 at 4 PM and 7 PM, and December 13 at 2 PM. All three are sold out; the producer asks patrons to contact the studio directly about possible availability rather than use the ticket website waiting list.",
+      "status": "soon",
+      "sourceUrl": "https://www.dancingschoolofselma.com/",
+      "detailsUrl": "https://stagestubs.com/us/the-dancing-school/a-nutty-nutcracker-2026",
+      "organizationId": "selma-arts",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-09"
+    },
     {
       "id": "matilda-cmt-fresno-2026",
       "title": "Matilda",
@@ -534,7 +551,7 @@
       "run": "February 26–March 7, 2027",
       "next": "Fri, Feb 26 · 7:30 PM",
       "performanceCount": "6 performances",
-      "description": "Jason Robert Brown's intimate musical follows a relationship from two directions, with one story moving forward and the other backward.",
+      "description": "Jason Robert Brown's intimate musical follows a relationship from two directions, with one story moving forward and the other backward. These previously verified dates are retained cautiously: the current season page no longer lists the production and its detail page is generic. Confirm the schedule with Lindsay before making plans.",
       "status": "soon",
       "sourceUrl": "https://www.lindsaycommunitytheater.com/theater-season",
       "detailsUrl": "https://www.lindsaycommunitytheater.com/theater-season/hot-dog-melodrama"
@@ -1204,7 +1221,7 @@
       "city": "Tulare",
       "distance": 10,
       "run": "December 8–9, 2026",
-      "next": "Tue, Dec 8 · 5:30 PM",
+      "next": "Wed, Dec 9 · 5:30 PM",
       "performanceCount": "2 grade-specific audition sessions",
       "description": "Students in grades 3–12 are invited to audition for Encore's spring Stages production. Grades 3–6 audition December 8; grades 7–12 audition December 9. Both sessions begin at 5:30 PM. See Encore's official announcement for attendance requirements.",
       "status": "auditions",
@@ -1248,12 +1265,12 @@
     },
     {
       "name": "Encore Theatre",
-      "note": "December 8: website feeds recovered HTTP200. The homepage confirms Seussical auditions December 8, grades 3–6, and December 9, grades 7–12, both at 5:30 PM. Retained the prior verified Lion/Witch/Wardrobe title and December 11 at 6:30 PM schedule without fresh title corroboration; the production URL is a generic loading shell and ticket378197 still displays Spellbound Preshow. Confirm purchases with Encore.",
+      "note": "December 9: the remaining Seussical audition session is today at 5:30 PM for grades 7–12, confirmed by the homepage. All website feeds are accessible. The prior Lion/Witch/Wardrobe title remains uncorroborated by the generic production page and ticket378197, which says Spellbound Preshow; confirm purchases with Encore. The January 3 director-proposal deadline is not an acting audition.",
       "waiting": false
     },
     {
       "name": "Lindsay Community Theater",
-      "note": "December 8: all configured feeds are accessible. Tigers' dated 2026–27 season lists April 16–25 and January 27/28 auditions at 7 PM; an undated detail page instead lists March performances and February auditions. Retained the clearly dated season cautiously and added confirmation warnings, not an inferred replacement year. Aladdin's May 21–30 run remains corroborated by MTI; its audition-date conflict is unresolved. Current social posts remain inaccessible.",
+      "note": "December 9: all configured feeds are accessible. The Last 5 Years is absent from the current season page and its detail page is generic; retained prior performance dates cautiously, without adding auditions from stale search-indexed text or inferring cancellation. Tigers' dated season versus undated detail-page conflict and Aladdin's audition-date conflict persist. Current social posts remain inaccessible.",
       "waiting": false
     },
     {
@@ -1268,7 +1285,7 @@
     },
     {
       "name": "Selma Arts Center",
-      "note": "December 1: full MTI primary licensor lists confirm Shrek JR February 18–28, Frozen March 26–April 17 and Come From Away May 28–June 19, 2027 at Selma Arts Center. Added those runs without invented times or artwork. Mean Girls remains verified from its official announcement. Selma website feeds still returnedHTTP403; other indexed season/audition leads remain unverified.",
+      "note": "December 9: added The Dancing School's A Nutty Nutcracker at Selma Arts Center, December 12 at 4/7 PM and December 13 at 2 PM, from the producer and linked Stage Stubs inventory. All three performances are sold out. Full MTI records reconfirm the three saved 2027 runs. Selma website feeds remain HTTP403; Mean Girls retains its prior official announcement evidence, not a freshly accessed social post.",
       "waiting": false
     },
     {
