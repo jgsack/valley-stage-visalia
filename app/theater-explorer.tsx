@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import snapshot from "../data/pilot-snapshot.json";
 import { currentShows, pacificDay } from "./show-dates";
+import { isHolidaySeason } from "./holiday-theme";
 
 type ViewMode = "now" | "soon" | "auditions";
 
@@ -101,6 +102,7 @@ function matchesSource(show: Show, sourceName: string) {
 export function TheaterExplorer() {
   const [data, setData] = useState<Snapshot>(snapshot);
   const [today, setToday] = useState(() => pacificDay());
+  const holidaySeason = isHolidaySeason(today);
   const shows = useMemo(() => currentShows(data.shows as Show[], today), [data.shows, today]);
   const [view, setView] = useState<ViewMode>(
     shows.some((show) => show.status === "now") ? "now" : "soon",
@@ -219,7 +221,7 @@ export function TheaterExplorer() {
   }
 
   return (
-    <main className="site-shell">
+    <main className={`site-shell${holidaySeason ? " holiday-theme" : ""}`}>
       <header className="topbar">
         <a className="brand" href="#top" aria-label="Valley Stage home">
           <span className="brand-mark" aria-hidden="true">V</span>
@@ -234,6 +236,16 @@ export function TheaterExplorer() {
           <span className="live-indicator">Agents watching</span>
         </nav>
       </header>
+
+      {holidaySeason ? (
+        <div className="holiday-welcome">
+          <div className="holiday-lights" aria-hidden="true">
+            {Array.from({ length: 16 }, (_, index) => <span key={index} />)}
+          </div>
+          <p><span aria-hidden="true">✦</span> Let the season take the stage <span aria-hidden="true">✦</span></p>
+          <span>A little local theater. A little holiday magic.</span>
+        </div>
+      ) : null}
 
       <section className="hero" id="top">
         <div>

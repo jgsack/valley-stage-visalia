@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import { currentShows, pacificDay } from "../app/show-dates.ts";
+import { isHolidaySeason } from "../app/holiday-theme.ts";
 
 const snapshot = JSON.parse(
   readFileSync(new URL("../data/pilot-snapshot.json", import.meta.url), "utf8"),
@@ -22,6 +23,11 @@ test("renders the Valley Stage prototype", async () => {
   const response = await render();
   assert.equal(response.status, 200);
   const html = await response.text();
+  assert.equal(html.includes("holiday-theme"), isHolidaySeason(pacificDay()));
+  if (isHolidaySeason(pacificDay())) {
+    assert.match(html, /Let the season take the stage/);
+    assert.match(html, /class="holiday-lights" aria-hidden="true"/);
+  }
   assert.match(html, /<title>Valley Stage \| Live theater near Visalia<\/title>/i);
   const playingNow = currentShows(snapshot.shows, pacificDay()).filter((show) => show.status === "now");
   assert.ok(playingNow.length > 0);

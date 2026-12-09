@@ -239,6 +239,61 @@ a { color: inherit; }
 .footer-meta a { color: #f7f0e4; font-size: 12px; font-weight: 700; text-underline-offset: 4px; }
 .footer-meta a:hover, .footer-meta a:focus-visible { color: var(--gold); }
 
+/* A quiet holiday playbill: evergreen velvet, cranberry, and warm marquee lights.
+   Scoped to the seasonal shell so the regular design returns automatically. */
+.holiday-theme {
+  --ink: #172d27;
+  --wine: #9c3045;
+  --wine-dark: #702036;
+  --gold: #edc875;
+  --paper-light: #fffdf8;
+  --line: rgba(25, 66, 50, 0.17);
+  background: radial-gradient(ellipse at 95% 8%, #dcebe0 0, transparent 34rem), #f7faf5;
+}
+.holiday-theme .topbar { background: #153e32; border: 0; color: #fff8e7; max-width: none; }
+.holiday-theme .brand-copy span { color: #d6e4d8; }
+.holiday-theme .brand-mark { background: #9c3045; border: 1px solid #edc875; color: #fff8e7; }
+.holiday-theme .topnav a { color: #fff8e7; }
+.holiday-theme .topnav a:hover { color: #edc875; }
+.holiday-theme .live-indicator { background: #ffffff0d; border-color: #ffffff40; color: #fff8e7; }
+.holiday-theme .live-indicator::before { background: #edc875; box-shadow: 0 0 0 4px #edc87518; }
+.holiday-welcome { background: #153e32; color: #fff8e7; padding: 48px 20px 28px; position: relative; text-align: center; }
+.holiday-welcome p { font: italic clamp(23px, 3.8vw, 37px)/1.25 Georgia, serif; margin: 0 0 9px; }
+.holiday-welcome p span { color: #edc875; display: inline-block; font-size: 20px; margin: 0 12px; vertical-align: middle; }
+.holiday-welcome > span { color: #d8e7dd; font-size: 14px; letter-spacing: 0.025em; }
+.holiday-lights { align-items: flex-start; border-top: 2px solid #78917c; display: flex; height: 35px; justify-content: space-around; left: 0; pointer-events: none; position: absolute; right: 0; top: 7px; }
+.holiday-lights span { background: #f4cf7d; border-radius: 4px 4px 50% 50%; box-shadow: 0 0 14px #f4cf7d88; height: 13px; position: relative; top: 4px; width: 9px; }
+.holiday-lights span::before { background: #78917c; content: ""; height: 5px; left: 3px; position: absolute; top: -5px; width: 3px; }
+.holiday-lights span:nth-child(3n + 2) { background: #e8979c; box-shadow: 0 0 14px #e8979c80; top: 10px; }
+.holiday-lights span:nth-child(3n) { background: #a8d1bb; box-shadow: 0 0 14px #a8d1bb80; top: 7px; }
+.holiday-theme .hero { padding-top: 54px; padding-bottom: 54px; }
+.holiday-theme .hero h1 { color: #153e32; }
+.holiday-theme .hero-copy p { color: #435b4f; }
+.holiday-theme .marquee-section { border-top: 3px solid #edc875; background: #172d27; }
+.holiday-theme .marquee-card { background: #213e34; border-color: #d6b46d55; }
+.holiday-theme .marquee-copy span, .holiday-theme .marquee-copy small { color: #e0e8dd; }
+.holiday-theme .explorer { background: #f7faf5; }
+.holiday-theme .tab.active { background: #153e32; }
+.holiday-theme .radius-button.active { background: #dfebe0; }
+.holiday-theme .show-card { border-color: #c9d8c9; box-shadow: 0 3px 12px #173e3206; }
+.holiday-theme .theater-line { color: #863044; }
+.holiday-theme .primary-link { background: #863044; }
+.holiday-theme .primary-link:hover { background: #642035; }
+.holiday-theme .description { font-size: 16px; }
+.holiday-theme .details-list li { font-size: 14px; }
+.holiday-theme .details-list span:first-child { color: #67685e; }
+.holiday-theme .source-card { background: #fffdf8; }
+.holiday-theme .footer { background: #153e32; border-top: 3px solid #edc875; }
+.holiday-theme .footer span { color: #d5dfd4; }
+
+@media (max-width: 680px) {
+  .holiday-welcome { padding: 43px 16px 24px; }
+  .holiday-welcome p span { font-size: 14px; margin: 0 4px; }
+  .holiday-welcome > span { display: block; font-size: 13px; }
+  .holiday-theme .hero { padding-top: 38px; padding-bottom: 38px; }
+  .holiday-lights span:nth-child(even) { display: none; }
+}
+
 @media (max-width: 960px) {
   .hero { gap: 34px; grid-template-columns: 1fr; padding-top: 56px; }
   .hero-copy { border-left: 0; border-top: 1px solid var(--line); padding: 26px 0 0; }
