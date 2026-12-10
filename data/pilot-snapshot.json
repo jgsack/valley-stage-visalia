@@ -152,6 +152,49 @@
   },
   "shows": [
     {
+      "id": "cos-great-comet-auditions-december-2026",
+      "title": "Natasha, Pierre & The Great Comet of 1812 Auditions",
+      "theater": "College of the Sequoias Theatre",
+      "city": "Visalia",
+      "distance": 3,
+      "run": "December 10 & 12, 2026",
+      "next": "Thu, Dec 10 · 4:00 PM",
+      "performanceCount": "6 scheduled sessions · appointment required",
+      "description": "COS welcomes community members; no experience required. Book a 60-minute session: December 10 at 4, 5 or 6 PM, or December 12 at 10 AM, 11 AM or noon, in Sierra 812 (COS Choir Room). Complete the official form and book a slot; arrive 10 minutes early. Prepare a one-minute musical-theater song with sheet music and dress for a dance combination. December 13 callbacks are invitation-only. Questions: Professor Chris Mangels, Chrism@cos.edu.",
+      "status": "auditions",
+      "sourceUrl": "https://myemail.constantcontact.com/Happening-This-Week.html?aid=wl1tWU2tAsc&soid=1139260187967",
+      "detailsUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdAW1eoGZeROA9onTeBv1NrWDyKoCOuHXPz5PDM-L0CwUUdgA/viewform",
+      "organizationId": "cos",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-10",
+      "evidence": [
+        "COS Happening This Week, December 7–12, 2026: Natasha, Pierre & the Great Comet scheduled auditions December 10 and 12.",
+        "Visually inspected official newsletter flyer: complete the audition form and schedule your audition at bit.ly/COS-COMET; questions Professor Chris Mangels, Chrism@cos.edu.",
+        "Resolved official Google Form is created inside College of the Sequoias: December10 4/5/6PM, December12 10/11AM/noon; Sierra812 ChoirRoom; scheduled60minute sessions. December13 2–6PM callbacks invitation-only."
+      ]
+    },
+    {
+      "id": "cos-art-in-motion-december-2026",
+      "title": "Art in Motion",
+      "theater": "College of the Sequoias Theatre",
+      "city": "Visalia",
+      "distance": 3,
+      "run": "December 12, 2026",
+      "next": "Sat, Dec 12 · 1:00 PM",
+      "performanceCount": "2 performances · 1:00 and 7:00 PM",
+      "description": "College of the Sequoias Dance Department presents its Fall 2026 dance concert at COS Visalia Theater. Performances are December 12 at 1:00 and 7:00 PM. The college's current newsletter and official poster identify the title omitted from the generic ticket-page heading.",
+      "status": "soon",
+      "sourceUrl": "https://myemail.constantcontact.com/Happening-This-Week.html?aid=wl1tWU2tAsc&soid=1139260187967",
+      "detailsUrl": "https://app.arts-people.com/?show=377407",
+      "organizationId": "cos",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-10",
+      "evidence": [
+        "COS Happening This Week, December 7–12, 2026: College of the Sequoias Dance Department, Art In Motion, December12 COS Theater Visalia 1PM and7PM.",
+        "Visually inspected official poster: College of the Sequoias Dance Department presents Fall2026 Dance Concert Art in Motion, December12,2026 1PM and7PM, COS Visalia Theater."
+      ]
+    },
+    {
       "id": "nutty-nutcracker-selma-2026",
       "title": "A Nutty Nutcracker",
       "theater": "Selma Arts Center",
@@ -645,7 +688,7 @@
       "run": "April 30–May 8, 2027",
       "next": "Fri, Apr 30",
       "performanceCount": "South Valley premiere",
-      "description": "Dave Malloy's exuberant electro-pop musical draws a passionate, surprising love story from a section of Tolstoy's War and Peace.",
+      "description": "Dave Malloy's exuberant electro-pop musical draws a passionate, surprising love story from a section of Tolstoy's War and Peace. The season page lists April 30–May 8, while the newer official audition form includes an April 29 performance. Confirm the opening date with COS before making plans; the previously verified season range is retained here.",
       "status": "soon",
       "sourceUrl": "https://www.facebook.com/COSmusicdancetheatre/posts/pfbid0Mxn6KKD776WyEQSVvCuaX1hCxowNMnYngH29yD59hPaDDreP1P19UdZCrqdDj9cLl",
       "detailsUrl": "https://www.facebook.com/COSmusicdancetheatre/posts/pfbid0Mxn6KKD776WyEQSVvCuaX1hCxowNMnYngH29yD59hPaDDreP1P19UdZCrqdDj9cLl",
@@ -1241,16 +1284,17 @@
       "city": "Fresno",
       "distance": 44,
       "run": "April 10, 2027",
-      "next": "Sat, Apr 10",
-      "performanceCount": "See performance calendar",
-      "description": "The Thorn at Saroyan Theatre. See the official page for the complete schedule and details.",
+      "next": "Sat, Apr 10 · 7:00 PM",
+      "performanceCount": "1 performance",
+      "description": "An immersive stage production combining drama, music, aerial performance and dance to tell the story of Jesus. April 10 at 7 PM; doors open at 6 PM. Recommended for ages 12 and older; the production uses flashing lights, fog and loud music. General ticket sales open December 11 at 10 AM Pacific.",
       "status": "soon",
       "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
-      "detailsUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
+      "detailsUrl": "https://us.atgtickets.com/events/the-thorn/saroyan-theatre/",
       "organizationId": "broadway-fresno-saroyan",
-      "aiManaged": true,
+      "aiManaged": false,
       "evidence": [
-        "The Thorn The Thorn Plays, Events Saroyan Theatre Sat, Apr 10, 2027"
+        "The Thorn The Thorn Plays, Events Saroyan Theatre Sat, Apr 10, 2027",
+        "December10 full live ATG specific production page: Schedule SatApr10,2027 7PM PT, doors6PM; general saleDecember11 10AM PT."
       ],
       "verifiedDate": "2026-12-10"
     }
@@ -1263,7 +1307,7 @@
     },
     {
       "name": "Encore Theatre",
-      "note": "December 9: the remaining Seussical audition session is today at 5:30 PM for grades 7–12, confirmed by the homepage. All website feeds are accessible. The prior Lion/Witch/Wardrobe title remains uncorroborated by the generic production page and ticket378197, which says Spellbound Preshow; confirm purchases with Encore. The January 3 director-proposal deadline is not an acting audition.",
+      "note": "December 10: Seussical auditions ended December 9 and are expired, even though the homepage still carries the announcement. All website feeds are accessible. The prior Lion/Witch/Wardrobe title remains uncorroborated by the generic production page and ticket378197, which says Spellbound Preshow; confirm purchases with Encore. The January 3 director-proposal deadline is not an acting audition.",
       "waiting": false
     },
     {
@@ -1293,12 +1337,12 @@
     },
     {
       "name": "Saroyan Theatre",
-      "note": "December 8: direct ATG feeds recovered HTTP200; Broadway's five feeds returned HTTP403. Readable official alternatives retain the existing stage inventory and Elmo February 18 at 6 PM. Simon's 7/7:30 PM conflict remains unresolved. Swan Lake June 10 is still absent from both producer pages, with no cancellation announced; retained cautiously. Legacy venue URLs redirect to a JavaScript calendar shell.",
+      "note": "December 10: added The Thorn, April 10, 2027 at 7 PM, from the live ATG calendar and specific production page; doors at 6 PM are not the curtain time. General sales open December 11 at 10 AM Pacific. ATG is intermittently accessible; Broadway's five feeds returned HTTP403. Simon's time conflict persists, and Swan Lake June 10 remains absent from producer pages without a cancellation notice. Legacy venue URLs redirect to a JavaScript calendar shell.",
       "waiting": false
     },
     {
       "name": "COS Theatre Arts",
-      "note": "December 2: A Christmas Carol closed December 1 and is expired. The official production page retains the March 11–20 and April 30–May 8 spring runs. A generically titled dance-class recital is withheld pending a proper production title.",
+      "note": "December 10: the college's December 7–12 Happening This Week newsletter and its inspected flyers identify Art in Motion, December 12 at 1/7 PM, and scheduled Great Comet auditions December 10/12 by appointment. Added both; Lend Me a Tenor auditions December 8/9 are already expired. The box office corroborates the dance dates but omits the title. Spring production runs remain March 11–20 and April 30–May 8, 2027. Social access remains incomplete.",
       "waiting": false
     },
     {
