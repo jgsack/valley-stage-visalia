@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-09T15:17:16.297Z",
-  "completedDay": "2026-12-09",
+  "startedAt": "2026-12-10T14:31:13.673Z",
+  "completedDay": "2026-12-10",
   "organizations": [
     {
       "id": "ice-house",
@@ -90,27 +90,8 @@
         "https://ci.ovationtix.com/36374/production/1264345"
       ],
       "failures": [],
-      "candidates": [
-        {
-          "title": "Seussical the Musical",
-          "kind": "performance",
-          "venue": "Historic 1903 Reedley Opera House, 1720 10th Street, Reedley CA",
-          "start": "2026-12-05",
-          "end": "2026-12-20",
-          "sourceUrl": "https://www.rctcreedley.com/2026-season",
-          "evidence": [
-            "Reedley’s River City Theater 2026 Season",
-            "Seussical the Musical December 5 - 20"
-          ]
-        }
-      ],
-      "changes": [
-        {
-          "title": "Seussical the Musical",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        }
-      ]
+      "candidates": [],
+      "changes": []
     },
     {
       "id": "selma-arts",
@@ -184,61 +165,13 @@
           "end": "2027-01-17",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
-            "Shrek the Musical will be playing November 20, 2026 - January 17, 2027 at Roger Rocka’s Dinner Theater."
-          ]
-        },
-        {
-          "title": "OPEN AUDITIONS - Private Lives & Ripcord",
-          "kind": "audition",
-          "venue": "2nd Space Theatre",
-          "start": "2026-12-12",
-          "end": "2026-12-12",
-          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
-          "evidence": [
-            "Auditions for Private Lives and Ripcord will be held on December 12, 2026 at 2nd Space Theatre at 10AM."
-          ]
-        },
-        {
-          "title": "OPEN AUDITIONS - Little Shop of Horrors & Clue",
-          "kind": "audition",
-          "venue": "Roger Rocka's Dinner Theater",
-          "start": "2027-01-09",
-          "end": "2027-01-09",
-          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
-          "evidence": [
-            "Auditions for Little Shop of Horrors and Clue will be held on January 9, 2027 at Roger Rocka’s Dinner Theater at 10AM."
-          ]
-        },
-        {
-          "title": "OPEN AUDITIONS - Junior Company",
-          "kind": "audition",
-          "venue": "Roger Rocka's Dinner Theater",
-          "start": "2027-01-30",
-          "end": "2027-01-30",
-          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
-          "evidence": [
-            "OPEN AUDITIONS - Junior Company Saturday, January 30, 2027 9:00 AM 11:00 AM Roger Rocka's Dinner Theater"
+            "Shrek the Musical will be playing November 20, 2026 - January 17, 2027 at Roger Rocka’s Dinner Theater"
           ]
         }
       ],
       "changes": [
         {
           "title": "Shrek the Musical",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "OPEN AUDITIONS - Private Lives & Ripcord",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "OPEN AUDITIONS - Little Shop of Horrors & Clue",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "OPEN AUDITIONS - Junior Company",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         }
@@ -295,17 +228,6 @@
           ]
         },
         {
-          "title": "World Ballet Company: The Sleeping Beauty with a Live Orchestra",
-          "kind": "performance",
-          "venue": "Saroyan Theatre",
-          "start": "2027-02-12",
-          "end": "2027-02-12",
-          "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
-          "evidence": [
-            "World Ballet Company: The Sleeping Beauty with a Live Orchestra World Ballet Company: The Sleeping Beauty with a Live Orchestra Dance Saroyan Theatre Fri, Feb 12, 2027"
-          ]
-        },
-        {
           "title": "The Bodyguard",
           "kind": "performance",
           "venue": "Saroyan Theatre",
@@ -326,6 +248,17 @@
           "evidence": [
             "A Beautiful Noise: The Neil Diamond Musical A Beautiful Noise: The Neil Diamond Musical Musicals Saroyan Theatre Tue, Jun 8 - Wed, Jun 9, 2027"
           ]
+        },
+        {
+          "title": "The Thorn",
+          "kind": "performance",
+          "venue": "Saroyan Theatre",
+          "start": "2027-04-10",
+          "end": "2027-04-10",
+          "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
+          "evidence": [
+            "The Thorn The Thorn Plays, Events Saroyan Theatre Sat, Apr 10, 2027"
+          ]
         }
       ],
       "changes": [
@@ -343,6 +276,11 @@
           "title": "A Beautiful Noise: The Neil Diamond Musical",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
+        },
+        {
+          "title": "The Thorn",
+          "action": "added",
+          "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/"
         }
       ]
     },
@@ -363,21 +301,31 @@
       ],
       "candidates": [
         {
-          "title": "Yo Te Esperaba: An Abolition Story",
-          "kind": "audition",
-          "venue": "John W. Wright Theatre, Speech Arts Building, Fresno State",
-          "start": "2027-01-25",
-          "end": "2027-01-25",
-          "sourceUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
+          "title": "Contemporary Dance Ensemble",
+          "kind": "performance",
+          "venue": "Fresno State University Theatre, Speech Arts Building",
+          "start": "2027-02-12",
+          "end": "2027-02-20",
+          "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
           "evidence": [
-            "Spring 2027 Mainstage Auditions Monday, January 25, 2027 | 6:00 PM – 9:00 PM John W. Wright Theatre | Speech Arts Building | Fresno State",
-            "Yo Te Esperaba: An Abolition Story Tuesday, January 26, 2027 | 6:00 PM – 9:00 PM | Dennis and Cheryl Woods Theatre"
+            "The Contemporary Dance Ensemble artistic director, Kenneth Balint Feb. 12 - 20, 2027"
+          ]
+        },
+        {
+          "title": "Yo Te Esperaba: An Abolition Story",
+          "kind": "performance",
+          "venue": "Dennis and Cheryl Woods Theatre, Speech Arts Building, Fresno State",
+          "start": "2027-03-11",
+          "end": "2027-03-14",
+          "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
+          "evidence": [
+            "Yo Te Esperaba: An Abolition Story developed by Donkeysaddle Projects in partnership with \"A,\" an ICE detainee survivor directed by Gina Sandí-Díaz March 11 - 14, 2027"
           ]
         },
         {
           "title": "The Shawshank Redemption",
           "kind": "performance",
-          "venue": "Fresno State University Theatre, Speech Arts Building, Fresno",
+          "venue": "Fresno State University Theatre, Speech Arts Building",
           "start": "2027-04-30",
           "end": "2027-05-08",
           "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
@@ -386,32 +334,35 @@
           ]
         },
         {
-          "title": "The Shawshank Redemption",
+          "title": "Spring 2027 Mainstage Auditions",
           "kind": "audition",
           "venue": "John W. Wright Theatre, Speech Arts Building, Fresno State",
           "start": "2027-01-25",
-          "end": "2027-01-27",
+          "end": "2027-01-25",
           "sourceUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
           "evidence": [
-            "Spring 2027 Mainstage Auditions Monday, January 25, 2027 | 6:00 PM – 9:00 PM John W. Wright Theatre | Speech Arts Building | Fresno State",
-            "The Shawshank Redemption Wednesday, January 27, 2027 | 6:00 PM – 9:00 PM | John W. Wright Theatre"
-          ]
-        },
-        {
-          "title": "The Contemporary Dance Ensemble",
-          "kind": "performance",
-          "venue": "Fresno State University Theatre, Speech Arts Building, Fresno",
-          "start": "2027-02-12",
-          "end": "2027-02-20",
-          "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
-          "evidence": [
-            "The Contemporary Dance Ensemble artistic director, Kenneth Balint Feb. 12 - 20, 2027"
+            "Spring 2027 Mainstage Auditions Monday, January 25, 2027 | 6:00 PM – 9:00 PM John W. Wright Theatre | Speech Arts Building | Fresno State"
           ]
         }
       ],
       "changes": [
         {
-          "title": "The Contemporary Dance Ensemble",
+          "title": "Contemporary Dance Ensemble",
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
+        },
+        {
+          "title": "Yo Te Esperaba: An Abolition Story",
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
+        },
+        {
+          "title": "The Shawshank Redemption",
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
+        },
+        {
+          "title": "Spring 2027 Mainstage Auditions",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         }
@@ -647,8 +598,9 @@
           "evidence": [
             "\"Event\":\"Matilda - 2026\",\"PerformanceCode\":\"matilda12112026E\",\"PerformanceName\":\"Matilda - 2026 HAMMER CAST\",\"SingleAreaVenueAreaID\":0,\"PerformanceDateTime\":\"Friday, December 11, 2026 7:30:00 PM\"",
             "\"Venue\":\"Veterans Memorial Auditorium\"",
-            "\"PerformanceDateTime\":\"Friday, December 11, 2026 7:30:00 PM\"",
-            "\"PerformanceDateTime\":\"Sunday, December 13, 2026 2:00:00 PM\""
+            "\"PerformanceDateTime\":\"Saturday, December 12, 2026 7:30:00 PM\"",
+            "\"PerformanceDateTime\":\"Sunday, December 13, 2026 2:00:00 PM\"",
+            "\"VenueCity\":\"Fresno\",\"VenueState\":\"CA\""
           ]
         }
       ],
@@ -663,6 +615,12 @@
   ],
   "socialStatus": "Not checked: official social API access is not configured.",
   "posterStatus": "Existing posters preserved; new artwork needs separate verification.",
-  "expirations": [],
-  "completedAt": "2026-12-09T15:17:59.706Z"
+  "expirations": [
+    {
+      "id": "encore-2da3eca8399e",
+      "title": "Seussical the Musical Auditions",
+      "run": "December 8–9, 2026"
+    }
+  ],
+  "completedAt": "2026-12-10T14:32:00.228Z"
 }

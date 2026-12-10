@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "December 9, 2026",
-  "verifiedAt": "December 9, 2026",
-  "reviewedAt": "December 9, 2026",
-  "reviewSummary": "Last updated: December 9, 2026",
+  "checkedAt": "December 10, 2026",
+  "verifiedAt": "December 10, 2026",
+  "reviewedAt": "December 10, 2026",
+  "reviewSummary": "Last updated: December 10, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -1215,28 +1215,6 @@
       "verifiedDate": "2026-11-04"
     },
     {
-      "id": "encore-2da3eca8399e",
-      "title": "Seussical the Musical Auditions",
-      "theater": "Encore Theatre Company",
-      "city": "Tulare",
-      "distance": 10,
-      "run": "December 8–9, 2026",
-      "next": "Wed, Dec 9 · 5:30 PM",
-      "performanceCount": "2 grade-specific audition sessions",
-      "description": "Students in grades 3–12 are invited to audition for Encore's spring Stages production. Grades 3–6 audition December 8; grades 7–12 audition December 9. Both sessions begin at 5:30 PM. See Encore's official announcement for attendance requirements.",
-      "status": "auditions",
-      "sourceUrl": "https://www.encoretulare.org/",
-      "detailsUrl": "https://www.encoretulare.org/",
-      "organizationId": "encore",
-      "aiManaged": false,
-      "evidence": [
-        "Seussical the Musical Students in grades 3–12 are invited to audition for our spring Stages production. Auditions are December 8 (grades 3–6) and December 9 (grades 7–12) at 5:30 PM.",
-        "© 2026 Encore Theatre Company",
-        "Encore Theatre Company 324 S. N Street, Tulare, CA 93274"
-      ],
-      "verifiedDate": "2026-11-25"
-    },
-    {
       "id": "fresno-state-66be6d8457a3",
       "title": "Spring 2027 Mainstage Auditions",
       "theater": "Fresno State Theatre Arts",
@@ -1255,6 +1233,26 @@
         "Spring 2027 Mainstage Auditions Monday, January 25, 2027 | 6:00 PM – 9:00 PM John W. Wright Theatre | Speech Arts Building | Fresno State"
       ],
       "verifiedDate": "2026-12-04"
+    },
+    {
+      "id": "broadway-fresno-saroyan-aaa3ad544fce",
+      "title": "The Thorn",
+      "theater": "Saroyan Theatre",
+      "city": "Fresno",
+      "distance": 44,
+      "run": "April 10, 2027",
+      "next": "Sat, Apr 10",
+      "performanceCount": "See performance calendar",
+      "description": "The Thorn at Saroyan Theatre. See the official page for the complete schedule and details.",
+      "status": "soon",
+      "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
+      "detailsUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
+      "organizationId": "broadway-fresno-saroyan",
+      "aiManaged": true,
+      "evidence": [
+        "The Thorn The Thorn Plays, Events Saroyan Theatre Sat, Apr 10, 2027"
+      ],
+      "verifiedDate": "2026-12-10"
     }
   ],
   "sources": [
