@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "December 11, 2026",
-  "verifiedAt": "December 10, 2026",
+  "verifiedAt": "December 11, 2026",
   "reviewedAt": "December 11, 2026",
   "reviewSummary": "Last updated: December 11, 2026",
   "socialDiscovery": {
@@ -152,13 +152,85 @@
   },
   "shows": [
     {
+      "id": "kings-dead-giveaway-2027",
+      "title": "Dead Giveaway",
+      "theater": "Kings Players",
+      "city": "Hanford",
+      "distance": 22,
+      "run": "March 12–28, 2027",
+      "next": "Fri, Mar 12 · 7:00 PM",
+      "performanceCount": "10 performances",
+      "description": "Kings Players presents Pat Cook's comedy about five elderly housemates, dark secrets and mysterious deaths, directed by Cyndie Maxwell. At 514 E. Visalia Street, Hanford. See the specific ticket calendar for evening and matinee dates.",
+      "status": "soon",
+      "sourceUrl": "https://app.arts-people.com/index.php?preseason=kings",
+      "detailsUrl": "https://app.arts-people.com/?show=387305",
+      "organizationId": "kings-players",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-11",
+      "evidence": ["Official ticket selector explicitly prints 2027 on all ten slots: March12/13/19/25/26 at7PM; March14/20/21/27/28 at2PM. Legacy navigation says2026 but individual inventory explicitly identifies2027."]
+    },
+    {
+      "id": "kings-drop-dead-ned-2027",
+      "title": "Drop Dead Ned",
+      "theater": "Kings Players",
+      "city": "Hanford",
+      "distance": 22,
+      "run": "June 4–20, 2027",
+      "next": "Fri, Jun 4 · 7:00 PM",
+      "performanceCount": "10 performances",
+      "description": "A mischievous childhood imaginary friend reappears as a woman's job and marriage unravel in this comedy by Wayne Tilley and Melinda Boutte, directed by Boutte. Kings Players performs at 514 E. Visalia Street, Hanford. See the ticket calendar for evening and matinee dates.",
+      "status": "soon",
+      "sourceUrl": "https://app.arts-people.com/index.php?preseason=kings",
+      "detailsUrl": "https://app.arts-people.com/?show=387306",
+      "organizationId": "kings-players",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-11",
+      "evidence": ["Official ticket selector explicitly prints2027: June4/5/11/17/18 at7PM; June6/12/13/19/20 at2PM. Ten performances; venue514EVisaliaStHanford."]
+    },
+    {
+      "id": "kings-lend-me-a-tenor-2027",
+      "title": "Lend Me A Tenor",
+      "theater": "Kings Players",
+      "city": "Hanford",
+      "distance": 22,
+      "run": "September 3–19, 2027",
+      "next": "Fri, Sep 3 · 7:00 PM",
+      "performanceCount": "10 performances",
+      "description": "A presumed-dead opera star and his reluctant impersonator trigger overlapping deceptions in Ken Ludwig's comedy, directed by Dwayne Tubbs. Kings Players performs at 514 E. Visalia Street, Hanford. This is a separate production from COS's spring staging.",
+      "status": "soon",
+      "sourceUrl": "https://app.arts-people.com/index.php?preseason=kings",
+      "detailsUrl": "https://app.arts-people.com/?show=387307",
+      "organizationId": "kings-players",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-11",
+      "evidence": ["Official ticket selector explicitly prints2027: September3/4/10/16/17 at7PM; September5/11/12/18/19 at2PM. Ten performances; venue514EVisaliaStHanford."]
+    },
+    {
+      "id": "kings-dickens-christmas-carol-2027",
+      "title": "Dickens’ Christmas Carol",
+      "theater": "Kings Players",
+      "city": "Hanford",
+      "distance": 22,
+      "run": "December 3–19, 2027",
+      "next": "Fri, Dec 3 · 7:00 PM",
+      "performanceCount": "10 performances",
+      "description": "An understudy and a returning leading actress throw a touring troupe's Dickens performance into chaos in Mark Smith's comedy, directed by Wayne Tilley. Kings Players performs at 514 E. Visalia Street, Hanford. See the ticket calendar for evening and matinee dates.",
+      "status": "soon",
+      "sourceUrl": "https://app.arts-people.com/index.php?preseason=kings",
+      "detailsUrl": "https://app.arts-people.com/?show=387308",
+      "organizationId": "kings-players",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-11",
+      "evidence": ["Official ticket selector explicitly prints2027: December3/4/10/16/17 at7PM; December5/11/12/18/19 at2PM. Ten performances; venue514EVisaliaStHanford."]
+    },
+    {
       "id": "cos-great-comet-auditions-december-2026",
       "title": "Natasha, Pierre & The Great Comet of 1812 Auditions",
       "theater": "College of the Sequoias Theatre",
       "city": "Visalia",
       "distance": 3,
       "run": "December 10 & 12, 2026",
-      "next": "Thu, Dec 10 · 4:00 PM",
+      "next": "Sat, Dec 12 · 10:00 AM",
       "performanceCount": "6 scheduled sessions · appointment required",
       "description": "COS welcomes community members; no experience required. Book a 60-minute session: December 10 at 4, 5 or 6 PM, or December 12 at 10 AM, 11 AM or noon, in Sierra 812 (COS Choir Room). Complete the official form and book a slot; arrive 10 minutes early. Prepare a one-minute musical-theater song with sheet music and dress for a dance combination. December 13 callbacks are invitation-only. Questions: Professor Chris Mangels, Chrism@cos.edu.",
       "status": "auditions",
@@ -221,7 +293,7 @@
       "next": "Fri, Dec 11 · 7:30 PM",
       "performanceCount": "4 listed performances",
       "description": "Children's Musical Theaterworks presents Matilda at Veterans Memorial Auditorium, 2425 Fresno Street. Remaining ticketed performances: December 11 at 7:30 PM, December 12 at 2:00 and 7:30 PM, and December 13 at 2:00 PM. The listed range describes verified remaining dates, not an inferred opening date.",
-      "status": "soon",
+      "status": "now",
       "sourceUrl": "https://tickets.cmtworks.com/eventperformances.asp?evt=118",
       "detailsUrl": "https://tickets.cmtworks.com/eventperformances.asp?evt=118",
       "organizationId": "cmt-fresno",
@@ -484,9 +556,9 @@
       "city": "Fresno",
       "distance": 46,
       "run": "November 5–December 20",
-      "next": "Thu, Dec 10 · 7:30 PM",
+      "next": "Fri, Dec 11 · 8:00 PM",
       "performanceCount": "Thursday–Sunday performances",
-      "description": "Jo, Meg, Beth, and Amy's timeless story unfolds against a Civil War-era Christmas backdrop in this returning holiday production. The ticket seller's next listed date is December 10; its current calendar does not list a December 6 performance.",
+      "description": "Jo, Meg, Beth, and Amy's timeless story unfolds against a Civil War-era Christmas backdrop in this returning holiday production. The specific ticket calendar confirms December 11 at 8:00 PM as the next performance.",
       "status": "now",
       "sourceUrl": "https://www.gcplayers.com/see-a-show/little-women",
       "detailsUrl": "https://www.simpletix.com/e/little-women-a-victorian-christmas-card-tickets-215196",
@@ -549,7 +621,7 @@
       "next": "Fri, Dec 11 · 7:30 PM",
       "performanceCount": "4 performances",
       "description": "Local performers come together on the Ice House stage. Performances are December 11 at 7:30 PM, December 12 at 2:00 and 7:30 PM, and December 13 at 2:00 PM.",
-      "status": "soon",
+      "status": "now",
       "sourceUrl": "https://www.visaliaicehouse.com/projects-6",
       "detailsUrl": "https://www.onthestage.tickets/show/the-visalia-players/6967274997fa065b04425dc4"
     },
@@ -814,7 +886,7 @@
       "city": "Fresno",
       "distance": 46,
       "run": "November 20, 2026–January 17, 2027",
-      "next": "Thu, Dec 10 · 7:30 PM",
+      "next": "Fri, Dec 11 · 8:00 PM",
       "performanceCount": "Run announced",
       "description": "The irreverent fairy-tale musical follows Shrek, Donkey, and Princess Fiona on a big-hearted quest that turns storybook expectations upside down.",
       "status": "now",
@@ -1302,7 +1374,7 @@
   "sources": [
     {
       "name": "Ice House Theatre",
-      "note": "December 8: all three configured website feeds recovered HTTP200. Holiday Cabaret December 11–13 and its four ticketed times remain unchanged. The Normal Heart remains expired; no new dated acting call verified.",
+      "note": "December 11: Holiday Cabaret is now playing, with its first performance tonight at 7:30 PM. The four ticketed times remain December 11 at 7:30 PM, December 12 at 2/7:30 PM and December 13 at 2 PM. All configured website feeds are accessible. No newly dated acting call verified; social access remains incomplete.",
       "waiting": false
     },
     {
@@ -1332,7 +1404,7 @@
     },
     {
       "name": "Roger Rocka's / GCP",
-      "note": "December 6: Shrek's Sunday curtain is 1:30 PM, not its 11 AM brunch arrival. Little Women's specific ticket calendar next lists December 10 at 7:30 PM and omits December 6; no cancellation is inferred from the omission. Future audition calls remain listed separately from performances.",
+      "note": "December 11: Little Women's specific ticket inventory confirms tonight at 8 PM; Shrek's Friday curtain is also 8 PM, not its 7:30 preshow. Private Lives remains February 26–April 18 on its specific page, dated season and audition calendar; the general index body inconsistently says February 21. Future audition calls remain separate from performances.",
       "waiting": false
     },
     {
@@ -1342,7 +1414,7 @@
     },
     {
       "name": "COS Theatre Arts",
-      "note": "December 10: the college's December 7–12 Happening This Week newsletter and its inspected flyers identify Art in Motion, December 12 at 1/7 PM, and scheduled Great Comet auditions December 10/12 by appointment. Added both; Lend Me a Tenor auditions December 8/9 are already expired. The box office corroborates the dance dates but omits the title. Spring production runs remain March 11–20 and April 30–May 8, 2027. Social access remains incomplete.",
+      "note": "December 11: the remaining Great Comet audition sessions are December 12 at 10 AM, 11 AM and noon, by appointment in Sierra 812; invitation-only December 13 callbacks are not an open call. Art in Motion remains December 12 at 1/7 PM. The form's April 29 Great Comet opening conflicts with the season's April 30; confirmation warning retained. Social access remains incomplete.",
       "waiting": false
     },
     {
@@ -1372,7 +1444,7 @@
     },
     {
       "name": "Kings Players",
-      "note": "December 8: the homepage recovered HTTP200. Christmas Double Feature closed December 6 and remains expired; its specific ticket inventory has no remaining performances. Monitoring continues for future shows and auditions.",
+      "note": "December 11: the homepage's linked Arts People season now lists four 2027 productions: Dead Giveaway, Drop Dead Ned, Lend Me A Tenor and Dickens’ Christmas Carol. All four individual ticket selectors explicitly print 2027 and ten performances, despite stale 2026 navigation. Added the five ticket feeds to daily monitoring. Yearless audition dates remain withheld pending explicit corroboration; Christmas Double Feature remains expired.",
       "waiting": false
     },
     {
@@ -1387,7 +1459,7 @@
     },
     {
       "name": "Children's Musical Theaterworks",
-      "note": "December 7: newly monitored. Official event118 and its public ticket widget confirm four remaining Matilda performances December 11–13 at Fresno's Veterans Memorial Auditorium. A conflicting licensor Music Man record is withheld. A linked Spelling Bee audition form has no explicit year, so no dated call is inferred. Distance is approximately 40 straight-line miles from Visalia.",
+      "note": "December 11: Matilda is now playing during its four verified remaining performances December 11–13 at Fresno's Veterans Memorial Auditorium, beginning tonight at 7:30 PM. This is not a claim about its original opening date. The linked Spelling Bee form is now closed to responses and still lacks a verified year; no open call published. The conflicting licensor Music Man record remains withheld. Distance is approximately 40 straight-line miles from Visalia.",
       "waiting": false
     }
   ]

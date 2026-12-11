@@ -294,7 +294,12 @@
       "distanceMiles": 22,
       "status": "active",
       "officialUrls": [
-        "https://www.kingsplayers.org/"
+        "https://www.kingsplayers.org/",
+        "https://app.arts-people.com/index.php?preseason=kings",
+        "https://app.arts-people.com/?show=387305",
+        "https://app.arts-people.com/?show=387306",
+        "https://app.arts-people.com/?show=387307",
+        "https://app.arts-people.com/?show=387308"
       ],
       "secondaryHosts": [
         "app.arts-people.com"
