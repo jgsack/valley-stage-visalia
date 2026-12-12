@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "December 11, 2026",
+  "checkedAt": "December 12, 2026",
   "verifiedAt": "December 11, 2026",
-  "reviewedAt": "December 11, 2026",
-  "reviewSummary": "Last updated: December 11, 2026",
+  "reviewedAt": "December 12, 2026",
+  "reviewSummary": "Last updated: December 12, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -167,7 +167,9 @@
       "organizationId": "kings-players",
       "aiManaged": false,
       "verifiedDate": "2026-12-11",
-      "evidence": ["Official ticket selector explicitly prints 2027 on all ten slots: March12/13/19/25/26 at7PM; March14/20/21/27/28 at2PM. Legacy navigation says2026 but individual inventory explicitly identifies2027."]
+      "evidence": [
+        "Official ticket selector explicitly prints 2027 on all ten slots: March12/13/19/25/26 at7PM; March14/20/21/27/28 at2PM. Legacy navigation says2026 but individual inventory explicitly identifies2027."
+      ]
     },
     {
       "id": "kings-drop-dead-ned-2027",
@@ -185,7 +187,9 @@
       "organizationId": "kings-players",
       "aiManaged": false,
       "verifiedDate": "2026-12-11",
-      "evidence": ["Official ticket selector explicitly prints2027: June4/5/11/17/18 at7PM; June6/12/13/19/20 at2PM. Ten performances; venue514EVisaliaStHanford."]
+      "evidence": [
+        "Official ticket selector explicitly prints2027: June4/5/11/17/18 at7PM; June6/12/13/19/20 at2PM. Ten performances; venue514EVisaliaStHanford."
+      ]
     },
     {
       "id": "kings-lend-me-a-tenor-2027",
@@ -203,7 +207,9 @@
       "organizationId": "kings-players",
       "aiManaged": false,
       "verifiedDate": "2026-12-11",
-      "evidence": ["Official ticket selector explicitly prints2027: September3/4/10/16/17 at7PM; September5/11/12/18/19 at2PM. Ten performances; venue514EVisaliaStHanford."]
+      "evidence": [
+        "Official ticket selector explicitly prints2027: September3/4/10/16/17 at7PM; September5/11/12/18/19 at2PM. Ten performances; venue514EVisaliaStHanford."
+      ]
     },
     {
       "id": "kings-dickens-christmas-carol-2027",
@@ -221,7 +227,9 @@
       "organizationId": "kings-players",
       "aiManaged": false,
       "verifiedDate": "2026-12-11",
-      "evidence": ["Official ticket selector explicitly prints2027: December3/4/10/16/17 at7PM; December5/11/12/18/19 at2PM. Ten performances; venue514EVisaliaStHanford."]
+      "evidence": [
+        "Official ticket selector explicitly prints2027: December3/4/10/16/17 at7PM; December5/11/12/18/19 at2PM. Ten performances; venue514EVisaliaStHanford."
+      ]
     },
     {
       "id": "cos-great-comet-auditions-december-2026",
