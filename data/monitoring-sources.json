@@ -6,6 +6,26 @@
   "socialDiscoveryPolicy": "Review recent posts from every configured official social account on each daily run. For organizations without a configured account, search by organization name for recent Facebook and Instagram posts, then verify that the account is official. Search results are discovery leads only; publish only after opening a permanent post from the official account and verifying its text or artwork.",
   "sources": [
     {
+      "id": "visalia-fox",
+      "name": "Visalia Fox Theatre",
+      "city": "Visalia",
+      "distanceMiles": 1,
+      "status": "active",
+      "officialUrls": [
+        "https://www.foxvisalia.org/",
+        "https://www.foxvisalia.org/events",
+        "https://www.foxvisalia.org/events/an-irish-christmas-1",
+        "https://www.foxvisalia.org/events/swan-lake"
+      ],
+      "officialSocialAccounts": [
+        {"platform":"facebook","handle":"@visaliafox","url":"https://www.facebook.com/visaliafox/"},
+        {"platform":"instagram","handle":"@visaliafox","url":"https://www.instagram.com/visaliafox/"}
+      ],
+      "socialDiscoveryTerms": ["theater", "theatre", "ballet", "auditions", "An Irish Christmas", "Swan Lake"],
+      "secondaryHosts": ["www.etix.com", "www.kerryirishproductions.com", "internationalballetstars.com"],
+      "scope": "Include verified theatrical productions and staged dance; exclude films, stand-up, ordinary music/tribute/symphony concerts and medium shows."
+    },
+    {
       "id": "ice-house",
       "name": "Ice House Theatre / Visalia Players",
       "city": "Visalia",

@@ -8,7 +8,7 @@ const sourceBaseline = JSON.parse(
   readFileSync(resolve("data/source-monitor-baseline.json"), "utf8"),
 );
 
-assert.equal(monitor.sources.length, 18, "the daily monitor must cover all 18 confirmed sources");
+assert.equal(monitor.sources.length, 19, "the daily monitor must cover all 19 confirmed sources");
 assert.equal(snapshot.sources.length, monitor.sources.length, "the site must show every monitored source");
 
 const monitoredUrls = [...new Set(monitor.sources.flatMap((source) => source.officialUrls))];
