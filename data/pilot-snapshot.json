@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "December 13, 2026",
-  "verifiedAt": "December 12, 2026",
+  "verifiedAt": "December 13, 2026",
   "reviewedAt": "December 13, 2026",
   "reviewSummary": "Last updated: December 13, 2026",
   "socialDiscovery": {
@@ -358,7 +358,7 @@
       "city": "Selma",
       "distance": 31,
       "run": "December 12–13, 2026",
-      "next": "Sat, Dec 12 · 4:00 PM",
+      "next": "Sun, Dec 13 · 2:00 PM",
       "performanceCount": "3 performances · sold out",
       "description": "The Dancing School presents a family ballet at Selma Arts Center, 1935 High Street. Performances are December 12 at 4 PM and 7 PM, and December 13 at 2 PM. All three are sold out; the producer asks patrons to contact the studio directly about possible availability rather than use the ticket website waiting list.",
       "status": "now",
@@ -375,9 +375,9 @@
       "city": "Fresno",
       "distance": 40,
       "run": "December 11–13, 2026",
-      "next": "Sat, Dec 12 · 2:00 PM",
-      "performanceCount": "3 remaining performances",
-      "description": "Children's Musical Theaterworks presents Matilda at Veterans Memorial Auditorium, 2425 Fresno Street. Remaining ticketed performances: December 12 at 2:00 and 7:30 PM, and December 13 at 2:00 PM. The listed December 11–13 window is verified ticket inventory, not an inferred original opening date.",
+      "next": "Sun, Dec 13 · 2:00 PM",
+      "performanceCount": "1 remaining performance",
+      "description": "Children's Musical Theaterworks presents Matilda at Veterans Memorial Auditorium, 2425 Fresno Street. The final ticketed performance is December 13 at 2:00 PM.",
       "status": "now",
       "sourceUrl": "https://tickets.cmtworks.com/eventperformances.asp?evt=118",
       "detailsUrl": "https://tickets.cmtworks.com/eventperformances.asp?evt=118",
@@ -476,8 +476,8 @@
       "distance": 44,
       "run": "June 10, 2027",
       "next": "Thu, Jun 10",
-      "performanceCount": "1 date announced · sales not yet open",
-      "description": "World Ballet Company announces Swan Lake at Saroyan Theatre on June 10, 2027. The producer currently offers a notification signup; a curtain time and ticket sales have not yet been confirmed.",
+      "performanceCount": "Previously announced · confirm date",
+      "description": "World Ballet Company previously announced Swan Lake at Saroyan Theatre for June 10, 2027. The date is no longer visible on its tour page. Confirm with the producer before making plans.",
       "status": "soon",
       "sourceUrl": "https://worldballetcompany.com/tickets/?prfmns=47",
       "detailsUrl": "https://worldballetcompany.com/tickets/?prfmns=47",
@@ -552,9 +552,9 @@
       "city": "Tulare",
       "distance": 10,
       "run": "December 4–13, 2026",
-      "next": "Sat, Dec 12 · 6:30 PM",
+      "next": "Sun, Dec 13 · 2:00 PM",
       "performanceCount": "6 performances",
-      "description": "Encore's Stages production, adapted by Don Quinn from the story by C. S. Lewis and directed by Megan Elick Jackson. December 4, 5, 11 and 12 at 6:30 PM; December 6 and 13 at 2:00 PM. At Encore Theatre, 324 S. N Street, Tulare.",
+      "description": "Encore's Stages production, adapted by Don Quinn from the story by C. S. Lewis and directed by Megan Elick Jackson. December 4, 5, 11 and 12 at 6:30 PM; December 6 and 13 at 2:00 PM. At Encore Theatre, 324 S. N Street, Tulare. Confirm the title with Encore before booking: the ticket page lists Spellbound Preshow.",
       "status": "now",
       "sourceUrl": "https://www.encoretulare.org/shows/the-lion-the-witch-and-the-wardrobe",
       "detailsUrl": "https://www.encoretulare.org/shows/the-lion-the-witch-and-the-wardrobe",
@@ -641,9 +641,9 @@
       "city": "Fresno",
       "distance": 46,
       "run": "November 5–December 20",
-      "next": "Sat, Dec 12 · 8:00 PM",
+      "next": "Sun, Dec 13 · 2:00 PM",
       "performanceCount": "Thursday–Sunday performances",
-      "description": "Jo, Meg, Beth, and Amy's timeless story unfolds against a Civil War-era Christmas backdrop in this returning holiday production. The specific ticket calendar confirms December 12 at 8:00 PM as the next performance.",
+      "description": "Jo, Meg, Beth, and Amy's timeless story unfolds against a Civil War-era Christmas backdrop in this returning holiday production.",
       "status": "now",
       "sourceUrl": "https://www.gcplayers.com/see-a-show/little-women",
       "detailsUrl": "https://www.simpletix.com/e/little-women-a-victorian-christmas-card-tickets-215196",
@@ -671,7 +671,7 @@
       "city": "Lindsay",
       "distance": 17,
       "run": "December 4–13",
-      "next": "Sat, Dec 12 · 7:00 PM",
+      "next": "Sun, Dec 13 · 2:00 PM",
       "performanceCount": "6 performances",
       "description": "Lindsay's holiday production gives young performers a chance to tell the classic Nutcracker story.",
       "status": "now",
@@ -687,7 +687,7 @@
       "city": "Reedley",
       "distance": 34,
       "run": "December 5–20",
-      "next": "Sat, Dec 12 · 7:00 PM",
+      "next": "Sun, Dec 13 · 2:00 PM",
       "performanceCount": "8 performances",
       "description": "The Cat in the Hat guides Jojo through a colorful musical adventure featuring Horton, the Whos, and other Dr. Seuss favorites.",
       "status": "now",
@@ -703,7 +703,7 @@
       "city": "Visalia",
       "distance": 2,
       "run": "December 11–13",
-      "next": "Sat, Dec 12 · 2:00 PM",
+      "next": "Sun, Dec 13 · 2:00 PM",
       "performanceCount": "4 performances",
       "description": "Local performers come together on the Ice House stage. Performances are December 11 at 7:30 PM, December 12 at 2:00 and 7:30 PM, and December 13 at 2:00 PM.",
       "status": "now",
@@ -891,7 +891,7 @@
       "city": "Fresno",
       "distance": 44,
       "run": "December 12–13",
-      "next": "Sat, Dec 12 · 2:00 PM",
+      "next": "Sun, Dec 13 · 2:00 PM",
       "performanceCount": "2 performances",
       "description": "Marie journeys through the Land of Snow and Sweets in Lively Arts Foundation's production, featuring former Joffrey Ballet stars Molly Groeschel and Lucas Segovia.",
       "status": "now",
@@ -971,7 +971,7 @@
       "city": "Fresno",
       "distance": 46,
       "run": "November 20, 2026–January 17, 2027",
-      "next": "Sat, Dec 12 · 8:00 PM",
+      "next": "Sun, Dec 13 · 1:30 PM",
       "performanceCount": "Run announced",
       "description": "The irreverent fairy-tale musical follows Shrek, Donkey, and Princess Fiona on a big-hearted quest that turns storybook expectations upside down.",
       "status": "now",
@@ -1443,7 +1443,7 @@
     },
     {
       "name": "Ice House Theatre",
-      "note": "December 12: Holiday Cabaret's remaining performances are today at 2 and 7:30 PM and December 13 at 2 PM. All configured website feeds are accessible. No newly dated acting call verified; social access remains incomplete.",
+      "note": "December 13: Holiday Cabaret closes December 13 at 2 PM.",
       "waiting": false
     },
     {
@@ -1463,27 +1463,27 @@
     },
     {
       "name": "Reedley River City Theatre",
-      "note": "December 7: Seussical continues December 5–20; next listed evening December 11 at 7 PM. Full MTI primary records newly confirm Reedley's 2027 Hunchback March 5–21, Music Man July 23–August 8 and Christmas Carol December 3–19, explicitly identifying River City Theatre Company at Reedley Opera House. No times or artwork inferred for those future runs. A secondary Hunchback audition lead already expired December 6.",
+      "note": "December 13: Seussical continues through December 20. The December 13 matinee starts at 2 PM. OvationTix requires JavaScript.",
       "waiting": false
     },
     {
       "name": "Selma Arts Center",
-      "note": "December 9: added The Dancing School's A Nutty Nutcracker at Selma Arts Center, December 12 at 4/7 PM and December 13 at 2 PM, from the producer and linked Stage Stubs inventory. All three performances are sold out. Full MTI records reconfirm the three saved 2027 runs. Selma website feeds remain HTTP403; Mean Girls retains its prior official announcement evidence, not a freshly accessed social post.",
+      "note": "December 13: The Dancing School and Stage Stubs confirm the sold-out December 13 matinee at 2 PM. MTI confirms Shrek JR., Frozen and Come From Away. Selma’s five pages returned HTTP 403.",
       "waiting": false
     },
     {
       "name": "Roger Rocka's / GCP",
-      "note": "December 12: Little Women and Shrek both have Saturday 8 PM curtains; Shrek's 7:30 preshow is not the musical start. Today's Private Lives/Ripcord open audition remains 10 AM–noon at 2nd Space. The Private Lives general-index opening-date discrepancy persists; stronger specific sources support February 26. No new verified social announcement.",
+      "note": "December 13: Shrek starts at 1:30 PM and Little Women at 2 PM on December 13. Private Lives and Ripcord auditions ended December 12.",
       "waiting": false
     },
     {
       "name": "Saroyan Theatre",
-      "note": "December 12: Lively Arts Foundation's Nutcracker is now playing, today and tomorrow at 2 PM. The Thorn remains April 10 at 7 PM with a ticket link after its announced December 11 general-sale date. Simon's time conflict and the missing Swan Lake producer announcement remain unresolved. Broadway's five feeds returned HTTP403; legacy venue URLs redirect to a JavaScript calendar shell.",
+      "note": "December 13: ATG confirms the December 13 Nutcracker matinee at 2 PM. Simon’s curtain time still conflicts, and World Ballet’s June Swan Lake date is absent from its tour list. Broadway pages returned HTTP 403; older venue links redirect to the Events Fresno calendar.",
       "waiting": false
     },
     {
       "name": "COS Theatre Arts",
-      "note": "December 12: Art in Motion is playing today at 1 and 7 PM. Great Comet's scheduled auditions also remain today at 10 AM, 11 AM and noon in Sierra 812, by appointment; tomorrow's callbacks are invitation-only, not an open call. The April 29/30 performance-opening conflict persists. Social access remains incomplete.",
+      "note": "December 13: Art in Motion and Great Comet auditions ended December 12. December 13 callbacks are invitation-only. Confirm Great Comet’s opening with COS: the form lists April 29 and the season lists April 30.",
       "waiting": false
     },
     {
@@ -1528,7 +1528,7 @@
     },
     {
       "name": "Children's Musical Theaterworks",
-      "note": "December 12: Matilda has three remaining performances: today at 2 and 7:30 PM and tomorrow at 2 PM. The ticket widget confirms these times. The closed, yearless Spelling Bee signup and conflicting Music Man licensor record remain withheld. Distance is approximately 40 straight-line miles from Visalia.",
+      "note": "December 13: Matilda closes December 13 at 2 PM. The Spelling Bee signup form is visible but does not specify the year. Confirm dates with CMT.",
       "waiting": false
     }
   ]
