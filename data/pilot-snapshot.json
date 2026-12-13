@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "December 12, 2026",
+  "checkedAt": "December 13, 2026",
   "verifiedAt": "December 12, 2026",
-  "reviewedAt": "December 12, 2026",
-  "reviewSummary": "Last updated: December 12, 2026",
+  "reviewedAt": "December 13, 2026",
+  "reviewSummary": "Last updated: December 13, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -167,7 +167,9 @@
       "organizationId": "visalia-fox",
       "aiManaged": false,
       "verifiedDate": "2026-12-12",
-      "evidence": ["Venue full event page: Sunday December20,2026 3PM, VisaliaFoxTheatre308WestMainStreet93291. Producer full Visalia guide independently confirms fully staged all-ages theatrical dance/music/song/storytelling, December20,2026 3PM."]
+      "evidence": [
+        "Venue full event page: Sunday December20,2026 3PM, VisaliaFoxTheatre308WestMainStreet93291. Producer full Visalia guide independently confirms fully staged all-ages theatrical dance/music/song/storytelling, December20,2026 3PM."
+      ]
     },
     {
       "id": "fox-swan-lake-international-ballet-stars-2027",
@@ -185,7 +187,9 @@
       "organizationId": "visalia-fox",
       "aiManaged": false,
       "verifiedDate": "2026-12-12",
-      "evidence": ["Venue full event and events index explicitly Friday April23,2027 7PM, Swan Lake by International Ballet Stars, one-night-only theatrical ballet,308WestMainStreetVisalia. Not a symphony-only concert or the separate SaroyanWorldBallet production."]
+      "evidence": [
+        "Venue full event and events index explicitly Friday April23,2027 7PM, Swan Lake by International Ballet Stars, one-night-only theatrical ballet,308WestMainStreetVisalia. Not a symphony-only concert or the separate SaroyanWorldBallet production."
+      ]
     },
     {
       "id": "kings-dead-giveaway-auditions-2027",
@@ -203,7 +207,9 @@
       "organizationId": "kings-players",
       "aiManaged": false,
       "verifiedDate": "2026-12-12",
-      "evidence": ["December12 fresh official homepage: 2027 Season; Dead Giveaway; Auditions Jan11 &12 6:30, 1M6F. AM/PM not specified; no time inferred."]
+      "evidence": [
+        "December12 fresh official homepage: 2027 Season; Dead Giveaway; Auditions Jan11 &12 6:30, 1M6F. AM/PM not specified; no time inferred."
+      ]
     },
     {
       "id": "kings-drop-dead-ned-auditions-2027",
@@ -221,7 +227,9 @@
       "organizationId": "kings-players",
       "aiManaged": false,
       "verifiedDate": "2026-12-12",
-      "evidence": ["December12 fresh official homepage, explicit2027 season section: Drop Dead Ned; Auditions Apr5 &7 6:30; 3M3F1FChild6–9. Legacy ticketpage range differs; newer homepage exact two dates retained."]
+      "evidence": [
+        "December12 fresh official homepage, explicit2027 season section: Drop Dead Ned; Auditions Apr5 &7 6:30; 3M3F1FChild6–9. Legacy ticketpage range differs; newer homepage exact two dates retained."
+      ]
     },
     {
       "id": "kings-lend-me-a-tenor-auditions-2027",
@@ -239,7 +247,9 @@
       "organizationId": "kings-players",
       "aiManaged": false,
       "verifiedDate": "2026-12-12",
-      "evidence": ["December12 fresh official homepage, explicit2027 season section: Lend Me A Tenor; Auditions July5 &7 6:30; 4M4F. No continuous July5–7 range or AM/PM inferred."]
+      "evidence": [
+        "December12 fresh official homepage, explicit2027 season section: Lend Me A Tenor; Auditions July5 &7 6:30; 4M4F. No continuous July5–7 range or AM/PM inferred."
+      ]
     },
     {
       "id": "kings-dickens-christmas-carol-auditions-2027",
@@ -257,7 +267,9 @@
       "organizationId": "kings-players",
       "aiManaged": false,
       "verifiedDate": "2026-12-12",
-      "evidence": ["December12 fresh official homepage, explicit2027 season section: Dickens’ Christmas Carol; Auditions Oct4 &6 6:30; 4M3F. Legacy ticketpage range differs; newer homepage exact dates retained, no AM/PM inferred."]
+      "evidence": [
+        "December12 fresh official homepage, explicit2027 season section: Dickens’ Christmas Carol; Auditions Oct4 &6 6:30; 4M3F. Legacy ticketpage range differs; newer homepage exact dates retained, no AM/PM inferred."
+      ]
     },
     {
       "id": "kings-dead-giveaway-2027",
@@ -337,49 +349,6 @@
       "verifiedDate": "2026-12-11",
       "evidence": [
         "Official ticket selector explicitly prints2027: December3/4/10/16/17 at7PM; December5/11/12/18/19 at2PM. Ten performances; venue514EVisaliaStHanford."
-      ]
-    },
-    {
-      "id": "cos-great-comet-auditions-december-2026",
-      "title": "Natasha, Pierre & The Great Comet of 1812 Auditions",
-      "theater": "College of the Sequoias Theatre",
-      "city": "Visalia",
-      "distance": 3,
-      "run": "December 10 & 12, 2026",
-      "next": "Sat, Dec 12 · 10:00 AM",
-      "performanceCount": "6 scheduled sessions · appointment required",
-      "description": "COS welcomes community members; no experience required. Book a 60-minute session: December 10 at 4, 5 or 6 PM, or December 12 at 10 AM, 11 AM or noon, in Sierra 812 (COS Choir Room). Complete the official form and book a slot; arrive 10 minutes early. Prepare a one-minute musical-theater song with sheet music and dress for a dance combination. December 13 callbacks are invitation-only. Questions: Professor Chris Mangels, Chrism@cos.edu.",
-      "status": "auditions",
-      "sourceUrl": "https://myemail.constantcontact.com/Happening-This-Week.html?aid=wl1tWU2tAsc&soid=1139260187967",
-      "detailsUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdAW1eoGZeROA9onTeBv1NrWDyKoCOuHXPz5PDM-L0CwUUdgA/viewform",
-      "organizationId": "cos",
-      "aiManaged": false,
-      "verifiedDate": "2026-12-10",
-      "evidence": [
-        "COS Happening This Week, December 7–12, 2026: Natasha, Pierre & the Great Comet scheduled auditions December 10 and 12.",
-        "Visually inspected official newsletter flyer: complete the audition form and schedule your audition at bit.ly/COS-COMET; questions Professor Chris Mangels, Chrism@cos.edu.",
-        "Resolved official Google Form is created inside College of the Sequoias: December10 4/5/6PM, December12 10/11AM/noon; Sierra812 ChoirRoom; scheduled60minute sessions. December13 2–6PM callbacks invitation-only."
-      ]
-    },
-    {
-      "id": "cos-art-in-motion-december-2026",
-      "title": "Art in Motion",
-      "theater": "College of the Sequoias Theatre",
-      "city": "Visalia",
-      "distance": 3,
-      "run": "December 12, 2026",
-      "next": "Sat, Dec 12 · 1:00 PM",
-      "performanceCount": "2 performances · 1:00 and 7:00 PM",
-      "description": "College of the Sequoias Dance Department presents its Fall 2026 dance concert at COS Visalia Theater. Performances are December 12 at 1:00 and 7:00 PM. The college's current newsletter and official poster identify the title omitted from the generic ticket-page heading.",
-      "status": "now",
-      "sourceUrl": "https://myemail.constantcontact.com/Happening-This-Week.html?aid=wl1tWU2tAsc&soid=1139260187967",
-      "detailsUrl": "https://app.arts-people.com/?show=377407",
-      "organizationId": "cos",
-      "aiManaged": false,
-      "verifiedDate": "2026-12-10",
-      "evidence": [
-        "COS Happening This Week, December 7–12, 2026: College of the Sequoias Dance Department, Art In Motion, December12 COS Theater Visalia 1PM and7PM.",
-        "Visually inspected official poster: College of the Sequoias Dance Department presents Fall2026 Dance Concert Art in Motion, December12,2026 1PM and7PM, COS Visalia Theater."
       ]
     },
     {
@@ -1309,27 +1278,6 @@
         "December 6 review: ATG Schedule Thurs, Feb 18, 2027 6:00 PM PT; Upcoming performances Thu, Feb 18, 2027 6:00 PM PT; specific Buy tickets label also 6:00 PM PT."
       ],
       "verifiedDate": "2026-12-06"
-    },
-    {
-      "id": "roger-rockas-e4d05dad792f",
-      "title": "OPEN AUDITIONS - Private Lives & Ripcord",
-      "theater": "Good Company Players · Roger Rocka's",
-      "city": "Fresno",
-      "distance": 46,
-      "run": "December 12, 2026",
-      "next": "Sat, Dec 12 · 10:00 AM",
-      "performanceCount": "Open audition · 10:00 AM–noon",
-      "description": "OPEN AUDITIONS - Private Lives & Ripcord at 2nd Space Theatre. See the official page for the complete schedule and details.",
-      "status": "auditions",
-      "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
-      "detailsUrl": "https://www.gcplayers.com/gcp-audition-calendar",
-      "organizationId": "roger-rockas",
-      "aiManaged": false,
-      "evidence": [
-        "Dec 12 OPEN AUDITIONS - Private Lives & Ripcord Saturday, December 12, 2026 10:00 AM 12:00 PM 2nd Space Theatre (map)",
-        "Auditions for Private Lives and Ripcord will be held on December 12, 2026 at 2nd Space Theatre at 10AM."
-      ],
-      "verifiedDate": "2026-11-28"
     },
     {
       "id": "roger-rockas-470a65e55033",
