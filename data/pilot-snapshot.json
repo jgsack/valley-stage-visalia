@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "December 13, 2026",
+  "checkedAt": "December 14, 2026",
   "verifiedAt": "December 13, 2026",
-  "reviewedAt": "December 13, 2026",
-  "reviewSummary": "Last updated: December 13, 2026",
+  "reviewedAt": "December 14, 2026",
+  "reviewSummary": "Last updated: December 14, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -352,43 +352,6 @@
       ]
     },
     {
-      "id": "nutty-nutcracker-selma-2026",
-      "title": "A Nutty Nutcracker",
-      "theater": "Selma Arts Center",
-      "city": "Selma",
-      "distance": 31,
-      "run": "December 12–13, 2026",
-      "next": "Sun, Dec 13 · 2:00 PM",
-      "performanceCount": "3 performances · sold out",
-      "description": "The Dancing School presents a family ballet at Selma Arts Center, 1935 High Street. Performances are December 12 at 4 PM and 7 PM, and December 13 at 2 PM. All three are sold out; the producer asks patrons to contact the studio directly about possible availability rather than use the ticket website waiting list.",
-      "status": "now",
-      "sourceUrl": "https://www.dancingschoolofselma.com/",
-      "detailsUrl": "https://stagestubs.com/us/the-dancing-school/a-nutty-nutcracker-2026",
-      "organizationId": "selma-arts",
-      "aiManaged": false,
-      "verifiedDate": "2026-12-09"
-    },
-    {
-      "id": "matilda-cmt-fresno-2026",
-      "title": "Matilda",
-      "theater": "Children's Musical Theaterworks",
-      "city": "Fresno",
-      "distance": 40,
-      "run": "December 11–13, 2026",
-      "next": "Sun, Dec 13 · 2:00 PM",
-      "performanceCount": "1 remaining performance",
-      "description": "Children's Musical Theaterworks presents Matilda at Veterans Memorial Auditorium, 2425 Fresno Street. The final ticketed performance is December 13 at 2:00 PM.",
-      "status": "now",
-      "sourceUrl": "https://tickets.cmtworks.com/eventperformances.asp?evt=118",
-      "detailsUrl": "https://tickets.cmtworks.com/eventperformances.asp?evt=118",
-      "organizationId": "cmt-fresno",
-      "verifiedDate": "2026-12-07",
-      "evidence": [
-        "Official event118 is Matilda - 2026, Children's Musical Theaterworks, Veterans Memorial Auditorium, 2425 Fresno St., Fresno CA93721.",
-        "Public official performance inventory737/741/738/742: December11,2026 7:30PM; December12 2PM/7:30PM; December13 2PM. All TimeZone PST."
-      ]
-    },
-    {
       "id": "hunchback-reedley-2027",
       "title": "The Hunchback of Notre Dame",
       "theater": "Reedley's River City Theatre Company",
@@ -546,24 +509,6 @@
       ]
     },
     {
-      "id": "encore-lion-witch-wardrobe-2026",
-      "title": "The Lion, the Witch and the Wardrobe",
-      "theater": "Encore Theatre Company",
-      "city": "Tulare",
-      "distance": 10,
-      "run": "December 4–13, 2026",
-      "next": "Sun, Dec 13 · 2:00 PM",
-      "performanceCount": "6 performances",
-      "description": "Encore's Stages production, adapted by Don Quinn from the story by C. S. Lewis and directed by Megan Elick Jackson. December 4, 5, 11 and 12 at 6:30 PM; December 6 and 13 at 2:00 PM. At Encore Theatre, 324 S. N Street, Tulare. Confirm the title with Encore before booking: the ticket page lists Spellbound Preshow.",
-      "status": "now",
-      "sourceUrl": "https://www.encoretulare.org/shows/the-lion-the-witch-and-the-wardrobe",
-      "detailsUrl": "https://www.encoretulare.org/shows/the-lion-the-witch-and-the-wardrobe",
-      "image": "/posters/encore-lion-witch-wardrobe.webp",
-      "imageMode": "contain",
-      "organizationId": "encore",
-      "verifiedDate": "2026-11-21"
-    },
-    {
       "id": "redwood-drama-one-acts-2027",
       "title": "Drama One Acts",
       "theater": "Redwood High School Theatre",
@@ -665,22 +610,6 @@
       "detailsUrl": "https://www.selmaartscenter.com/season-2026"
     },
     {
-      "id": "nutcracker-lindsay",
-      "title": "Children's Nutcracker",
-      "theater": "Lindsay Community Theater",
-      "city": "Lindsay",
-      "distance": 17,
-      "run": "December 4–13",
-      "next": "Sun, Dec 13 · 2:00 PM",
-      "performanceCount": "6 performances",
-      "description": "Lindsay's holiday production gives young performers a chance to tell the classic Nutcracker story.",
-      "status": "now",
-      "sourceUrl": "https://www.lindsaycommunitytheater.com/theater-season",
-      "detailsUrl": "https://www.lindsaycommunitytheater.com/theater-season/christmas-show",
-      "image": "/posters/lindsay-childrens-nutcracker.jpg",
-      "imageMode": "contain"
-    },
-    {
       "id": "seussical-reedley",
       "title": "Seussical the Musical",
       "theater": "Reedley's River City Theatre Company",
@@ -695,20 +624,6 @@
       "detailsUrl": "https://ci.ovationtix.com/36374/production/1264345",
       "image": "/posters/reedley-2026-season.png",
       "imageMode": "contain"
-    },
-    {
-      "id": "holiday-cabaret",
-      "title": "Holiday Cabaret",
-      "theater": "Visalia Players · Ice House Theatre",
-      "city": "Visalia",
-      "distance": 2,
-      "run": "December 11–13",
-      "next": "Sun, Dec 13 · 2:00 PM",
-      "performanceCount": "4 performances",
-      "description": "Local performers come together on the Ice House stage. Performances are December 11 at 7:30 PM, December 12 at 2:00 and 7:30 PM, and December 13 at 2:00 PM.",
-      "status": "now",
-      "sourceUrl": "https://www.visaliaicehouse.com/projects-6",
-      "detailsUrl": "https://www.onthestage.tickets/show/the-visalia-players/6967274997fa065b04425dc4"
     },
     {
       "id": "lightning-thief-lindsay",
@@ -882,22 +797,6 @@
       "sourceUrl": "https://www.encoretulare.org/shows",
       "detailsUrl": "https://www.encoretulare.org/shows",
       "image": "/posters/encore-james-and-the-giant-peach.jpg",
-      "imageMode": "cover"
-    },
-    {
-      "id": "laf-nutcracker-saroyan",
-      "title": "Lively Arts Foundation: The Nutcracker",
-      "theater": "Saroyan Theatre",
-      "city": "Fresno",
-      "distance": 44,
-      "run": "December 12–13",
-      "next": "Sun, Dec 13 · 2:00 PM",
-      "performanceCount": "2 performances",
-      "description": "Marie journeys through the Land of Snow and Sweets in Lively Arts Foundation's production, featuring former Joffrey Ballet stars Molly Groeschel and Lucas Segovia.",
-      "status": "now",
-      "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
-      "detailsUrl": "https://us.atgtickets.com/events/nutcracker/saroyan-theatre/",
-      "image": "/posters/saroyan-laf-nutcracker.webp",
       "imageMode": "cover"
     },
     {
