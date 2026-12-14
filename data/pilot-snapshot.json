@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "December 14, 2026",
-  "verifiedAt": "December 13, 2026",
+  "verifiedAt": "December 14, 2026",
   "reviewedAt": "December 14, 2026",
   "reviewSummary": "Last updated: December 14, 2026",
   "socialDiscovery": {
@@ -151,6 +151,106 @@
     ]
   },
   "shows": [
+    {
+      "id": "cmt-spelling-bee-2027",
+      "title": "The 25th Annual Putnam County Spelling Bee",
+      "theater": "Children's Musical Theaterworks",
+      "city": "Clovis",
+      "distance": 41,
+      "run": "February 12–21, 2027",
+      "next": "Fri, Feb 12",
+      "performanceCount": "Run announced",
+      "description": "CMT Blackbox at Sierra Vista Mall, 1050 Shaw Avenue, Clovis. Check with CMT for individual performance times.",
+      "status": "soon",
+      "sourceUrl": "https://www.cmtworks.org/2020-season",
+      "detailsUrl": "https://www.cmtworks.org/2020-season",
+      "organizationId": "cmt-fresno",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-14",
+      "evidence": [
+        "Visually verified on CMT’s 2027 season poster: The 25th Annual Putnam County Spelling Bee, February 12–21, 2027. Venue from the season page and Blackbox designation."
+      ]
+    },
+    {
+      "id": "cmt-13-2027",
+      "title": "13",
+      "theater": "Children's Musical Theaterworks",
+      "city": "Clovis",
+      "distance": 41,
+      "run": "April 30–May 9, 2027",
+      "next": "Fri, Apr 30",
+      "performanceCount": "Run announced",
+      "description": "CMT Blackbox at Sierra Vista Mall, 1050 Shaw Avenue, Clovis. Check with CMT for individual performance times.",
+      "status": "soon",
+      "sourceUrl": "https://www.cmtworks.org/2020-season",
+      "detailsUrl": "https://www.cmtworks.org/2020-season",
+      "organizationId": "cmt-fresno",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-14",
+      "evidence": [
+        "Visually verified on CMT’s 2027 season poster: 13, April 30–May 9, 2027. Venue from the season page and Blackbox designation."
+      ]
+    },
+    {
+      "id": "cmt-phantom-2027",
+      "title": "Phantom of the Opera",
+      "theater": "Children's Musical Theaterworks",
+      "city": "Fresno",
+      "distance": 40,
+      "run": "July 9–18, 2027",
+      "next": "Fri, Jul 9",
+      "performanceCount": "Run announced",
+      "description": "CMT’s 2027 season at Fresno Memorial Auditorium, 2425 Fresno Street. Check with CMT for individual performance times.",
+      "status": "soon",
+      "sourceUrl": "https://www.cmtworks.org/2020-season",
+      "detailsUrl": "https://www.cmtworks.org/2020-season",
+      "organizationId": "cmt-fresno",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-14",
+      "evidence": [
+        "Visually verified on CMT’s 2027 season poster: Phantom of the Opera, July 9–18, 2027. Venue from the season page."
+      ]
+    },
+    {
+      "id": "cmt-dragon-2027",
+      "title": "How to Train Your Dragon: The Musical JR.",
+      "theater": "Children's Musical Theaterworks",
+      "city": "Fresno",
+      "distance": 40,
+      "run": "July 30–August 8, 2027",
+      "next": "Fri, Jul 30",
+      "performanceCount": "Run announced",
+      "description": "CMT’s 2027 season at Fresno Memorial Auditorium, 2425 Fresno Street. Check with CMT for individual performance times.",
+      "status": "soon",
+      "sourceUrl": "https://www.cmtworks.org/2020-season",
+      "detailsUrl": "https://www.cmtworks.org/2020-season",
+      "organizationId": "cmt-fresno",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-14",
+      "evidence": [
+        "Visually verified on CMT’s 2027 season poster: How to Train Your Dragon: The Musical JR., July 30–August 8, 2027. Venue from the season page."
+      ]
+    },
+    {
+      "id": "cmt-holiday-2027",
+      "title": "Holiday Surprise Show",
+      "theater": "Children's Musical Theaterworks",
+      "city": "Fresno",
+      "distance": 40,
+      "run": "December 3–12, 2027",
+      "next": "Fri, Dec 3",
+      "performanceCount": "Run announced",
+      "description": "CMT’s 2027 season at Fresno Memorial Auditorium, 2425 Fresno Street. The holiday production’s title is still under wraps. Check with CMT for individual performance times.",
+      "status": "soon",
+      "sourceUrl": "https://www.cmtworks.org/2020-season",
+      "detailsUrl": "https://www.cmtworks.org/2020-season",
+      "organizationId": "cmt-fresno",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-14",
+      "evidence": [
+        "Visually verified on CMT’s 2027 season poster: Holiday Surprise Show, December 3–12, 2027. Venue from the season page."
+      ]
+    },
     {
       "id": "fox-an-irish-christmas-2026",
       "title": "An Irish Christmas",
@@ -586,7 +686,7 @@
       "city": "Fresno",
       "distance": 46,
       "run": "November 5–December 20",
-      "next": "Sun, Dec 13 · 2:00 PM",
+      "next": "Thu, Dec 17 · 7:30 PM",
       "performanceCount": "Thursday–Sunday performances",
       "description": "Jo, Meg, Beth, and Amy's timeless story unfolds against a Civil War-era Christmas backdrop in this returning holiday production.",
       "status": "now",
@@ -616,7 +716,7 @@
       "city": "Reedley",
       "distance": 34,
       "run": "December 5–20",
-      "next": "Sun, Dec 13 · 2:00 PM",
+      "next": "Fri, Dec 18 · 7:00 PM",
       "performanceCount": "8 performances",
       "description": "The Cat in the Hat guides Jojo through a colorful musical adventure featuring Horton, the Whos, and other Dr. Seuss favorites.",
       "status": "now",
@@ -677,13 +777,13 @@
       "theater": "Encore Theatre Company · Stages Musical",
       "city": "Tulare",
       "distance": 10,
-      "run": "Spring 2027",
-      "next": "Exact dates pending",
-      "performanceCount": "Season announced",
-      "description": "A colorful musical adventure bringing Horton, the Cat in the Hat, and the citizens of Whoville to the stage.",
+      "run": "April 16–May 1, 2027",
+      "next": "Fri, Apr 16",
+      "performanceCount": "10 performance dates",
+      "description": "Encore’s Stages production plays April 16–18, 22–25, 29–30 and May 1. Curtain times have not been announced.",
       "status": "soon",
-      "sourceUrl": "https://www.encoretulare.org/shows",
-      "detailsUrl": "https://www.encoretulare.org/shows",
+      "sourceUrl": "https://www.encoretulare.org/programs/stages",
+      "detailsUrl": "https://www.encoretulare.org/programs/stages",
       "image": "/posters/encore-seussical.jpg",
       "imageMode": "cover"
     },
@@ -870,7 +970,7 @@
       "city": "Fresno",
       "distance": 46,
       "run": "November 20, 2026–January 17, 2027",
-      "next": "Sun, Dec 13 · 1:30 PM",
+      "next": "Thu, Dec 17 · 7:30 PM",
       "performanceCount": "Run announced",
       "description": "The irreverent fairy-tale musical follows Shrek, Donkey, and Princess Fiona on a big-hearted quest that turns storybook expectations upside down.",
       "status": "now",
@@ -1190,7 +1290,7 @@
       "description": "OPEN AUDITIONS - Little Shop of Horrors & Clue at Roger Rocka's Dinner Theater. See the official page for the complete schedule and details.",
       "status": "auditions",
       "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
-      "detailsUrl": "https://www.gcplayers.com/gcp-audition-calendar",
+      "detailsUrl": "https://www.gcplayers.com/gcp-audition-calendar/littleshop-clue",
       "organizationId": "roger-rockas",
       "aiManaged": false,
       "evidence": [
@@ -1342,12 +1442,12 @@
     },
     {
       "name": "Ice House Theatre",
-      "note": "December 13: Holiday Cabaret closes December 13 at 2 PM.",
+      "note": "December 14: Holiday Cabaret ended December 13. No new dated audition verified.",
       "waiting": false
     },
     {
       "name": "Encore Theatre",
-      "note": "December 10: Seussical auditions ended December 9 and are expired, even though the homepage still carries the announcement. All website feeds are accessible. The prior Lion/Witch/Wardrobe title remains uncorroborated by the generic production page and ticket378197, which says Spellbound Preshow; confirm purchases with Encore. The January 3 director-proposal deadline is not an acting audition.",
+      "note": "December 14: The Stages page confirms ten Seussical dates from April 16 to May 1, 2027. The Lion, the Witch and the Wardrobe ended December 13.",
       "waiting": false
     },
     {
@@ -1362,22 +1462,22 @@
     },
     {
       "name": "Reedley River City Theatre",
-      "note": "December 13: Seussical continues through December 20. The December 13 matinee starts at 2 PM. OvationTix requires JavaScript.",
+      "note": "December 14: Seussical returns Friday, December 18 at 7 PM and runs through December 20. OvationTix inventory was not readable.",
       "waiting": false
     },
     {
       "name": "Selma Arts Center",
-      "note": "December 13: The Dancing School and Stage Stubs confirm the sold-out December 13 matinee at 2 PM. MTI confirms Shrek JR., Frozen and Come From Away. Selma’s five pages returned HTTP 403.",
+      "note": "December 14: A Nutty Nutcracker ended December 13. MTI confirms Shrek JR., Frozen and Come From Away. Selma’s five pages returned HTTP 403.",
       "waiting": false
     },
     {
       "name": "Roger Rocka's / GCP",
-      "note": "December 13: Shrek starts at 1:30 PM and Little Women at 2 PM on December 13. Private Lives and Ripcord auditions ended December 12.",
+      "note": "December 14: Shrek and Little Women resume December 17 at 7:30 PM. Shrek’s preshow starts at 7 PM.",
       "waiting": false
     },
     {
       "name": "Saroyan Theatre",
-      "note": "December 13: ATG confirms the December 13 Nutcracker matinee at 2 PM. Simon’s curtain time still conflicts, and World Ballet’s June Swan Lake date is absent from its tour list. Broadway pages returned HTTP 403; older venue links redirect to the Events Fresno calendar.",
+      "note": "December 14: Lively Arts Foundation’s Nutcracker ended December 13. World Ballet Company’s separate production plays December 21 and 22 at 7 PM. Simon’s time conflict and the missing June Swan Lake date remain unresolved. Broadway pages returned HTTP 403.",
       "waiting": false
     },
     {
@@ -1427,7 +1527,7 @@
     },
     {
       "name": "Children's Musical Theaterworks",
-      "note": "December 13: Matilda closes December 13 at 2 PM. The Spelling Bee signup form is visible but does not specify the year. Confirm dates with CMT.",
+      "note": "December 14: The 2027 season poster confirms two Blackbox shows in Clovis and three mainstage runs in Fresno. Matilda closed December 13. The Spelling Bee audition form does not print an audition year.",
       "waiting": false
     }
   ]

@@ -151,6 +151,20 @@
       "signalCount": 17,
       "eventCount": 0
     },
+    "https://www.encoretulare.org/programs/stages": {
+      "status": "ok",
+      "checkedAt": "2026-12-14T14:35:56.434Z",
+      "finalUrl": "https://www.encoretulare.org/programs/stages",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "contentLength": 41299,
+      "etag": null,
+      "lastModified": null,
+      "consecutiveFailures": 0,
+      "contentHash": "a1c35048797735ca0ada5c749c47265659d8a56bc80b64cf34251bb365b84904",
+      "signalCount": 40,
+      "eventCount": 0
+    },
     "https://www.encoretulare.org/auditions": {
       "status": "ok",
       "checkedAt": "2026-10-13T13:34:41.512Z",
