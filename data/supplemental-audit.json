@@ -2,6 +2,15 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2026-12-15",
+      "result": "Scheduled snapshot e783e5c already current. Added Encore Comedy Bash January 9; no expirations. Added COS Great Comet times while retaining the April 30 season opening; April 29 is on the form only. 73 listings, 19 organizations.",
+      "evidence": ["https://www.encoretulare.org/", "https://app.arts-people.com/index.php?show=388229", "https://docs.google.com/forms/d/e/1FAIpQLSdAW1eoGZeROA9onTeBv1NrWDyKoCOuHXPz5PDM-L0CwUUdgA/viewform", "https://www.cos.edu/en-us/academics/fine-arts/cos-performances", "https://forms.gle/G3fvDKkGe3NCop6D7"],
+      "poster": "https://www.encoretulare.org/Comedy_Bash.png visually verified; SHA256 b0d948235f67366179c2427b5908e77f7180f0ff39eef0ae63d13e82d97eb4f3. No caching permission established. Graphic, homepage and selector say 6 and 9:30 PM; ticket heading 9 PM. Later price $30 vs $35 withheld.",
+      "access": "30 southern and 19 northern feeds returned 200 after retries. CMT signup now explicitly closed. Four Lindsay Zeffy links 403; OvationTix shells only. Fox four feeds 200, both Etix 202 unreadable. Five Selma and five Broadway feeds 403; MTI confirms three Selma runs. Five legacy Fresno URLs redirect to JS calendar. Simon 7 vs 7:30 unresolved, June Swan Lake still absent from producer schedule. Fresno State Yo and Shawshank conflicts persist.",
+      "schools": "40 VUSD month requests, school roots and LJ venue 403; alternate access recovered all except El Diamante homepage. VAPA confirms Golden West December 16/17 at 7 PM. COS tickets unavailable; TCOE undated with two Ludus 403s.",
+      "social": "Discovery attempted for all organizations. Facebook blocks and inaccessible Instagram or inconclusive search results; no new verified post."
+    },
+    {
       "checkedAt": "2026-12-14",
       "result": "Fallback 49310213216 / f84ffa5 expired Nutty Nutcracker, Matilda, Lion/Witch, Lindsay and LAF Nutcrackers and Ice House Holiday Cabaret. Advanced Little Women and Shrek to Dec 17 at 7:30 PM and Reedley Seussical to Dec 18 at 7 PM. Added ten Encore Seussical dates and five CMT runs; 72 listings.",
       "poster": "Personally read all five 2027 date ranges on CMT’s official poster. Bottom two Blackbox titles in Clovis, remaining three on main season program. Spelling Bee form confirms venue but no printed audition year. No cache permission established; no poster copied.",

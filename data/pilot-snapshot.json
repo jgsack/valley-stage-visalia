@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "December 15, 2026",
-  "verifiedAt": "December 14, 2026",
+  "verifiedAt": "December 15, 2026",
   "reviewedAt": "December 15, 2026",
   "reviewSummary": "Last updated: December 15, 2026",
   "socialDiscovery": {
@@ -151,6 +151,26 @@
     ]
   },
   "shows": [
+    {
+      "id": "encore-comedy-bash-2027",
+      "title": "Comedy Bash: A Night of Improv",
+      "theater": "Encore Theatre Company",
+      "city": "Tulare",
+      "distance": 10,
+      "run": "January 9, 2027",
+      "next": "Sat, Jan 9 · 6:00 PM",
+      "performanceCount": "2 performances",
+      "description": "One night of improv at 324 S. N Street, Tulare. The 6 PM show is PG-13. Encore and the ticket selector list the adults-only After Dark show at 9:30 PM, but the ticket introduction says 9 PM. Confirm the late start and price before booking.",
+      "status": "soon",
+      "sourceUrl": "https://www.encoretulare.org/",
+      "detailsUrl": "https://app.arts-people.com/index.php?show=388229",
+      "organizationId": "encore",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-15",
+      "evidence": [
+        "Encore homepage and Arts People performance selector agree on January 9, 2027 at 6 PM and 9:30 PM. Official artwork agrees on times. Ticket introduction conflicts on late curtain; later prices differ."
+      ]
+    },
     {
       "id": "cmt-spelling-bee-2027",
       "title": "The 25th Annual Putnam County Spelling Bee",
@@ -858,12 +878,12 @@
       "city": "Visalia",
       "distance": 3,
       "run": "April 30–May 8, 2027",
-      "next": "Fri, Apr 30",
+      "next": "Fri, Apr 30 · 7:00 PM",
       "performanceCount": "South Valley premiere",
-      "description": "Dave Malloy's exuberant electro-pop musical draws a passionate, surprising love story from a section of Tolstoy's War and Peace. The season page lists April 30–May 8, while the newer official audition form includes an April 29 performance. Confirm the opening date with COS before making plans; the previously verified season range is retained here.",
+      "description": "Dave Malloy’s electro-pop musical draws a love story from War and Peace. COS lists April 30, May 1, 6 and 7 at 7 PM, and May 8 at 1 and 7 PM on its audition form. The form also lists April 29 at 7 PM, a day before the published season opening. Confirm that extra date with COS.",
       "status": "soon",
       "sourceUrl": "https://www.facebook.com/COSmusicdancetheatre/posts/pfbid0Mxn6KKD776WyEQSVvCuaX1hCxowNMnYngH29yD59hPaDDreP1P19UdZCrqdDj9cLl",
-      "detailsUrl": "https://www.facebook.com/COSmusicdancetheatre/posts/pfbid0Mxn6KKD776WyEQSVvCuaX1hCxowNMnYngH29yD59hPaDDreP1P19UdZCrqdDj9cLl",
+      "detailsUrl": "https://www.cos.edu/en-us/academics/fine-arts/cos-performances",
       "image": "/posters/cos-great-comet.jpg",
       "imageMode": "contain"
     },
@@ -1447,7 +1467,7 @@
     },
     {
       "name": "Encore Theatre",
-      "note": "December 14: The Stages page confirms ten Seussical dates from April 16 to May 1, 2027. The Lion, the Witch and the Wardrobe ended December 13.",
+      "note": "December 15: Comedy Bash is January 9. Confirm the late show time and pricing with Encore. The Stages page lists ten Seussical dates from April 16 to May 1, 2027.",
       "waiting": false
     },
     {
@@ -1527,7 +1547,7 @@
     },
     {
       "name": "Children's Musical Theaterworks",
-      "note": "December 14: The 2027 season poster confirms two Blackbox shows in Clovis and three mainstage runs in Fresno. Matilda closed December 13. The Spelling Bee audition form does not print an audition year.",
+      "note": "December 15: The Spelling Bee audition form is closed. The 2027 season poster lists two Blackbox shows in Clovis and three mainstage runs in Fresno.",
       "waiting": false
     }
   ]
