@@ -109,6 +109,20 @@
       "signalCount": 16,
       "eventCount": 0
     },
+    "https://www.visaliaicehouse.com/auditions": {
+      "status": "ok",
+      "checkedAt": "2026-12-16T14:25:11.067Z",
+      "finalUrl": "https://www.visaliaicehouse.com/auditions",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "contentLength": 749692,
+      "etag": null,
+      "lastModified": null,
+      "consecutiveFailures": 0,
+      "contentHash": "bb5ba427caee3d15bb4fff035f43f1a9f00e717e5095cb8a8f541e90b9b37e1c",
+      "signalCount": 5,
+      "eventCount": 0
+    },
     "https://www.visaliaicehouse.com/auditions-coming-up": {
       "status": "ok",
       "checkedAt": "2026-10-13T13:34:41.512Z",

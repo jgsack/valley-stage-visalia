@@ -2,6 +2,15 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2026-12-16",
+      "result": "Fallback 49818826506 updated dates only (ed9388e). Added CMT 13 auditions, March 7 by appointment, not March 9 callbacks. Golden West Nutcracker now playing December 16–17 at 7 PM. No expirations. 74 records across 19 organizations.",
+      "evidence": ["https://www.cmtworks.org/auditions", "https://forms.gle/Gs9cxG79Ts8UPiza8", "https://www.cmtworks.org/2020-season", "https://www.vusd.org/departments/student-services/vapa/calendar", "https://www.visaliaicehouse.com/auditions"],
+      "poster": "Inspected CMT 13 logo and season poster. The Blackbox show dates on the form match April 30–May 9, 2027 on the poster. No caching permission established.",
+      "access": "30 southern and 19 northern feeds returned 200. Added Ice House’s separate auditions page (200, no dated call). Four Lindsay Zeffy links 403, OvationTix shells. Encore late curtain and price discrepancies persist. Four Fox feeds 200, Etix 202 without inventory. Selma and Broadway five feeds each 403; MTI confirms three Selma runs. Five legacy Fresno URLs redirect to Events Fresno JS calendar. Simon 7 vs 7:30 persists, June Swan Lake not reconfirmed.",
+      "schools": "VUSD 40 month queries, school homepages and LJ venue 403 directly; alternate access recovered homepages, LJ and VAPA. No COS tickets on sale; Great Comet April 29/30 conflict persists. TCOE undated, both Ludus links 403.",
+      "social": "All 19 attempted. Facebook blocked or inaccessible, Instagram and public searches inconclusive. No newly verified permalink."
+    },
+    {
       "checkedAt": "2026-12-15",
       "result": "Scheduled snapshot e783e5c already current. Added Encore Comedy Bash January 9; no expirations. Added COS Great Comet times while retaining the April 30 season opening; April 29 is on the form only. 73 listings, 19 organizations.",
       "evidence": ["https://www.encoretulare.org/", "https://app.arts-people.com/index.php?show=388229", "https://docs.google.com/forms/d/e/1FAIpQLSdAW1eoGZeROA9onTeBv1NrWDyKoCOuHXPz5PDM-L0CwUUdgA/viewform", "https://www.cos.edu/en-us/academics/fine-arts/cos-performances", "https://forms.gle/G3fvDKkGe3NCop6D7"],

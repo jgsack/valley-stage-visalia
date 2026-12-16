@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "December 16, 2026",
-  "verifiedAt": "December 15, 2026",
+  "verifiedAt": "December 16, 2026",
   "reviewedAt": "December 16, 2026",
   "reviewSummary": "Last updated: December 16, 2026",
   "socialDiscovery": {
@@ -151,6 +151,26 @@
     ]
   },
   "shows": [
+    {
+      "id": "cmt-13-auditions-2027",
+      "title": "13 Auditions",
+      "theater": "Children's Musical Theaterworks",
+      "city": "Clovis",
+      "distance": 41,
+      "run": "March 7, 2027",
+      "next": "Sun, Mar 7 · By appointment",
+      "performanceCount": "1 audition day · ages 10–16",
+      "description": "Audition for CMT’s Blackbox musical at Sierra Vista Mall, 1050 Shaw Avenue. Register and pay in advance. Tuition is $325; contact CMT about financial assistance. Memorize 16 bars from another show and bring sheet music. March 9 is for callbacks only.",
+      "status": "auditions",
+      "sourceUrl": "https://www.cmtworks.org/auditions",
+      "detailsUrl": "https://forms.gle/Gs9cxG79Ts8UPiza8",
+      "organizationId": "cmt-fresno",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-16",
+      "evidence": [
+        "The linked 13 form lists March 7 appointments and March 22–April 29 rehearsals for the April 30–May 9 Blackbox production. The identical title, venue and run on https://www.cmtworks.org/2020-season establish spring 2027."
+      ]
+    },
     {
       "id": "encore-comedy-bash-2027",
       "title": "Comedy Bash: A Night of Improv",
@@ -1349,11 +1369,11 @@
       "next": "Wed, Dec 16 · 7:00 PM",
       "performanceCount": "2 evening performances",
       "description": "Golden West High School presents The Nutcracker at Rotary Theater, 330 S. Dollner Street. Performances are December 16 and 17 at 7:00 PM.",
-      "status": "soon",
+      "status": "now",
       "sourceUrl": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2026-12-01",
       "detailsUrl": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2026-12-01",
       "organizationId": "golden-west-high",
-      "verifiedDate": "2026-10-18"
+      "verifiedDate": "2026-12-16"
     },
     {
       "id": "gcp-junior-company-january-2027-auditions",
@@ -1522,7 +1542,7 @@
     },
     {
       "name": "Golden West High School",
-      "note": "December 8: direct school and district requests returned HTTP403, but the readable VAPA calendar independently reconfirms The Nutcracker December 16–17 at 7 PM at Rotary Theater.",
+      "note": "December 16: Golden West’s The Nutcracker is now playing at Rotary Theater. VUSD lists December 16 and 17 at 7 PM.",
       "waiting": false
     },
     {
@@ -1547,7 +1567,7 @@
     },
     {
       "name": "Children's Musical Theaterworks",
-      "note": "December 15: The Spelling Bee audition form is closed. The 2027 season poster lists two Blackbox shows in Clovis and three mainstage runs in Fresno.",
+      "note": "December 16: CMT is taking registrations for 13 auditions on March 7 by appointment at Sierra Vista Mall in Clovis. March 9 is for callbacks only.",
       "waiting": false
     }
   ]
