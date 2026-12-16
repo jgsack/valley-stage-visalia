@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-15T12:15:02.244Z",
-  "completedDay": "2026-12-15",
+  "startedAt": "2026-12-16T14:23:22.595Z",
+  "completedDay": "2026-12-16",
   "organizations": [
     {
       "id": "visalia-fox",
@@ -17,18 +17,6 @@
       "failures": [],
       "candidates": [
         {
-          "title": "An Irish Christmas",
-          "kind": "performance",
-          "venue": "Visalia Fox Theatre",
-          "start": "2026-12-20",
-          "end": "2026-12-20",
-          "sourceUrl": "https://www.foxvisalia.org/events/an-irish-christmas-1",
-          "evidence": [
-            "An Irish Christmas Sunday, December 20, 2026 3:00 PM 5:00 PM Visalia Fox Theatre 308 West Main Street Visalia, CA, 93291 United States",
-            "a breathtaking, high-energy display of Irish dancing at its very best"
-          ]
-        },
-        {
           "title": "Swan Lake",
           "kind": "performance",
           "venue": "Visalia Fox Theatre",
@@ -37,16 +25,12 @@
           "sourceUrl": "https://www.foxvisalia.org/events/swan-lake",
           "evidence": [
             "Swan Lake Friday, April 23, 2027 7:00 PM 9:00 PM Visalia Fox Theatre 308 West Main Street Visalia, CA, 93291 United States",
-            "Swan Lake by International Ballet Stars ONE NIGHT ONLY — A must-see theatrical event. Experience the world’s most beloved ballet like never before."
+            "Swan Lake by International Ballet Stars ONE NIGHT ONLY — A must-see theatrical event.",
+            "a breathtaking production set to Tchaikovsky’s iconic score and performed by a world-class international cast"
           ]
         }
       ],
       "changes": [
-        {
-          "title": "An Irish Christmas",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
         {
           "title": "Swan Lake",
           "action": "withheld",
@@ -74,7 +58,7 @@
         "https://www.encoretulare.org/programs/stages",
         "https://www.encoretulare.org/auditions",
         "https://app.arts-people.com/index.php?show=347650",
-        "https://www.encoretulare.org/assets/ShowTicketAction-DJBwU3MJ.js",
+        "https://www.encoretulare.org/assets/ShowTicketAction-BQVpGfwu.js",
         "https://www.encoretulare.org/calendar",
         "https://www.encoretulare.org/past-productions"
       ],
@@ -161,8 +145,27 @@
         "https://ci.ovationtix.com/36374/production/1264345"
       ],
       "failures": [],
-      "candidates": [],
-      "changes": []
+      "candidates": [
+        {
+          "title": "Seussical the Musical",
+          "kind": "performance",
+          "venue": "Reedley's River City Theater",
+          "start": "2026-12-05",
+          "end": "2026-12-20",
+          "sourceUrl": "https://www.rctcreedley.com/2026-season",
+          "evidence": [
+            "Reedley’s River City Theater 2026 Season",
+            "Seussical the Musical December 5 - 20"
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "title": "Seussical the Musical",
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
+        }
+      ]
     },
     {
       "id": "selma-arts",
@@ -229,162 +232,6 @@
       "failures": [],
       "candidates": [
         {
-          "title": "Little Women: A Victorian Christmas",
-          "kind": "performance",
-          "venue": "2nd Space Theatre",
-          "start": "2026-11-05",
-          "end": "2026-12-20",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "Nov 5 to Dec 20 Little Women: A Victorian Christmas Thu, Nov 5, 2026 7:30 PM Sun, Dec 20, 2026 4:00 PM 2nd Space Theatre (map)",
-            "Little Women: A Victorian Christmas Card will be playing November 5 - December 20 at 2nd Space Theatre."
-          ]
-        },
-        {
-          "title": "Shrek the Musical",
-          "kind": "performance",
-          "venue": "Roger Rocka's Dinner Theater",
-          "start": "2026-11-20",
-          "end": "2027-01-17",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "Nov 20 to Jan 17 Shrek the Musical Fri, Nov 20, 2026 8:00 PM Sun, Jan 17, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
-            "Shrek the Musical will be playing November 20, 2026 - January 17, 2027 at Roger Rocka’s Dinner Theater."
-          ]
-        },
-        {
-          "title": "Sherlock Holmes and the Adventure of the Fallen Soufflé",
-          "kind": "performance",
-          "venue": "2nd Space Theatre",
-          "start": "2027-01-02",
-          "end": "2027-02-21",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "Jan 2 to Feb 21 Sherlock Holmes and the Adventure of the Fallen Soufflé Sat, Jan 2, 2027 8:00 PM Sun, Feb 21, 2027 4:00 PM 2nd Space Theatre (map)",
-            "Sherlock Holmes and the Adventure of the Fallen Soufflé will be playing January 2 - February 21 at 2nd Space Theatre."
-          ]
-        },
-        {
-          "title": "Les Misérables",
-          "kind": "performance",
-          "venue": "Roger Rocka's Dinner Theater",
-          "start": "2027-01-22",
-          "end": "2027-04-04",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "Jan 22 to Apr 4 Les Misérables Fri, Jan 22, 2027 8:00 PM Sun, Apr 4, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
-            "Les Misérables will be playing January 22 - April 4 at Roger Rocka’s Dinner Theater."
-          ]
-        },
-        {
-          "title": "Private Lives",
-          "kind": "performance",
-          "venue": "2nd Space Theatre",
-          "start": "2027-02-26",
-          "end": "2027-04-18",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "Feb 26 to Apr 18 Private Lives Fri, Feb 26, 2027 8:00 PM Sun, Apr 18, 2027 4:00 PM 2nd Space Theatre (map)",
-            "Private Lives will be playing February 21 - April 18 at 2nd Space Theatre."
-          ]
-        },
-        {
-          "title": "Little Shop of Horrors",
-          "kind": "performance",
-          "venue": "Roger Rocka's Dinner Theater",
-          "start": "2027-04-09",
-          "end": "2027-05-23",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "Apr 9 to May 23 Little Shop of Horrors Fri, Apr 9, 2027 8:00 PM Sun, May 23, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
-            "Little Shop of Horrors will be playing April 9 - May 23 at Roger Rocka’s Dinner Theater."
-          ]
-        },
-        {
-          "title": "Ripcord",
-          "kind": "performance",
-          "venue": "2nd Space Theatre",
-          "start": "2027-04-30",
-          "end": "2027-06-20",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "Apr 30 to Jun 20 Ripcord Fri, Apr 30, 2027 8:00 PM Sun, Jun 20, 2027 4:00 PM 2nd Space Theatre (map)",
-            "Ripcord will be playing April 30 - June 20 at 2nd Space Theatre."
-          ]
-        },
-        {
-          "title": "Clue",
-          "kind": "performance",
-          "venue": "Roger Rocka's Dinner Theater",
-          "start": "2027-05-28",
-          "end": "2027-07-18",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "May 28 to Jul 18 Clue Fri, May 28, 2027 8:00 PM Sun, Jul 18, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
-            "Clue will be playing May 28 - July 18 at Roger Rocka’s Dinner Theater."
-          ]
-        },
-        {
-          "title": "Eleanor",
-          "kind": "performance",
-          "venue": "2nd Space Theatre",
-          "start": "2027-06-25",
-          "end": "2027-08-15",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "Jun 25 to Aug 15 Eleanor Fri, Jun 25, 2027 8:00 PM Sun, Aug 15, 2027 4:00 PM 2nd Space Theatre (map)",
-            "Eleanor will be playing June 25 - August 15 at 2nd Space Theatre."
-          ]
-        },
-        {
-          "title": "Disney’s The Little Mermaid",
-          "kind": "performance",
-          "venue": "Roger Rocka's Dinner Theater",
-          "start": "2027-07-23",
-          "end": "2027-09-19",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "Jul 23 to Sep 19 Disney’s The Little Mermaid Fri, Jul 23, 2027 8:00 PM Sun, Sep 19, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
-            "Disney’s The Little Mermaid will be playing July 23 - September 19 at Roger Rocka’s Dinner Theater."
-          ]
-        },
-        {
-          "title": "An Old-Fashioned Family Murder",
-          "kind": "performance",
-          "venue": "2nd Space Theatre",
-          "start": "2027-08-27",
-          "end": "2027-10-17",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "Aug 27 to Oct 17 An Old-Fashioned Family Murder Fri, Aug 27, 2027 8:00 PM Sun, Oct 17, 2027 4:00 PM 2nd Space Theatre (map)",
-            "An Old-Fashioned Family Murder will be playing August 27 - October 17 at 2nd Space Theatre."
-          ]
-        },
-        {
-          "title": "She Loves Me",
-          "kind": "performance",
-          "venue": "Roger Rocka's Dinner Theater",
-          "start": "2027-09-24",
-          "end": "2027-11-14",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "Sep 24 to Nov 14 She Loves Me Fri, Sep 24, 2027 8:00 PM Sun, Nov 14, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
-            "She Loves Me will be playing September 24 - November 14 at Roger Rocka’s Dinner Theater."
-          ]
-        },
-        {
-          "title": "The Addams Family",
-          "kind": "performance",
-          "venue": "Roger Rocka's Dinner Theater",
-          "start": "2027-11-19",
-          "end": "2028-01-16",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "Nov 19 to Jan 16 The Addams Family Fri, Nov 19, 2027 8:00 PM Sun, Jan 16, 2028 4:00 PM Roger Rocka's Dinner Theater (map)",
-            "The Addams Family will be playing November 19 - January 16, 2028 at Roger Rocka’s Dinner Theater."
-          ]
-        },
-        {
           "title": "OPEN AUDITIONS - Little Shop of Horrors & Clue",
           "kind": "audition",
           "venue": "Roger Rocka's Dinner Theater",
@@ -392,83 +239,11 @@
           "end": "2027-01-09",
           "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
           "evidence": [
-            "Jan 9 OPEN AUDITIONS - Little Shop of Horrors & Clue Saturday, January 9, 2027 10:00 AM 1:00 PM Roger Rocka's Dinner Theater (map)",
             "Auditions for Little Shop of Horrors and Clue will be held on January 9, 2027 at Roger Rocka’s Dinner Theater at 10AM."
-          ]
-        },
-        {
-          "title": "OPEN AUDITIONS - Junior Company",
-          "kind": "audition",
-          "venue": "Roger Rocka's Dinner Theater",
-          "start": "2027-01-30",
-          "end": "2027-01-30",
-          "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
-          "evidence": [
-            "Jan 30 OPEN AUDITIONS - Junior Company Saturday, January 30, 2027 9:00 AM 11:00 AM Roger Rocka's Dinner Theater (map)"
           ]
         }
       ],
       "changes": [
-        {
-          "title": "Little Women: A Victorian Christmas",
-          "action": "withheld",
-          "reason": "possible duplicate"
-        },
-        {
-          "title": "Shrek the Musical",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "Sherlock Holmes and the Adventure of the Fallen Soufflé",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "Les Misérables",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "Little Shop of Horrors",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "Ripcord",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "Clue",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "Eleanor",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "Disney’s The Little Mermaid",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "An Old-Fashioned Family Murder",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "She Loves Me",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "The Addams Family",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
         {
           "title": "OPEN AUDITIONS - Little Shop of Horrors & Clue",
           "action": "retained",
@@ -538,6 +313,17 @@
           ]
         },
         {
+          "title": "The Thorn",
+          "kind": "performance",
+          "venue": "Saroyan Theatre",
+          "start": "2027-04-10",
+          "end": "2027-04-10",
+          "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
+          "evidence": [
+            "The Thorn The Thorn Plays, Events Saroyan Theatre Sat, Apr 10, 2027"
+          ]
+        },
+        {
           "title": "A Beautiful Noise: The Neil Diamond Musical",
           "kind": "performance",
           "venue": "Saroyan Theatre",
@@ -557,6 +343,11 @@
         },
         {
           "title": "The Bodyguard",
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
+        },
+        {
+          "title": "The Thorn",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
@@ -586,23 +377,37 @@
         {
           "title": "Yo Te Esperaba: An Abolition Story",
           "kind": "performance",
-          "venue": "Fresno State University Theatre",
+          "venue": "Fresno State University Theatre, Speech Arts Building, 5201 North Maple Avenue, Fresno, CA",
           "start": "2027-03-11",
           "end": "2027-03-14",
           "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
           "evidence": [
-            "Yo Te Esperaba: An Abolition Story developed by Donkeysaddle Projects in partnership with \"A,\" an ICE detainee survivor directed by Gina Sandí-Díaz March 11 - 14, 2027"
+            "Yo Te Esperaba: An Abolition Story developed by Donkeysaddle Projects in partnership with \"A,\" an ICE detainee survivor directed by Gina Sandí-Díaz March 11 - 14, 2027",
+            "Two of those years, she was caged in ICE detention in Eloy, AZ."
           ]
         },
         {
           "title": "The Shawshank Redemption",
           "kind": "performance",
-          "venue": "Fresno State University Theatre",
+          "venue": "Fresno State University Theatre, Speech Arts Building, 5201 North Maple Avenue, Fresno, CA",
           "start": "2027-04-30",
           "end": "2027-05-08",
           "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
           "evidence": [
             "The Shawshank Redemption adapted for the stage by Owen O'Neil and Dave Johns based on the novella by Stephen King directed by Thomas-Whit Ellis April 30 - May 8, 2027"
+          ]
+        },
+        {
+          "title": "Spring 2027 Mainstage Auditions",
+          "kind": "audition",
+          "venue": "John W. Wright Theatre, Speech Arts Building, Fresno State",
+          "start": "2027-01-25",
+          "end": "2027-01-27",
+          "sourceUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
+          "evidence": [
+            "Spring 2027 Mainstage Auditions Monday, January 25, 2027 | 6:00 PM – 9:00 PM John W. Wright Theatre | Speech Arts Building | Fresno State",
+            "Yo Te Esperaba: An Abolition Story Tuesday, January 26, 2027 | 6:00 PM – 9:00 PM | Dennis and Cheryl Woods Theatre",
+            "The Shawshank Redemption Wednesday, January 27, 2027 | 6:00 PM – 9:00 PM | John W. Wright Theatre"
           ]
         }
       ],
@@ -798,43 +603,40 @@
         {
           "title": "Dead Giveaway",
           "kind": "performance",
-          "venue": "The Kings Players Community Theatre",
+          "venue": "The Kings Players Community Theatre, 514 E. Visalia St., Hanford, CA 93230",
           "start": "2027-03-12",
           "end": "2027-03-28",
           "sourceUrl": "https://app.arts-people.com/?show=387305",
           "evidence": [
             "Dead Giveaway A comedy by Pat Cook Directed by Cyndie Maxwell March 12,13,14,19,20,21,25,26,27,28",
-            "Please select a performance Fri, Mar 12th, 2027 at 7:00 pm",
-            "Sun, Mar 28th, 2027 at 2:00 pm",
-            "Address 514 E. Visalia St. Hanford, CA 93230"
+            "Fri, Mar 12th, 2027 at 7:00 pm",
+            "Sun, Mar 28th, 2027 at 2:00 pm"
           ]
         },
         {
           "title": "Drop Dead Ned",
           "kind": "performance",
-          "venue": "The Kings Players Community Theatre",
+          "venue": "The Kings Players Community Theatre, 514 E. Visalia St., Hanford, CA 93230",
           "start": "2027-06-04",
           "end": "2027-06-20",
           "sourceUrl": "https://app.arts-people.com/?show=387306",
           "evidence": [
             "Drop Dead Ned A comedy by Wayne Tilley & Melinda Boutte Directed by Melinda Boutte June 4,5,6,11,12,13,17,18,19,20",
-            "Please select a performance Fri, Jun 4th, 2027 at 7:00 pm",
-            "Sun, Jun 20th, 2027 at 2:00 pm",
-            "Address 514 E. Visalia St. Hanford, CA 93230"
+            "Fri, Jun 4th, 2027 at 7:00 pm",
+            "Sun, Jun 20th, 2027 at 2:00 pm"
           ]
         },
         {
           "title": "Lend Me A Tenor",
           "kind": "performance",
-          "venue": "The Kings Players Community Theatre",
+          "venue": "The Kings Players Community Theatre, 514 E. Visalia St., Hanford, CA 93230",
           "start": "2027-09-03",
           "end": "2027-09-19",
           "sourceUrl": "https://app.arts-people.com/?show=387307",
           "evidence": [
             "Lend Me A Tenor A comedy by Ken Ludwig Directed by Dwayne Tubbs Sept. 3,4,5,10,11,12,16,17,18,19",
-            "Please select a performance Fri, Sep 3rd, 2027 at 7:00 pm",
-            "Sun, Sep 19th, 2027 at 2:00 pm",
-            "Address 514 E. Visalia St. Hanford, CA 93230"
+            "Fri, Sep 3rd, 2027 at 7:00 pm",
+            "Sun, Sep 19th, 2027 at 2:00 pm"
           ]
         }
       ],
@@ -909,5 +711,5 @@
   "socialStatus": "Not checked: official social API access is not configured.",
   "posterStatus": "Existing posters preserved; new artwork needs separate verification.",
   "expirations": [],
-  "completedAt": "2026-12-15T12:15:47.260Z"
+  "completedAt": "2026-12-16T14:24:12.788Z"
 }
