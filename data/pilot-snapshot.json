@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "December 17, 2026",
-  "verifiedAt": "December 16, 2026",
+  "verifiedAt": "December 17, 2026",
   "reviewedAt": "December 17, 2026",
   "reviewSummary": "Last updated: December 17, 2026",
   "socialDiscovery": {
@@ -152,6 +152,23 @@
   },
   "shows": [
     {
+      "id": "ice-house-shadowlands-2027",
+      "title": "Shadowlands",
+      "theater": "Visalia Players · Ice House Theatre",
+      "city": "Visalia",
+      "distance": 2,
+      "run": "February 5–13, 2027",
+      "next": "Fri, Feb 5 · 7:30 PM",
+      "performanceCount": "6 performances",
+      "description": "The Visalia Players present Shadowlands at 410 E. Race Avenue. Evening performances are February 5, 6, 11, 12 and 13 at 7:30 PM, with a February 7 matinee at 2 PM. General admission is $17.",
+      "status": "soon",
+      "sourceUrl": "https://onthestage.tickets/show/the-visalia-players/6b2085a8a58f3f8de3ca9085",
+      "detailsUrl": "https://onthestage.tickets/show/the-visalia-players/6b2085a8a58f3f8de3ca9085/tickets",
+      "organizationId": "ice-house",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-17"
+    },
+    {
       "id": "cmt-13-auditions-2027",
       "title": "13 Auditions",
       "theater": "Children's Musical Theaterworks",
@@ -180,15 +197,15 @@
       "run": "January 9, 2027",
       "next": "Sat, Jan 9 · 6:00 PM",
       "performanceCount": "2 performances",
-      "description": "One night of improv at 324 S. N Street, Tulare. The 6 PM show is PG-13. Encore and the ticket selector list the adults-only After Dark show at 9:30 PM, but the ticket introduction says 9 PM. Confirm the late start and price before booking.",
+      "description": "One night of improv at 324 S. N Street, Tulare. The 6 PM show is PG-13. Comedy Bash After Dark starts at 9:30 PM and is for adults only. Tickets are $25 through December 27 and $35 starting December 28.",
       "status": "soon",
       "sourceUrl": "https://www.encoretulare.org/",
       "detailsUrl": "https://app.arts-people.com/index.php?show=388229",
       "organizationId": "encore",
       "aiManaged": false,
-      "verifiedDate": "2026-12-15",
+      "verifiedDate": "2026-12-17",
       "evidence": [
-        "Encore homepage and Arts People performance selector agree on January 9, 2027 at 6 PM and 9:30 PM. Official artwork agrees on times. Ticket introduction conflicts on late curtain; later prices differ."
+        "Encore and Arts People agree on both start times and prices. Arts People explicitly lists December 28 as the first day at $35."
       ]
     },
     {
@@ -1366,7 +1383,7 @@
       "city": "Visalia",
       "distance": 4,
       "run": "December 16–17, 2026",
-      "next": "Wed, Dec 16 · 7:00 PM",
+      "next": "Thu, Dec 17 · 7:00 PM",
       "performanceCount": "2 evening performances",
       "description": "Golden West High School presents The Nutcracker at Rotary Theater, 330 S. Dollner Street. Performances are December 16 and 17 at 7:00 PM.",
       "status": "now",
@@ -1482,12 +1499,12 @@
     },
     {
       "name": "Ice House Theatre",
-      "note": "December 14: Holiday Cabaret ended December 13. No new dated audition verified.",
+      "note": "December 17: The Visalia Players list six performances of Shadowlands from February 5 to 13, including a Sunday matinee on February 7.",
       "waiting": false
     },
     {
       "name": "Encore Theatre",
-      "note": "December 15: Comedy Bash is January 9. Confirm the late show time and pricing with Encore. The Stages page lists ten Seussical dates from April 16 to May 1, 2027.",
+      "note": "December 17: Encore and its ticket page now agree on the January 9 Comedy Bash shows at 6 and 9:30 PM.",
       "waiting": false
     },
     {
@@ -1542,7 +1559,7 @@
     },
     {
       "name": "Golden West High School",
-      "note": "December 16: Golden West’s The Nutcracker is now playing at Rotary Theater. VUSD lists December 16 and 17 at 7 PM.",
+      "note": "December 17: The final Nutcracker performance is scheduled for 7 PM at Rotary Theater. VUSD confirmed the schedule on December 16; its calendar was inaccessible today.",
       "waiting": false
     },
     {

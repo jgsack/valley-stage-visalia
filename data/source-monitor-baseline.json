@@ -123,6 +123,34 @@
       "signalCount": 5,
       "eventCount": 0
     },
+    "https://onthestage.tickets/the-visalia-players/season": {
+      "status": "ok",
+      "checkedAt": "2026-12-17T14:24:42.371Z",
+      "finalUrl": "https://onthestage.tickets/the-visalia-players/season",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "contentLength": 11895,
+      "etag": null,
+      "lastModified": null,
+      "consecutiveFailures": 0,
+      "contentHash": "6169b51590aa99fe3ad64a8d9008048db54c351b883249f45fde559c562c241e",
+      "signalCount": 6,
+      "eventCount": 0
+    },
+    "https://onthestage.tickets/the-visalia-players/individual-tickets": {
+      "status": "ok",
+      "checkedAt": "2026-12-17T14:24:42.547Z",
+      "finalUrl": "https://onthestage.tickets/the-visalia-players/individual-tickets",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "contentLength": 16748,
+      "etag": null,
+      "lastModified": null,
+      "consecutiveFailures": 0,
+      "contentHash": "8bbbc9e456fd445a86593b19d21d5b10aa87c46f4b56500550c1fe4c7907e236",
+      "signalCount": 6,
+      "eventCount": 0
+    },
     "https://www.visaliaicehouse.com/auditions-coming-up": {
       "status": "ok",
       "checkedAt": "2026-10-13T13:34:41.512Z",

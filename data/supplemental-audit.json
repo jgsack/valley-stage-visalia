@@ -2,6 +2,15 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2026-12-17",
+      "result": "Scheduled 7cb528c current. Added Shadowlands and both Visalia Players ticket feeds. Corrected Encore times and prices using the explicit selector cutoff. Advanced Golden West to December 17 from yesterday’s schedule. No expirations. 75 listings across 19 organizations.",
+      "evidence": ["https://onthestage.tickets/show/the-visalia-players/6b2085a8a58f3f8de3ca9085", "https://onthestage.tickets/show/the-visalia-players/6b2085a8a58f3f8de3ca9085/tickets", "https://www.encoretulare.org/", "https://app.arts-people.com/index.php?show=388229"],
+      "poster": "Shadowlands uses generic backgrounds. Inspected both revised Encore graphics; both confirm 9:30 PM. No cache permission established.",
+      "access": "31 southern, 19 northern, four Fox and both new feeds returned 200. Lindsay four ticket links 403; OvationTix shells. Fox Etix 202 without inventory. Selma and Broadway five feeds each 403; three MTI runs confirmed. Five legacy Fresno URLs redirect to Events Fresno JS calendar. Simon 7 vs 7:30, missing June Swan Lake and Fresno State Yo and Shawshank discrepancies unresolved.",
+      "schools": "40 VUSD month requests, school and district roots and LJ venue 403. Alternate school and LJ pages recovered but VAPA inaccessible. COS tickets unavailable; Great Comet April 29/30 discrepancy persists. TCOE undated; both Ludus pages 403.",
+      "social": "All 19 attempted. Facebook blocks, inaccessible Instagram and inconclusive searches. No newly verified permalink."
+    },
+    {
       "checkedAt": "2026-12-16",
       "result": "Fallback 49818826506 updated dates only (ed9388e). Added CMT 13 auditions, March 7 by appointment, not March 9 callbacks. Golden West Nutcracker now playing December 16–17 at 7 PM. No expirations. 74 records across 19 organizations.",
       "evidence": ["https://www.cmtworks.org/auditions", "https://forms.gle/Gs9cxG79Ts8UPiza8", "https://www.cmtworks.org/2020-season", "https://www.vusd.org/departments/student-services/vapa/calendar", "https://www.visaliaicehouse.com/auditions"],
