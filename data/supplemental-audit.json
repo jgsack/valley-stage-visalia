@@ -2,6 +2,14 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2026-12-18",
+      "result": "Scheduled f0a095a expired Golden West Nutcracker. Porterville Christmas Cabaret now playing December 18 only at 7 PM. Advanced Little Women and Shrek to December 18 at 8 PM. Reedley Seussical unchanged at 7 PM. No additions or new eligible artwork. 74 listings across 19 organizations.",
+      "evidence": ["https://portervillebarntheater.com/the-barn-theaters-christmas-cabaret-2026-btyp-fundraiser/", "https://gcplayers.simpletix.com/", "https://rogerrockas.com/shows/categories/roger-rockas/shrek-the-musical/", "https://www.rctcreedley.com/2026-season"],
+      "access": "33 southern, 19 northern and four Fox feeds returned 200. Lindsay Zeffy links for Lightning Thief, Tigers and Aladdin 403; OvationTix JS shells. Two Etix links 202 without inventory. Selma and Broadway five feeds each 403; three Selma MTI runs confirmed. Five legacy Fresno URLs redirect to Events Fresno JS calendar. Simon 7 vs 7:30, missing June Swan Lake and Fresno State Yo and Shawshank discrepancies unresolved.",
+      "schools": "VUSD calendars through July and both Ludus links returned 403. School homepages recovered through search. COS season says April 30 vs April 29 on form; TCOE summer production still undated.",
+      "social": "Discovery attempted for all 19. Facebook blocked or inaccessible, Instagram and public searches inconclusive. No newly verified permalink."
+    },
+    {
       "checkedAt": "2026-12-17",
       "result": "Scheduled 7cb528c current. Added Shadowlands and both Visalia Players ticket feeds. Corrected Encore times and prices using the explicit selector cutoff. Advanced Golden West to December 17 from yesterday’s schedule. No expirations. 75 listings across 19 organizations.",
       "evidence": ["https://onthestage.tickets/show/the-visalia-players/6b2085a8a58f3f8de3ca9085", "https://onthestage.tickets/show/the-visalia-players/6b2085a8a58f3f8de3ca9085/tickets", "https://www.encoretulare.org/", "https://app.arts-people.com/index.php?show=388229"],
