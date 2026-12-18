@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "December 17, 2026",
+  "checkedAt": "December 18, 2026",
   "verifiedAt": "December 17, 2026",
-  "reviewedAt": "December 17, 2026",
-  "reviewSummary": "Last updated: December 17, 2026",
+  "reviewedAt": "December 18, 2026",
+  "reviewSummary": "Last updated: December 18, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -1375,22 +1375,6 @@
         "Shen Yun Shen Yun Dance Saroyan Theatre Sat, Mar 20 - Sun, Mar 21, 2027"
       ],
       "verifiedDate": "2026-11-27"
-    },
-    {
-      "id": "golden-west-nutcracker-2026",
-      "title": "The Nutcracker",
-      "theater": "Golden West High School Drama",
-      "city": "Visalia",
-      "distance": 4,
-      "run": "December 16–17, 2026",
-      "next": "Thu, Dec 17 · 7:00 PM",
-      "performanceCount": "2 evening performances",
-      "description": "Golden West High School presents The Nutcracker at Rotary Theater, 330 S. Dollner Street. Performances are December 16 and 17 at 7:00 PM.",
-      "status": "now",
-      "sourceUrl": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2026-12-01",
-      "detailsUrl": "https://www.vusd.org/departments/student-services/vapa/calendar?cal_date=2026-12-01",
-      "organizationId": "golden-west-high",
-      "verifiedDate": "2026-12-16"
     },
     {
       "id": "gcp-junior-company-january-2027-auditions",

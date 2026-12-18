@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-17T10:37:26.263Z",
-  "completedDay": "2026-12-17",
+  "startedAt": "2026-12-18T13:26:42.994Z",
+  "completedDay": "2026-12-18",
   "organizations": [
     {
       "id": "visalia-fox",
@@ -25,8 +25,8 @@
           "sourceUrl": "https://www.foxvisalia.org/events/an-irish-christmas-1",
           "evidence": [
             "An Irish Christmas Sunday, December 20, 2026 3:00 PM 5:00 PM Visalia Fox Theatre 308 West Main Street Visalia, CA, 93291 United States",
-            "December 20, 2026 Sunday at 3:00pm.",
-            "breathtaking, high-energy display of Irish dancing at its very best."
+            "An Irish Christmas Fox Visalia Theatre December 20, 2026 Sunday at 3:00pm.",
+            "this unforgettable celebration blends the holiday carols you love with a breathtaking, high-energy display of Irish dancing at its very best."
           ]
         },
         {
@@ -38,7 +38,8 @@
           "sourceUrl": "https://www.foxvisalia.org/events/swan-lake",
           "evidence": [
             "Swan Lake Friday, April 23, 2027 7:00 PM 9:00 PM Visalia Fox Theatre 308 West Main Street Visalia, CA, 93291 United States",
-            "Swan Lake by International Ballet Stars ONE NIGHT ONLY — A must-see theatrical event."
+            "Swan Lake by International Ballet Stars ONE NIGHT ONLY — A must-see theatrical event.",
+            "From the moonlit lakeside where Princess Odette is held under a powerful spell, to the dazzling royal ballroom where the seductive Odile delivers the legendary 32 fouettés"
           ]
         }
       ],
@@ -61,11 +62,34 @@
         "https://www.visaliaicehouse.com/",
         "https://www.visaliaicehouse.com/projects-6",
         "https://www.visaliaicehouse.com/auditions",
-        "https://www.visaliaicehouse.com/auditions-coming-up"
+        "https://onthestage.tickets/the-visalia-players/season",
+        "https://onthestage.tickets/the-visalia-players/individual-tickets",
+        "https://www.visaliaicehouse.com/auditions-coming-up",
+        "https://onthestage.tickets/show/the-visalia-players/6b2085a8a58f3f8de3ca9085",
+        "https://onthestage.tickets/show/the-visalia-players/6b2085a8a58f3f8de3ca9085/tickets"
       ],
       "failures": [],
-      "candidates": [],
-      "changes": []
+      "candidates": [
+        {
+          "title": "Shadowlands",
+          "kind": "performance",
+          "venue": "Ice House Theater - 410 E. Race Ave., Visalia, CA 93291",
+          "start": "2027-02-05",
+          "end": "2027-02-13",
+          "sourceUrl": "https://onthestage.tickets/show/the-visalia-players/6b2085a8a58f3f8de3ca9085",
+          "evidence": [
+            "The Visalia Players presents Shadowlands Fri. Feb 5th 2027, 7:30 pm Sat. Feb 6th 2027, 7:30 pm Sun. Feb 7th 2027, 2:00 pm Thu. Feb 11th 2027, 7:30 pm Fri. Feb 12th 2027, 7:30 pm Sat. Feb 13th 2027, 7:30 pm",
+            "Ice House Theater - 410 E. Race Ave., Visalia, CA 93291"
+          ]
+        }
+      ],
+      "changes": [
+        {
+          "title": "Shadowlands",
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
+        }
+      ]
     },
     {
       "id": "encore",
@@ -249,6 +273,18 @@
       "failures": [],
       "candidates": [
         {
+          "title": "Little Women: A Victorian Christmas",
+          "kind": "performance",
+          "venue": "2nd Space Theatre",
+          "start": "2026-11-05",
+          "end": "2026-12-20",
+          "sourceUrl": "https://www.gcplayers.com/see-a-show",
+          "evidence": [
+            "Nov 5 to Dec 20 Little Women: A Victorian Christmas Thu, Nov 5, 2026 7:30 PM Sun, Dec 20, 2026 4:00 PM 2nd Space Theatre (map) Google Calendar ICS",
+            "Little Women: A Victorian Christmas Card will be playing November 5 - December 20 at 2nd Space Theatre."
+          ]
+        },
+        {
           "title": "Sherlock Holmes and the Adventure of the Fallen Soufflé",
           "kind": "performance",
           "venue": "2nd Space Theatre",
@@ -256,7 +292,7 @@
           "end": "2027-02-21",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
-            "Sherlock Holmes and the Adventure of the Fallen Soufflé Sat, Jan 2, 2027 8:00 PM Sun, Feb 21, 2027 4:00 PM 2nd Space Theatre (map)",
+            "Jan 2 to Feb 21 Sherlock Holmes and the Adventure of the Fallen Soufflé Sat, Jan 2, 2027 8:00 PM Sun, Feb 21, 2027 4:00 PM 2nd Space Theatre (map) Google Calendar ICS",
             "Sherlock Holmes and the Adventure of the Fallen Soufflé will be playing January 2 - February 21 at 2nd Space Theatre."
           ]
         },
@@ -268,31 +304,19 @@
           "end": "2027-04-04",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
-            "Les Misérables Fri, Jan 22, 2027 8:00 PM Sun, Apr 4, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
+            "Jan 22 to Apr 4 Les Misérables Fri, Jan 22, 2027 8:00 PM Sun, Apr 4, 2027 4:00 PM Roger Rocka's Dinner Theater (map) Google Calendar ICS",
             "Les Misérables will be playing January 22 - April 4 at Roger Rocka’s Dinner Theater."
-          ]
-        },
-        {
-          "title": "Private Lives",
-          "kind": "performance",
-          "venue": "2nd Space Theatre",
-          "start": "2027-02-26",
-          "end": "2027-04-18",
-          "sourceUrl": "https://www.gcplayers.com/see-a-show",
-          "evidence": [
-            "Private Lives Fri, Feb 26, 2027 8:00 PM Sun, Apr 18, 2027 4:00 PM 2nd Space Theatre (map)",
-            "Private Lives will be playing February 21 - April 18 at 2nd Space Theatre."
           ]
         },
         {
           "title": "Little Shop of Horrors",
           "kind": "performance",
-          "venue": "Roger Rocka's Dinner Theater",
+          "venue": "Roger Rocka’s Dinner Theater",
           "start": "2027-04-09",
           "end": "2027-05-23",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
-            "Little Shop of Horrors Fri, Apr 9, 2027 8:00 PM Sun, May 23, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
+            "Apr 9 to May 23 Little Shop of Horrors Fri, Apr 9, 2027 8:00 PM Sun, May 23, 2027 4:00 PM Roger Rocka's Dinner Theater (map) Google Calendar ICS",
             "Little Shop of Horrors will be playing April 9 - May 23 at Roger Rocka’s Dinner Theater."
           ]
         },
@@ -304,7 +328,7 @@
           "end": "2027-06-20",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
-            "Ripcord Fri, Apr 30, 2027 8:00 PM Sun, Jun 20, 2027 4:00 PM 2nd Space Theatre (map)",
+            "Apr 30 to Jun 20 Ripcord Fri, Apr 30, 2027 8:00 PM Sun, Jun 20, 2027 4:00 PM 2nd Space Theatre (map) Google Calendar ICS",
             "Ripcord will be playing April 30 - June 20 at 2nd Space Theatre."
           ]
         },
@@ -316,7 +340,7 @@
           "end": "2027-07-18",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
-            "Clue Fri, May 28, 2027 8:00 PM Sun, Jul 18, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
+            "May 28 to Jul 18 Clue Fri, May 28, 2027 8:00 PM Sun, Jul 18, 2027 4:00 PM Roger Rocka's Dinner Theater (map) Google Calendar ICS",
             "Clue will be playing May 28 - July 18 at Roger Rocka’s Dinner Theater."
           ]
         },
@@ -328,7 +352,7 @@
           "end": "2027-08-15",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
-            "Eleanor Fri, Jun 25, 2027 8:00 PM Sun, Aug 15, 2027 4:00 PM 2nd Space Theatre (map)",
+            "Jun 25 to Aug 15 Eleanor Fri, Jun 25, 2027 8:00 PM Sun, Aug 15, 2027 4:00 PM 2nd Space Theatre (map) Google Calendar ICS",
             "Eleanor will be playing June 25 - August 15 at 2nd Space Theatre."
           ]
         },
@@ -340,7 +364,7 @@
           "end": "2027-09-19",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
-            "Disney’s The Little Mermaid Fri, Jul 23, 2027 8:00 PM Sun, Sep 19, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
+            "Jul 23 to Sep 19 Disney’s The Little Mermaid Fri, Jul 23, 2027 8:00 PM Sun, Sep 19, 2027 4:00 PM Roger Rocka's Dinner Theater (map) Google Calendar ICS",
             "Disney’s The Little Mermaid will be playing July 23 - September 19 at Roger Rocka’s Dinner Theater."
           ]
         },
@@ -352,7 +376,7 @@
           "end": "2027-10-17",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
-            "An Old-Fashioned Family Murder Fri, Aug 27, 2027 8:00 PM Sun, Oct 17, 2027 4:00 PM 2nd Space Theatre (map)",
+            "Aug 27 to Oct 17 An Old-Fashioned Family Murder Fri, Aug 27, 2027 8:00 PM Sun, Oct 17, 2027 4:00 PM 2nd Space Theatre (map) Google Calendar ICS",
             "An Old-Fashioned Family Murder will be playing August 27 - October 17 at 2nd Space Theatre."
           ]
         },
@@ -364,7 +388,7 @@
           "end": "2027-11-14",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
-            "She Loves Me Fri, Sep 24, 2027 8:00 PM Sun, Nov 14, 2027 4:00 PM Roger Rocka's Dinner Theater (map)",
+            "Sep 24 to Nov 14 She Loves Me Fri, Sep 24, 2027 8:00 PM Sun, Nov 14, 2027 4:00 PM Roger Rocka's Dinner Theater (map) Google Calendar ICS",
             "She Loves Me will be playing September 24 - November 14 at Roger Rocka’s Dinner Theater."
           ]
         },
@@ -376,7 +400,7 @@
           "end": "2027-12-19",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
-            "It’s a Wonderful Life: A Live Radio Play Thu, Nov 4, 2027 8:00 PM Sun, Dec 19, 2027 4:00 PM 2nd Space Theatre (map)",
+            "Nov 4 to Dec 19 It’s a Wonderful Life: A Live Radio Play Thu, Nov 4, 2027 8:00 PM Sun, Dec 19, 2027 4:00 PM 2nd Space Theatre (map) Google Calendar ICS",
             "It’s a Wonderful Life: A Live Radio Play will be playing November 4 - December 19 at 2nd Space Theatre."
           ]
         },
@@ -388,7 +412,7 @@
           "end": "2028-01-16",
           "sourceUrl": "https://www.gcplayers.com/see-a-show",
           "evidence": [
-            "The Addams Family Fri, Nov 19, 2027 8:00 PM Sun, Jan 16, 2028 4:00 PM Roger Rocka's Dinner Theater (map)",
+            "Nov 19 to Jan 16 The Addams Family Fri, Nov 19, 2027 8:00 PM Sun, Jan 16, 2028 4:00 PM Roger Rocka's Dinner Theater (map) Google Calendar ICS",
             "The Addams Family will be playing November 19 - January 16, 2028 at Roger Rocka’s Dinner Theater."
           ]
         },
@@ -400,7 +424,7 @@
           "end": "2027-01-09",
           "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
           "evidence": [
-            "OPEN AUDITIONS - Little Shop of Horrors & Clue Saturday, January 9, 2027 10:00 AM 1:00 PM Roger Rocka's Dinner Theater (map)",
+            "Jan 9 OPEN AUDITIONS - Little Shop of Horrors & Clue Saturday, January 9, 2027 10:00 AM 1:00 PM Roger Rocka's Dinner Theater (map) Google Calendar ICS",
             "Auditions for Little Shop of Horrors and Clue will be held on January 9, 2027 at Roger Rocka’s Dinner Theater at 10AM."
           ]
         },
@@ -412,7 +436,8 @@
           "end": "2027-01-30",
           "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
           "evidence": [
-            "OPEN AUDITIONS - Junior Company Saturday, January 30, 2027 9:00 AM 11:00 AM Roger Rocka's Dinner Theater (map)"
+            "Jan 30 OPEN AUDITIONS - Junior Company Saturday, January 30, 2027 9:00 AM 11:00 AM Roger Rocka's Dinner Theater (map) Google Calendar ICS",
+            "This company performs for the pre-shows of Little Shop of Horrors and Clue ."
           ]
         }
       ],
@@ -474,11 +499,6 @@
         },
         {
           "title": "OPEN AUDITIONS - Little Shop of Horrors & Clue",
-          "action": "retained",
-          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
-        },
-        {
-          "title": "OPEN AUDITIONS - Junior Company",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         }
@@ -524,14 +544,14 @@
       ],
       "candidates": [
         {
-          "title": "Jersey Boys",
+          "title": "World Ballet Company: The Sleeping Beauty with a Live Orchestra",
           "kind": "performance",
           "venue": "Saroyan Theatre",
-          "start": "2027-02-02",
-          "end": "2027-02-04",
+          "start": "2027-02-12",
+          "end": "2027-02-12",
           "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
           "evidence": [
-            "Jersey Boys Jersey Boys Musicals Saroyan Theatre Tue, Feb 2 - Thu, Feb 4, 2027"
+            "World Ballet Company: The Sleeping Beauty with a Live Orchestra World Ballet Company: The Sleeping Beauty with a Live Orchestra Dance Saroyan Theatre Fri, Feb 12, 2027"
           ]
         },
         {
@@ -557,6 +577,17 @@
           ]
         },
         {
+          "title": "The Thorn",
+          "kind": "performance",
+          "venue": "Saroyan Theatre",
+          "start": "2027-04-10",
+          "end": "2027-04-10",
+          "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
+          "evidence": [
+            "The Thorn The Thorn Plays , Events Saroyan Theatre Sat, Apr 10, 2027"
+          ]
+        },
+        {
           "title": "A Beautiful Noise: The Neil Diamond Musical",
           "kind": "performance",
           "venue": "Saroyan Theatre",
@@ -568,36 +599,35 @@
           ]
         },
         {
-          "title": "World Ballet Company: The Sleeping Beauty with a Live Orchestra",
+          "title": "Jersey Boys",
           "kind": "performance",
           "venue": "Saroyan Theatre",
-          "start": "2027-02-12",
-          "end": "2027-02-12",
+          "start": "2027-02-02",
+          "end": "2027-02-04",
           "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
           "evidence": [
-            "World Ballet Company: The Sleeping Beauty with a Live Orchestra World Ballet Company: The Sleeping Beauty with a Live Orchestra Dance Saroyan Theatre Fri, Feb 12, 2027"
-          ]
-        },
-        {
-          "title": "The Thorn",
-          "kind": "performance",
-          "venue": "Saroyan Theatre",
-          "start": "2027-04-10",
-          "end": "2027-04-10",
-          "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
-          "evidence": [
-            "The Thorn The Thorn Plays, Events Saroyan Theatre Sat, Apr 10, 2027"
+            "Jersey Boys Jersey Boys Musicals Saroyan Theatre Tue, Feb 2 - Thu, Feb 4, 2027"
           ]
         }
       ],
       "changes": [
         {
-          "title": "Jersey Boys",
+          "title": "World Ballet Company: The Sleeping Beauty with a Live Orchestra",
+          "action": "withheld",
+          "reason": "possible duplicate"
+        },
+        {
+          "title": "The Bodyguard",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
         {
-          "title": "The Bodyguard",
+          "title": "Shen Yun",
+          "action": "retained",
+          "reason": "existing curated listing; extracted evidence recorded for reconciliation"
+        },
+        {
+          "title": "The Thorn",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
@@ -607,7 +637,7 @@
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         },
         {
-          "title": "The Thorn",
+          "title": "Jersey Boys",
           "action": "retained",
           "reason": "existing curated listing; extracted evidence recorded for reconciliation"
         }
@@ -835,9 +865,22 @@
           "sourceUrl": "https://app.arts-people.com/?show=387305",
           "evidence": [
             "Dead Giveaway A comedy by Pat Cook Directed by Cyndie Maxwell March 12,13,14,19,20,21,25,26,27,28",
-            "Fri, Mar 12th, 2027 at 7:00 pm",
-            "Sun, Mar 28th, 2027 at 2:00 pm",
-            "Address 514 E. Visalia St. Hanford, CA 93230"
+            "Address 514 E. Visalia St. Hanford, CA 93230",
+            "Please select a performance Fri, Mar 12th, 2027 at 7:00 pm Sat, Mar 13th, 2027 at 7:00 pm Sun, Mar 14th, 2027 at 2:00 pm Fri, Mar 19th, 2027 at 7:00 pm Sat, Mar 20th, 2027 at 2:00 pm Sun, Mar 21st, 2027 at 2:00 pm Thu, Mar 25th, 2027 at 7:00 pm Fri, Mar 26th, 2027 at 7:00 pm Sat, Mar 27th, 2027 at 2:00 pm Sun, Mar 28th, 2027 at 2:00 pm"
+          ]
+        },
+        {
+          "title": "Dead Giveaway",
+          "kind": "audition",
+          "venue": "The Kings Players Community Theatre",
+          "start": "2027-01-11",
+          "end": "2027-01-12",
+          "sourceUrl": "https://app.arts-people.com/?show=387305",
+          "evidence": [
+            "Auditions: Jan. 11 & 12 1M, 6F",
+            "Address 514 E. Visalia St. Hanford, CA 93230",
+            "Dead Giveaway A comedy by Pat Cook Directed by Cyndie Maxwell",
+            "Please select a performance Fri, Mar 12th, 2027 at 7:00 pm"
           ]
         },
         {
@@ -849,9 +892,22 @@
           "sourceUrl": "https://app.arts-people.com/?show=387306",
           "evidence": [
             "Drop Dead Ned A comedy by Wayne Tilley & Melinda Boutte Directed by Melinda Boutte June 4,5,6,11,12,13,17,18,19,20",
-            "Fri, Jun 4th, 2027 at 7:00 pm",
-            "Sun, Jun 20th, 2027 at 2:00 pm",
-            "Address 514 E. Visalia St. Hanford, CA 93230"
+            "Address 514 E. Visalia St. Hanford, CA 93230",
+            "Please select a performance Fri, Jun 4th, 2027 at 7:00 pm Sat, Jun 5th, 2027 at 7:00 pm Sun, Jun 6th, 2027 at 2:00 pm Fri, Jun 11th, 2027 at 7:00 pm Sat, Jun 12th, 2027 at 2:00 pm Sun, Jun 13th, 2027 at 2:00 pm Thu, Jun 17th, 2027 at 7:00 pm Fri, Jun 18th, 2027 at 7:00 pm Sat, Jun 19th, 2027 at 2:00 pm Sun, Jun 20th, 2027 at 2:00 pm"
+          ]
+        },
+        {
+          "title": "Drop Dead Ned",
+          "kind": "audition",
+          "venue": "The Kings Players Community Theatre",
+          "start": "2027-04-05",
+          "end": "2027-04-07",
+          "sourceUrl": "https://app.arts-people.com/?show=387306",
+          "evidence": [
+            "Auditions: April 5-7 3M,3F,1F child 6- 9",
+            "Address 514 E. Visalia St. Hanford, CA 93230",
+            "Drop Dead Ned A comedy by Wayne Tilley & Melinda Boutte",
+            "Please select a performance Fri, Jun 4th, 2027 at 7:00 pm"
           ]
         },
         {
@@ -863,9 +919,22 @@
           "sourceUrl": "https://app.arts-people.com/?show=387307",
           "evidence": [
             "Lend Me A Tenor A comedy by Ken Ludwig Directed by Dwayne Tubbs Sept. 3,4,5,10,11,12,16,17,18,19",
-            "Fri, Sep 3rd, 2027 at 7:00 pm",
-            "Sun, Sep 19th, 2027 at 2:00 pm",
-            "Address 514 E. Visalia St. Hanford, CA 93230"
+            "Address 514 E. Visalia St. Hanford, CA 93230",
+            "Please select a performance Fri, Sep 3rd, 2027 at 7:00 pm Sat, Sep 4th, 2027 at 7:00 pm Sun, Sep 5th, 2027 at 2:00 pm Fri, Sep 10th, 2027 at 7:00 pm Sat, Sep 11th, 2027 at 2:00 pm Sun, Sep 12th, 2027 at 2:00 pm Thu, Sep 16th, 2027 at 7:00 pm Fri, Sep 17th, 2027 at 7:00 pm Sat, Sep 18th, 2027 at 2:00 pm Sun, Sep 19th, 2027 at 2:00 pm"
+          ]
+        },
+        {
+          "title": "Lend Me A Tenor",
+          "kind": "audition",
+          "venue": "The Kings Players Community Theatre",
+          "start": "2027-07-05",
+          "end": "2027-07-07",
+          "sourceUrl": "https://app.arts-people.com/?show=387307",
+          "evidence": [
+            "Auditions: July 5-7 4M, 4F",
+            "Address 514 E. Visalia St. Hanford, CA 93230",
+            "Lend Me A Tenor A comedy by Ken Ludwig",
+            "Please select a performance Fri, Sep 3rd, 2027 at 7:00 pm"
           ]
         }
       ],
@@ -939,6 +1008,12 @@
   ],
   "socialStatus": "Not checked: official social API access is not configured.",
   "posterStatus": "Existing posters preserved; new artwork needs separate verification.",
-  "expirations": [],
-  "completedAt": "2026-12-17T10:38:26.265Z"
+  "expirations": [
+    {
+      "id": "golden-west-nutcracker-2026",
+      "title": "The Nutcracker",
+      "run": "December 16–17, 2026"
+    }
+  ],
+  "completedAt": "2026-12-18T13:27:36.342Z"
 }
