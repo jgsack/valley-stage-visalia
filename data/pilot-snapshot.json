@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "December 18, 2026",
-  "verifiedAt": "December 18, 2026",
-  "reviewedAt": "December 18, 2026",
-  "reviewSummary": "Last updated: December 18, 2026",
+  "checkedAt": "December 19, 2026",
+  "verifiedAt": "December 19, 2026",
+  "reviewedAt": "December 19, 2026",
+  "reviewSummary": "Last updated: December 19, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -566,26 +566,6 @@
       "evidence": [
         "A Christmas Carol | Reedley Opera House | Reedley, CA | Dec 3, 2027 to Dec 19, 2027",
         "MTI production231258 identifies Reedley River City Theatre Company, 1720 10th Street, Reedley CA93654."
-      ]
-    },
-    {
-      "id": "barn-christmas-cabaret-2026",
-      "title": "Christmas Cabaret – BTYP Fundraiser",
-      "theater": "Porterville Barn Theater",
-      "city": "Porterville",
-      "distance": 31,
-      "run": "December 18, 2026",
-      "next": "Fri, Dec 18 · 7:00 PM",
-      "performanceCount": "1 performance · $5 at the door",
-      "description": "Youth and adult performers present a holiday cabaret supporting the Barn Theater Youth Program. One night only at the Barn Theater, 42 S. Plano Street, Porterville. Admission is $5 at the door.",
-      "status": "now",
-      "sourceUrl": "https://portervillebarntheater.com/the-barn-theaters-christmas-cabaret-2026-btyp-fundraiser/",
-      "detailsUrl": "https://portervillebarntheater.com/the-barn-theaters-christmas-cabaret-2026-btyp-fundraiser/",
-      "organizationId": "porterville-barn",
-      "verifiedDate": "2026-12-18",
-      "evidence": [
-        "The Barn Theater’s Christmas Cabaret 2026 – BTYP Fundraiser",
-        "Friday, December 18th @ 7pm; $5 entry at the door; 42 S Plano, Porterville CA | The Barn Theater"
       ]
     },
     {
@@ -1473,6 +1453,46 @@
         "December10 full live ATG specific production page: Schedule SatApr10,2027 7PM PT, doors6PM; general saleDecember11 10AM PT."
       ],
       "verifiedDate": "2026-12-10"
+    },
+    {
+      "id": "fresno-state-1bf51c16d3a1",
+      "title": "Yo Te Esperaba: An Abolition Story",
+      "theater": "Fresno State Theatre Arts",
+      "city": "Fresno",
+      "distance": 48,
+      "run": "January 26, 2027",
+      "next": "Tue, Jan 26",
+      "performanceCount": "See audition details",
+      "description": "Yo Te Esperaba: An Abolition Story at Dennis and Cheryl Woods Theatre. See the official page for the complete schedule and details.",
+      "status": "auditions",
+      "sourceUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
+      "detailsUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
+      "organizationId": "fresno-state",
+      "aiManaged": true,
+      "evidence": [
+        "Yo Te Esperaba: An Abolition Story Tuesday, January 26, 2027 | 6:00 PM – 9:00 PM | Dennis and Cheryl Woods Theatre"
+      ],
+      "verifiedDate": "2026-12-19"
+    },
+    {
+      "id": "fresno-state-f438f22019b6",
+      "title": "The Shawshank Redemption",
+      "theater": "Fresno State Theatre Arts",
+      "city": "Fresno",
+      "distance": 48,
+      "run": "January 27, 2027",
+      "next": "Wed, Jan 27",
+      "performanceCount": "See audition details",
+      "description": "The Shawshank Redemption at John W. Wright Theatre. See the official page for the complete schedule and details.",
+      "status": "auditions",
+      "sourceUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
+      "detailsUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
+      "organizationId": "fresno-state",
+      "aiManaged": true,
+      "evidence": [
+        "The Shawshank Redemption Wednesday, January 27, 2027 | 6:00 PM – 9:00 PM | John W. Wright Theatre"
+      ],
+      "verifiedDate": "2026-12-19"
     }
   ],
   "sources": [
