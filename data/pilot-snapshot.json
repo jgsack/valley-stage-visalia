@@ -723,7 +723,7 @@
       "city": "Fresno",
       "distance": 46,
       "run": "November 5–December 20",
-      "next": "Fri, Dec 18 · 8:00 PM",
+      "next": "Sat, Dec 19 · 8:00 PM",
       "performanceCount": "Thursday–Sunday performances",
       "description": "Jo, Meg, Beth, and Amy's timeless story unfolds against a Civil War-era Christmas backdrop in this returning holiday production.",
       "status": "now",
@@ -753,7 +753,7 @@
       "city": "Reedley",
       "distance": 34,
       "run": "December 5–20",
-      "next": "Fri, Dec 18 · 7:00 PM",
+      "next": "Sat, Dec 19 · 7:00 PM",
       "performanceCount": "8 performances",
       "description": "The Cat in the Hat guides Jojo through a colorful musical adventure featuring Horton, the Whos, and other Dr. Seuss favorites.",
       "status": "now",
@@ -1007,7 +1007,7 @@
       "city": "Fresno",
       "distance": 46,
       "run": "November 20, 2026–January 17, 2027",
-      "next": "Fri, Dec 18 · 8:00 PM",
+      "next": "Sat, Dec 19 · 8:00 PM",
       "performanceCount": "Run announced",
       "description": "The irreverent fairy-tale musical follows Shrek, Donkey, and Princess Fiona on a big-hearted quest that turns storybook expectations upside down.",
       "status": "now",
@@ -1422,7 +1422,7 @@
       "run": "January 25, 2027",
       "next": "Mon, Jan 25 · 6:00 PM",
       "performanceCount": "Open audition · 6:00–9:00 PM",
-      "description": "Fresno State's spring mainstage auditions are January 25, 6:00–9:00 PM, at John W. Wright Theatre, Speech Arts Building. Open to Theatre Arts majors and minors, Fresno State students and Fresno community members. Information sessions: Yo Te Esperaba, December 9, 4:00–5:00 PM, Lab School 101 Theatre; The Shawshank Redemption, December 10, 4:00–6:00 PM, Dennis and Cheryl Woods Theatre. January 26–27 callbacks are invitation-only. See the official page for preparation instructions; confirm details with the department because its newly linked PDF contains inconsistent years and an audition end-time conflict.",
+      "description": "Open to Fresno State students and Fresno community members. Audition for Yo Te Esperaba and The Shawshank Redemption on January 25 from 6–9 PM at John W. Wright Theatre, Speech Arts Building. January 26–27 callbacks are by invitation only. Check preparation instructions with the department; the linked PDF differs from the audition page on dates and end time.",
       "status": "auditions",
       "sourceUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
       "detailsUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
@@ -1453,46 +1453,6 @@
         "December10 full live ATG specific production page: Schedule SatApr10,2027 7PM PT, doors6PM; general saleDecember11 10AM PT."
       ],
       "verifiedDate": "2026-12-10"
-    },
-    {
-      "id": "fresno-state-1bf51c16d3a1",
-      "title": "Yo Te Esperaba: An Abolition Story",
-      "theater": "Fresno State Theatre Arts",
-      "city": "Fresno",
-      "distance": 48,
-      "run": "January 26, 2027",
-      "next": "Tue, Jan 26",
-      "performanceCount": "See audition details",
-      "description": "Yo Te Esperaba: An Abolition Story at Dennis and Cheryl Woods Theatre. See the official page for the complete schedule and details.",
-      "status": "auditions",
-      "sourceUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
-      "detailsUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
-      "organizationId": "fresno-state",
-      "aiManaged": true,
-      "evidence": [
-        "Yo Te Esperaba: An Abolition Story Tuesday, January 26, 2027 | 6:00 PM – 9:00 PM | Dennis and Cheryl Woods Theatre"
-      ],
-      "verifiedDate": "2026-12-19"
-    },
-    {
-      "id": "fresno-state-f438f22019b6",
-      "title": "The Shawshank Redemption",
-      "theater": "Fresno State Theatre Arts",
-      "city": "Fresno",
-      "distance": 48,
-      "run": "January 27, 2027",
-      "next": "Wed, Jan 27",
-      "performanceCount": "See audition details",
-      "description": "The Shawshank Redemption at John W. Wright Theatre. See the official page for the complete schedule and details.",
-      "status": "auditions",
-      "sourceUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
-      "detailsUrl": "https://cah.fresnostate.edu/theatrearts/students/auditions.html",
-      "organizationId": "fresno-state",
-      "aiManaged": true,
-      "evidence": [
-        "The Shawshank Redemption Wednesday, January 27, 2027 | 6:00 PM – 9:00 PM | John W. Wright Theatre"
-      ],
-      "verifiedDate": "2026-12-19"
     }
   ],
   "sources": [
@@ -1518,12 +1478,12 @@
     },
     {
       "name": "Porterville Barn Theater",
-      "note": "December 18: The Barn Theater Youth Program’s Christmas Cabaret is a one-night fundraiser at 7 PM. Admission is $5 at the door.",
+      "note": "December 19: The Christmas Cabaret ended December 18. No new dated production or open audition was verified.",
       "waiting": false
     },
     {
       "name": "Reedley River City Theatre",
-      "note": "December 14: Seussical returns Friday, December 18 at 7 PM and runs through December 20. OvationTix inventory was not readable.",
+      "note": "December 19: Seussical plays Saturday at 7 PM and closes Sunday, December 20. OvationTix inventory was not readable.",
       "waiting": false
     },
     {
@@ -1533,7 +1493,7 @@
     },
     {
       "name": "Roger Rocka's / GCP",
-      "note": "December 18: Little Women and Shrek both start at 8 PM. At Roger Rocka’s, dinner starts at 5:30 PM and the preshow at 7:30 PM.",
+      "note": "December 19: Little Women and Shrek both start at 8 PM. At Roger Rocka’s, dinner starts at 5:30 PM and the preshow at 7:30 PM.",
       "waiting": false
     },
     {
@@ -1548,7 +1508,7 @@
     },
     {
       "name": "Fresno State Theatre Arts",
-      "note": "December 5: the live audition page retains January 25, 2027, 6–9 PM, December 9/10 information sessions and invitation-only January 26/27 callbacks. Its newly linked Yo Te Esperaba preparation PDF contains inconsistent 2026 dates and a 10 PM audition end time; retained the clear live-page schedule and flagged confirmation. Yo's March 13 curtain still conflicts between the audition page (2 PM) and ticket inventory (7:30 PM); its March 11 opening remains 7:30 PM.",
+      "note": "December 19: January 25, 6–9 PM is the open audition. January 26 and 27 are invitation-only callbacks. The preparation PDF and audition page disagree on year and end time. Yo Te Esperaba’s March 13 curtain remains 2 PM on the audition page versus 7:30 PM in ticket inventory.",
       "waiting": false
     },
     {

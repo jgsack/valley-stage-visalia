@@ -148,6 +148,12 @@ export function validate(candidate,pages,day=today()){
   if(typeof candidate.venue!=="string" || !candidate.venue.trim()) return false;
   if(!Array.isArray(candidate.evidence)||!candidate.evidence.length||candidate.evidence.some(q=>typeof q!=="string"||q.length<8||q.length>1200||!page.text.includes(clean(q))))return false;
   const evidence=candidate.evidence.join(" ");
+  // A quote can omit the heading governing both Fresno State callback rows.
+  // Do not accept a date found only in the invitation-only section.
+  if(candidate.kind==="audition"){
+    const publicText=page.text.replace(/\bcallbacks?\s+(?:please note that\s+)?callbacks? are by invitation only\b[\s\S]*?(?=\baudition information sessions\b|\bopen auditions?\b|$)/gi," ");
+    if(publicText!==page.text && candidate.evidence.some(q=>!publicText.includes(clean(q))))return false;
+  }
   // A month announcement is not an exact run. Never fabricate its first/last
   // days (for example, "November 2026" becoming November 1–30).
   const calendarMonth="(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)";

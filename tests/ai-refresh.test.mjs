@@ -6,6 +6,16 @@ const text="Hamlet at Test Theatre. October 2 to October 4, 2026.";
 const pages=[{url:"https://theatre.example/show",text}];
 const event={title:"Hamlet",kind:"performance",venue:"Test Theatre",start:"2026-10-02",end:"2026-10-04",sourceUrl:pages[0].url,evidence:[text]};
 
+test("an omitted invitation-only heading cannot turn either callback into an open call",()=>{
+  const quotes=["Spring Mainstage Auditions January 25, 2027","Hamlet January 26, 2027","Macbeth January 27, 2027"];
+  const page={url:event.sourceUrl,text:quotes[0]+" CALLBACKS Please note that Callbacks are by invitation only. "+quotes.slice(1).join(" ")+" AUDITION INFORMATION SESSIONS"};
+  quotes.forEach((quote,i)=>{
+    const date="2027-01-"+(25+i);
+    const candidate={...event,kind:"audition",title:quote.split(" January")[0],start:date,end:date,evidence:[quote]};
+    assert.equal(validate(candidate,[page],"2026-12-19"),i===0);
+  });
+});
+
 test("calendar dates cannot become a production title; numeric play titles remain valid", () => {
   const quote="November 12-21, 2026 Evening Performances: November 12,13,14,19,20,21 at 7pm";
   const candidate={...event,title:"November 12-21, 2026",start:"2026-11-12",end:"2026-11-21",evidence:[quote]};
