@@ -2,6 +2,14 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2026-12-20",
+      "result": "Scheduled 17b7088 added four GCP audition sessions. Confirmed all four at 10 AM–noon, removed stray Little Women text from March 27 per current calendar and detail, and added May 22 and September 18 Junior Company sessions. The Addams Family detail confirms January 16, 2028 despite the calendar ending it in 2027. An Irish Christmas now playing at 3 PM, Shrek at 1:30 PM, Little Women and Reedley Seussical at 2 PM. No expirations or new eligible posters. 79 listings, 19 organizations.",
+      "evidence": ["https://www.gcplayers.com/gcp-audition-calendar", "https://www.gcplayers.com/gcp-audition-calendar/eleanor-familymurder", "https://www.gcplayers.com/gcp-audition-calendar/jc-auditions-summerfall2027", "https://www.gcplayers.com/gcp-audition-calendar/jc-auditions-summerfall2027-rjxad", "https://www.foxvisalia.org/events/an-irish-christmas-1", "https://gcplayers.simpletix.com/", "https://rogerrockas.com/shows/categories/roger-rockas/shrek-the-musical/", "https://www.rctcreedley.com/box-office-hours-1"],
+      "access": "Southern, northern and Fox feeds responded. Four OvationTix shells, three Lindsay Zeffy links 403, two Fox Etix 202 without inventory. Selma and Broadway in Fresno five feeds each 403. MTI confirmed three Selma runs. Five legacy convention links redirected to Events Fresno JS calendar. Simon 7 vs 7:30, missing June Swan Lake, Lindsay and Fresno State conflicts remain unresolved.",
+      "schools": "December VAPA recovered via web. 40 monthly requests through July and both Ludus links returned 403. Mt. Whitney and Redwood theater site inaccessible. COS April 30 vs April 29 form unresolved. TCOE summer dates pending.",
+      "social": "Discovery attempted for all 19. Facebook blocked or inaccessible; Instagram and public searches inconclusive. No new verified permanent post."
+    },
+    {
       "checkedAt": "2026-12-19",
       "result": "Scheduled 51841b6 expired Porterville Christmas Cabaret but imported two invitation-only callbacks. Removed both, retained January 25 open call and added a validator regression test. Advanced Reedley Seussical to December 19 at 7 PM and Little Women and Shrek to 8 PM. No new verified productions or eligible art. 73 listings, 19 organizations.",
       "evidence": ["https://cah.fresnostate.edu/theatrearts/students/auditions.html", "https://www.rctcreedley.com/2026-season", "https://www.rctcreedley.com/box-office-hours-1", "https://gcplayers.simpletix.com/", "https://rogerrockas.com/shows/categories/roger-rockas/shrek-the-musical/"],
