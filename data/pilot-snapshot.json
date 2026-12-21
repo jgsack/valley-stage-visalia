@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "December 20, 2026",
+  "checkedAt": "December 21, 2026",
   "verifiedAt": "December 20, 2026",
-  "reviewedAt": "December 20, 2026",
-  "reviewSummary": "Last updated: December 20, 2026",
+  "reviewedAt": "December 21, 2026",
+  "reviewSummary": "Last updated: December 21, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -306,26 +306,6 @@
       "verifiedDate": "2026-12-14",
       "evidence": [
         "Visually verified on CMT’s 2027 season poster: Holiday Surprise Show, December 3–12, 2027. Venue from the season page."
-      ]
-    },
-    {
-      "id": "fox-an-irish-christmas-2026",
-      "title": "An Irish Christmas",
-      "theater": "Visalia Fox Theatre",
-      "city": "Visalia",
-      "distance": 1,
-      "run": "December 20, 2026",
-      "next": "Sun, Dec 20 · 3:00 PM",
-      "performanceCount": "1 performance",
-      "description": "Kerry Irish Productions brings a fully staged, family-friendly celebration of Irish dance, live music, song and storytelling to the Visalia Fox Theatre, 308 West Main Street. The venue and producer confirm a 3 PM curtain.",
-      "status": "now",
-      "sourceUrl": "https://www.foxvisalia.org/events/an-irish-christmas-1",
-      "detailsUrl": "https://www.foxvisalia.org/events/an-irish-christmas-1",
-      "organizationId": "visalia-fox",
-      "aiManaged": false,
-      "verifiedDate": "2026-12-12",
-      "evidence": [
-        "Venue full event page: Sunday December20,2026 3PM, VisaliaFoxTheatre308WestMainStreet93291. Producer full Visalia guide independently confirms fully staged all-ages theatrical dance/music/song/storytelling, December20,2026 3PM."
       ]
     },
     {
@@ -717,22 +697,6 @@
       ]
     },
     {
-      "id": "little-women-christmas-gcp",
-      "title": "Little Women: A Victorian Christmas Card",
-      "theater": "Good Company Players · 2nd Space Theatre",
-      "city": "Fresno",
-      "distance": 46,
-      "run": "November 5–December 20",
-      "next": "Sun, Dec 20 · 2:00 PM",
-      "performanceCount": "Thursday–Sunday performances",
-      "description": "Jo, Meg, Beth, and Amy's timeless story unfolds against a Civil War-era Christmas backdrop in this returning holiday production.",
-      "status": "now",
-      "sourceUrl": "https://www.gcplayers.com/see-a-show/little-women",
-      "detailsUrl": "https://www.simpletix.com/e/little-women-a-victorian-christmas-card-tickets-215196",
-      "image": "/posters/gcp-little-women.png",
-      "imageMode": "contain"
-    },
-    {
       "id": "diary-wimpy-kid-selma",
       "title": "Diary of a Wimpy Kid the Musical",
       "theater": "Selma Arts Center",
@@ -745,22 +709,6 @@
       "status": "soon",
       "sourceUrl": "https://www.selmaartscenter.com/season-2026",
       "detailsUrl": "https://www.selmaartscenter.com/season-2026"
-    },
-    {
-      "id": "seussical-reedley",
-      "title": "Seussical the Musical",
-      "theater": "Reedley's River City Theatre Company",
-      "city": "Reedley",
-      "distance": 34,
-      "run": "December 5–20",
-      "next": "Sun, Dec 20 · 2:00 PM",
-      "performanceCount": "8 performances",
-      "description": "The Cat in the Hat guides Jojo through a colorful musical adventure featuring Horton, the Whos, and other Dr. Seuss favorites.",
-      "status": "now",
-      "sourceUrl": "https://www.rctcreedley.com/",
-      "detailsUrl": "https://ci.ovationtix.com/36374/production/1264345",
-      "image": "/posters/reedley-2026-season.png",
-      "imageMode": "contain"
     },
     {
       "id": "lightning-thief-lindsay",
