@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "December 21, 2026",
-  "verifiedAt": "December 20, 2026",
+  "verifiedAt": "December 21, 2026",
   "reviewedAt": "December 21, 2026",
   "reviewSummary": "Last updated: December 21, 2026",
   "socialDiscovery": {
@@ -894,7 +894,7 @@
       "next": "Mon, Dec 21 · 7:00 PM",
       "performanceCount": "2 performances",
       "description": "World Ballet Company's holiday production features 40 dancers, hand-crafted sets, and more than 150 costumes in a family-friendly staging of the classic ballet.",
-      "status": "soon",
+      "status": "now",
       "sourceUrl": "https://worldballetcompany.com/event/saroyan-theatre/",
       "detailsUrl": "https://worldballetcompany.com/event/saroyan-theatre/",
       "image": "/posters/saroyan-nutcracker.jpg",
@@ -955,12 +955,12 @@
       "city": "Fresno",
       "distance": 46,
       "run": "November 20, 2026–January 17, 2027",
-      "next": "Sun, Dec 20 · 1:30 PM",
+      "next": "Sat, Dec 26 · 8:00 PM",
       "performanceCount": "Run announced",
       "description": "The irreverent fairy-tale musical follows Shrek, Donkey, and Princess Fiona on a big-hearted quest that turns storybook expectations upside down.",
       "status": "now",
       "sourceUrl": "https://www.gcplayers.com/see-a-show/shrekthemusical",
-      "detailsUrl": "https://www.gcplayers.com/see-a-show/shrekthemusical",
+      "detailsUrl": "https://rogerrockas.com/shows/categories/roger-rockas/shrek-the-musical/",
       "image": "/posters/roger-rockas-shrek-auditions.jpg",
       "imageMode": "cover"
     },
@@ -1532,7 +1532,7 @@
   "sources": [
     {
       "name": "Visalia Fox Theatre",
-      "note": "December 12: newly monitored for theatrical productions and staged dance, not its films, stand-up or ordinary concerts. Added An Irish Christmas December 20 at 3 PM and International Ballet Stars' Swan Lake April 23, 2027 at 7 PM, verified on specific venue pages; Irish Christmas also corroborated by its producer. Official ticket links are available on each event page.",
+      "note": "December 21: An Irish Christmas ended December 20. International Ballet Stars’ Swan Lake plays April 23, 2027 at 7 PM. The venue links to Etix, but ticket availability could not be verified.",
       "waiting": false
     },
     {
@@ -1557,7 +1557,7 @@
     },
     {
       "name": "Reedley River City Theatre",
-      "note": "December 20: Seussical closes Sunday at 2 PM. OvationTix inventory was not readable.",
+      "note": "December 21: Seussical ended December 20. The next announced run is March 5–21, 2027. OvationTix inventory was not readable.",
       "waiting": false
     },
     {
@@ -1567,12 +1567,12 @@
     },
     {
       "name": "Roger Rocka's / GCP",
-      "note": "December 20: Shrek starts at 1:30 PM and Little Women closes at 2 PM. The 2027 audition calendar includes Junior Company calls in January, May and September.",
+      "note": "December 21: Little Women closed December 20. Shrek returns Saturday, December 26 at 8 PM, with dinner from 5:30 PM and a 7:30 PM preshow.",
       "waiting": false
     },
     {
       "name": "Saroyan Theatre",
-      "note": "December 14: Lively Arts Foundation’s Nutcracker ended December 13. World Ballet Company’s separate production plays December 21 and 22 at 7 PM. Simon’s time conflict and the missing June Swan Lake date remain unresolved. Broadway pages returned HTTP 403.",
+      "note": "December 21: World Ballet Company’s The Nutcracker plays December 21 and 22 at 7 PM. ATG still shows conflicting times for The Simon & Garfunkel Story. The June Swan Lake date could not be reconfirmed. Broadway pages returned HTTP 403.",
       "waiting": false
     },
     {
