@@ -2,6 +2,14 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2026-12-22",
+      "result": "Fallback 51079336266 failed with invalid extraction response after COS; no GitHub refresh commit. Independent audit advanced World Ballet Nutcracker to December 22 at 7 PM and added eight performance times plus direct CMT Spelling Bee ticket link. No additions, expirations or newly cleared artwork. 76 listings across 19 organizations.",
+      "evidence": ["https://worldballetcompany.com/event/saroyan-theatre/", "https://tickets.cmtworks.com/eventperformances.asp?evt=124", "https://tickets.cmtworks.com/include/widgets/events/performancelist.asp?action=perf&page=1"],
+      "access": "33 southern, 19 northern and four Fox feeds responded. Four OvationTix shells, three Lindsay Zeffy links 403, Fox Etix 202. Five Selma and five Broadway pages 403; MTI confirmed three Selma runs. Five legacy Fresno links redirected to Events Fresno JS calendar. Simon time, missing June Swan Lake, Lindsay and Fresno State conflicts persist. GCP Private Lives ends April 18 vs inventory April 17; Wonderful Life opens November 4 per GCP and date field vs November 5 in ticket prose.",
+      "schools": "School homepages recovered via web. VAPA search only. 40 monthly requests through July returned 403. Redwood theater and both Ludus links inaccessible. COS April 30 vs April 29 form unresolved. TCOE summer dates pending.",
+      "social": "Discovery attempted for all 19. Facebook blocked or inaccessible, Instagram and public searches inconclusive. No new verified permanent post."
+    },
+    {
       "checkedAt": "2026-12-21",
       "result": "Fallback 50821025673 completed (284a430), expiring An Irish Christmas, Little Women and Reedley Seussical. Marked World Ballet Company’s Nutcracker now playing December 21 and 22 at 7 PM. Shrek returns December 26 at 8 PM; linked venue inventory. No verified additions or new eligible posters. 76 listings across 19 organizations.",
       "evidence": ["https://worldballetcompany.com/event/saroyan-theatre/", "https://rogerrockas.com/shows/categories/roger-rockas/shrek-the-musical/", "https://www.gcplayers.com/see-a-show", "https://www.gcplayers.com/see-a-show/private-lives", "https://www.simpletix.com/e/private-lives-tickets-264816"],

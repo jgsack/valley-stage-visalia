@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "December 21, 2026",
-  "verifiedAt": "December 21, 2026",
-  "reviewedAt": "December 21, 2026",
-  "reviewSummary": "Last updated: December 21, 2026",
+  "checkedAt": "December 22, 2026",
+  "verifiedAt": "December 22, 2026",
+  "reviewedAt": "December 22, 2026",
+  "reviewSummary": "Last updated: December 22, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -215,16 +215,17 @@
       "city": "Clovis",
       "distance": 41,
       "run": "February 12–21, 2027",
-      "next": "Fri, Feb 12",
-      "performanceCount": "Run announced",
-      "description": "CMT Blackbox at Sierra Vista Mall, 1050 Shaw Avenue, Clovis. Check with CMT for individual performance times.",
+      "next": "Fri, Feb 12 · 7:30 PM",
+      "performanceCount": "8 performances",
+      "description": "CMT Blackbox at Sierra Vista Mall, 1050 Shaw Avenue, Clovis. Evening shows at 7:30 PM on February 12, 13, 19 and 20. Matinees at 2 PM on February 13, 14, 20 and 21. CMT recommends ages 13 and up.",
       "status": "soon",
       "sourceUrl": "https://www.cmtworks.org/2020-season",
-      "detailsUrl": "https://www.cmtworks.org/2020-season",
+      "detailsUrl": "https://tickets.cmtworks.com/eventperformances.asp?evt=124",
       "organizationId": "cmt-fresno",
       "aiManaged": false,
-      "verifiedDate": "2026-12-14",
+      "verifiedDate": "2026-12-22",
       "evidence": [
+        "CMT ticket event 124, performances 767–774: February 12, 13, 19, 20 at 7:30 PM and February 13, 14, 20, 21 at 2 PM, Sierra Vista Mall.",
         "Visually verified on CMT’s 2027 season poster: The 25th Annual Putnam County Spelling Bee, February 12–21, 2027. Venue from the season page and Blackbox designation."
       ]
     },
@@ -891,7 +892,7 @@
       "city": "Fresno",
       "distance": 44,
       "run": "December 21–22",
-      "next": "Mon, Dec 21 · 7:00 PM",
+      "next": "Tue, Dec 22 · 7:00 PM",
       "performanceCount": "2 performances",
       "description": "World Ballet Company's holiday production features 40 dancers, hand-crafted sets, and more than 150 costumes in a family-friendly staging of the classic ballet.",
       "status": "now",
@@ -1572,7 +1573,7 @@
     },
     {
       "name": "Saroyan Theatre",
-      "note": "December 21: World Ballet Company’s The Nutcracker plays December 21 and 22 at 7 PM. ATG still shows conflicting times for The Simon & Garfunkel Story. The June Swan Lake date could not be reconfirmed. Broadway pages returned HTTP 403.",
+      "note": "December 22: World Ballet Company’s The Nutcracker closes at 7 PM. ATG shows conflicting times for The Simon & Garfunkel Story. The June Swan Lake date could not be reconfirmed. Broadway pages returned HTTP 403.",
       "waiting": false
     },
     {
@@ -1622,7 +1623,7 @@
     },
     {
       "name": "Children's Musical Theaterworks",
-      "note": "December 16: CMT is taking registrations for 13 auditions on March 7 by appointment at Sierra Vista Mall in Clovis. March 9 is for callbacks only.",
+      "note": "December 22: CMT lists eight Spelling Bee performances in Clovis, February 12–21. Auditions for 13 are March 7 by appointment. March 9 is for callbacks only.",
       "waiting": false
     }
   ]

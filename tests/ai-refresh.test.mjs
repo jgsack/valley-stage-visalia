@@ -1,10 +1,20 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import {validReply} from "../scripts/refresh-listings-ai.mjs";
 import {allowed,validate,merge,pageText,encoreAuditionFeedPage,vusdCalendarText,vusdCalendarUrls,expireListings,publishedRunEnd} from "../scripts/refresh-listings-ai.mjs";
 const source={id:"test",name:"Test Theatre",city:"Visalia",distanceMiles:2,officialUrls:["https://theatre.example/"],secondaryHosts:[]};
 const text="Hamlet at Test Theatre. October 2 to October 4, 2026.";
 const pages=[{url:"https://theatre.example/show",text}];
 const event={title:"Hamlet",kind:"performance",venue:"Test Theatre",start:"2026-10-02",end:"2026-10-04",sourceUrl:pages[0].url,evidence:[text]};
+
+test("reject malformed or oversized replies before caching or reusing them",()=>{
+  for(const answer of [undefined,null,{}, {events:[null]}, {events:Array(21).fill(event)}])
+    assert.equal(validReply(answer,{}),false);
+  assert.equal(validReply({events:[]},{}),true);
+  assert.equal(validReply({events:[event]},{}),true);
+  assert.equal(validReply({approvedIndices:[1]},{candidates:[event]}),false);
+  assert.equal(validReply({approvedIndices:[0]},{candidates:[event]}),true);
+});
 
 test("an omitted invitation-only heading cannot turn either callback into an open call",()=>{
   const quotes=["Spring Mainstage Auditions January 25, 2027","Hamlet January 26, 2027","Macbeth January 27, 2027"];
