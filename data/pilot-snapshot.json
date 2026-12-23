@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "December 22, 2026",
+  "checkedAt": "December 23, 2026",
   "verifiedAt": "December 22, 2026",
-  "reviewedAt": "December 22, 2026",
-  "reviewSummary": "Last updated: December 22, 2026",
+  "reviewedAt": "December 23, 2026",
+  "reviewSummary": "Last updated: December 23, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -884,22 +884,6 @@
       "detailsUrl": "https://www.encoretulare.org/shows",
       "image": "/posters/encore-james-and-the-giant-peach.jpg",
       "imageMode": "cover"
-    },
-    {
-      "id": "nutcracker-saroyan",
-      "title": "World Ballet Company: The Nutcracker",
-      "theater": "Saroyan Theatre",
-      "city": "Fresno",
-      "distance": 44,
-      "run": "December 21–22",
-      "next": "Tue, Dec 22 · 7:00 PM",
-      "performanceCount": "2 performances",
-      "description": "World Ballet Company's holiday production features 40 dancers, hand-crafted sets, and more than 150 costumes in a family-friendly staging of the classic ballet.",
-      "status": "now",
-      "sourceUrl": "https://worldballetcompany.com/event/saroyan-theatre/",
-      "detailsUrl": "https://worldballetcompany.com/event/saroyan-theatre/",
-      "image": "/posters/saroyan-nutcracker.jpg",
-      "imageMode": "contain"
     },
     {
       "id": "jersey-boys-saroyan",
