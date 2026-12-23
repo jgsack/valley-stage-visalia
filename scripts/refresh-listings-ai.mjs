@@ -26,6 +26,9 @@ export function publishedRunEnd(run) {
 export function expireListings(snapshot, day) {
   const expired = snapshot.shows.filter(show => { const end = publishedRunEnd(show.run); return end && end < day; });
   snapshot.shows = snapshot.shows.filter(show => !expired.includes(show));
+  if(expired.length) snapshot.verifiedAt=new Intl.DateTimeFormat("en-US",{
+    timeZone:"UTC",month:"long",day:"numeric",year:"numeric"
+  }).format(new Date(day+"T12:00:00Z"));
   return expired.map(show => ({id:show.id,title:show.title,run:show.run}));
 }
 export function allowed(url, source) {

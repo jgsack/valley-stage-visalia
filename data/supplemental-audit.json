@@ -2,6 +2,14 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2026-12-23",
+      "result": "Fallback 51355856765 completed (34764f7). World Ballet Company’s Nutcracker expired. Invalid extraction for Roger Rocka’s isolated; independently confirmed Shrek December 26 at 8 PM. No additions or new eligible artwork. 75 listings, 19 organizations. Expirations now count toward the material change date.",
+      "evidence": ["https://worldballetcompany.com/event/saroyan-theatre/", "https://rogerrockas.com/shows/categories/roger-rockas/shrek-the-musical/", "https://www.gcplayers.com/gcp-audition-calendar"],
+      "access": "33 southern, 19 northern and four Fox feeds responded. Four OvationTix shells, three Lindsay Zeffy 403, Fox Etix 202. Five Selma and five Broadway pages 403; MTI confirmed three Selma runs. Five legacy Fresno links redirect to Events Fresno JS calendar. Simon time, missing June Swan Lake, Lindsay, GCP and Fresno State conflicts persist.",
+      "schools": "December VAPA recovered via web. 40 monthly requests through July returned 403. Golden West homepage, Redwood theater and both Ludus links inaccessible. COS April 30 vs April 29 on form unresolved. TCOE summer dates pending.",
+      "social": "Discovery attempted for all 19. Facebook blocked or inaccessible; Instagram and public searches inconclusive. No new verified permanent post."
+    },
+    {
       "checkedAt": "2026-12-22",
       "result": "Fallback 51079336266 failed with invalid extraction response after COS; no GitHub refresh commit. Independent audit advanced World Ballet Nutcracker to December 22 at 7 PM and added eight performance times plus direct CMT Spelling Bee ticket link. No additions, expirations or newly cleared artwork. 76 listings across 19 organizations.",
       "evidence": ["https://worldballetcompany.com/event/saroyan-theatre/", "https://tickets.cmtworks.com/eventperformances.asp?evt=124", "https://tickets.cmtworks.com/include/widgets/events/performancelist.asp?action=perf&page=1"],

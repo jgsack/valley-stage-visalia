@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "December 23, 2026",
-  "verifiedAt": "December 22, 2026",
+  "verifiedAt": "December 23, 2026",
   "reviewedAt": "December 23, 2026",
   "reviewSummary": "Last updated: December 23, 2026",
   "socialDiscovery": {
@@ -1557,7 +1557,7 @@
     },
     {
       "name": "Saroyan Theatre",
-      "note": "December 22: World Ballet Company’s The Nutcracker closes at 7 PM. ATG shows conflicting times for The Simon & Garfunkel Story. The June Swan Lake date could not be reconfirmed. Broadway pages returned HTTP 403.",
+      "note": "December 23: World Ballet Company’s The Nutcracker ended December 22. ATG still shows conflicting times for The Simon & Garfunkel Story. The June Swan Lake date could not be reconfirmed. Broadway pages returned HTTP 403.",
       "waiting": false
     },
     {

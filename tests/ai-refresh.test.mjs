@@ -96,6 +96,10 @@ test("expiration respects inclusive end dates, lists, years and undated announce
   assert.equal(publishedRunEnd("February 30, 2027"),null);
   const snapshot={shows:[{id:"ends-today",run:"October 31, 2026"},{id:"undated",run:"Summer 2027"},{id:"past",run:"October 22–24, 2026"}]};
   assert.deepEqual(expireListings(snapshot,"2026-10-31").map(x=>x.id),["past"]);
+  assert.equal(snapshot.verifiedAt,"October 31, 2026");
+  const unchanged={shows:[{run:"Summer 2027"}],verifiedAt:snapshot.verifiedAt};
+  assert.deepEqual(expireListings(unchanged,"2026-11-01"),[]);
+  assert.equal(unchanged.verifiedAt,"October 31, 2026");
   assert.equal(snapshot.shows.length,2);
 });
 test("LAF abbreviation matches the curated Nutcracker without losing its poster", () => {
