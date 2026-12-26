@@ -102,6 +102,17 @@ test("expiration respects inclusive end dates, lists, years and undated announce
   assert.equal(unchanged.verifiedAt,"October 31, 2026");
   assert.equal(snapshot.shows.length,2);
 });
+test("ticket aliases retain the full curated run, city and title without merging auditions",()=>{
+  const title="Spelling Bee - 2027 - Black Box";
+  const show={title:"The 25th Annual Putnam County Spelling Bee",titleAliases:[title],
+    organizationId:source.id,city:"Clovis",run:"February 12–21, 2027",status:"soon"};
+  const snapshot={shows:[show]};
+  const ticket={...event,title,start:"2027-02-12",end:"2027-02-20"};
+  assert.equal(merge(snapshot,source,[ticket],"2026-12-26")[0].action,"retained");
+  assert.deepEqual(snapshot.shows,[show]);
+  assert.equal(merge(snapshot,source,[{...ticket,kind:"audition"}],"2026-12-26")[0].action,"added");
+});
+
 test("LAF abbreviation matches the curated Nutcracker without losing its poster", () => {
   const snapshot={shows:[{id:"laf",title:"Lively Arts Foundation: The Nutcracker",run:"December 12–13",status:"soon",sourceUrl:pages[0].url,image:"/laf.webp"}]};
   const changes=merge(snapshot,source,[{...event,title:"LAF Nutcracker",start:"2026-12-12",end:"2026-12-13"}],"2026-10-31");

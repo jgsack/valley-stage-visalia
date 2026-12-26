@@ -184,7 +184,9 @@ export function merge(snapshot,source,events,day=today()){
     const hosts=new Set(source.officialUrls.map(u=>new URL(u).hostname).filter(host=>!sharedHost(host)));
     const related=snapshot.shows.filter(s=>s.organizationId ? s.organizationId===source.id : source.officialUrls.includes(s.sourceUrl) || hosts.has(new URL(s.sourceUrl).hostname));
     const sameKind=s=> (s.status==="auditions")===(e.kind==="audition");
-    const existing=related.filter(s=>sameKind(s)&&key(s.title)===key(e.title));
+    // Ticket feeds can abbreviate a curated production and append a season or venue.
+    const existing=related.filter(s=>sameKind(s)&&
+      [s.title,...(s.titleAliases??[])].some(title=>key(title)===key(e.title)));
     if(existing.length>1){changes.push({title:e.title,action:"withheld",reason:"multiple existing productions"});continue;}
     if(!existing.length && related.some(s=>sameKind(s)&&(key(s.title).includes(key(e.title))||key(e.title).includes(key(s.title))))){
       changes.push({title:e.title,action:"withheld",reason:"possible duplicate"});continue;

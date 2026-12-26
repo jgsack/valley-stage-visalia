@@ -222,8 +222,9 @@
       "sourceUrl": "https://www.cmtworks.org/2020-season",
       "detailsUrl": "https://tickets.cmtworks.com/eventperformances.asp?evt=124",
       "organizationId": "cmt-fresno",
+      "titleAliases": ["Spelling Bee - 2027 - Black Box"],
       "aiManaged": false,
-      "verifiedDate": "2026-12-22",
+      "verifiedDate": "2026-12-26",
       "evidence": [
         "CMT ticket event 124, performances 767–774: February 12, 13, 19, 20 at 7:30 PM and February 13, 14, 20, 21 at 2 PM, Sierra Vista Mall.",
         "Visually verified on CMT’s 2027 season poster: The 25th Annual Putnam County Spelling Bee, February 12–21, 2027. Venue from the season page and Blackbox designation."
@@ -1512,30 +1513,6 @@
         "OPEN AUDITIONS - Junior Company Saturday, September 18, 2027 9:00 AM 11:00 AM Roger Rocka's Dinner Theater 1226 North Wishon Avenue Fresno, CA, 93728",
         "This company performs for the pre-shows of The Addams Family and the 1st Show of 2028."
       ]
-    },
-    {
-      "id": "cmt-fresno-d4b91233cfc5",
-      "title": "Spelling Bee - 2027 - Black Box",
-      "theater": "Children's Musical Theaterworks",
-      "city": "Fresno",
-      "distance": 40,
-      "run": "February 12, 2027–February 20, 2027",
-      "next": "Fri, Feb 12",
-      "performanceCount": "See performance calendar",
-      "description": "Spelling Bee - 2027 - Black Box at Sierra Vista Mall. See the official page for the complete schedule and details.",
-      "status": "soon",
-      "sourceUrl": "https://tickets.cmtworks.com/include/widgets/events/performancelist.asp?action=perf&page=1",
-      "detailsUrl": "https://tickets.cmtworks.com/include/widgets/events/performancelist.asp?action=perf&page=1",
-      "organizationId": "cmt-fresno",
-      "aiManaged": true,
-      "evidence": [
-        "\"Event\":\"Spelling Bee - 2027 - Black Box\"",
-        "\"PerformanceDateTime\":\"Friday, February 12, 2027 7:30:00 PM\"",
-        "\"PerformanceDateTime\":\"Saturday, February 20, 2027 7:30:00 PM\"",
-        "\"Venue\":\"Sierra Vista Mall\"",
-        "\"VenueCity\":\"Clovis\""
-      ],
-      "verifiedDate": "2026-12-26"
     }
   ],
   "sources": [
