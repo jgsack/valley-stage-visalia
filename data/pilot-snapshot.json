@@ -3,10 +3,10 @@
     "label": "Visalia, CA 93291",
     "radiusMiles": 50
   },
-  "checkedAt": "December 25, 2026",
-  "verifiedAt": "December 23, 2026",
-  "reviewedAt": "December 25, 2026",
-  "reviewSummary": "Last updated: December 25, 2026",
+  "checkedAt": "December 26, 2026",
+  "verifiedAt": "December 26, 2026",
+  "reviewedAt": "December 26, 2026",
+  "reviewSummary": "Last updated: December 26, 2026",
   "socialDiscovery": {
     "checkedAt": "August 29, 2026",
     "tasksCompleted": 17,
@@ -1512,6 +1512,30 @@
         "OPEN AUDITIONS - Junior Company Saturday, September 18, 2027 9:00 AM 11:00 AM Roger Rocka's Dinner Theater 1226 North Wishon Avenue Fresno, CA, 93728",
         "This company performs for the pre-shows of The Addams Family and the 1st Show of 2028."
       ]
+    },
+    {
+      "id": "cmt-fresno-d4b91233cfc5",
+      "title": "Spelling Bee - 2027 - Black Box",
+      "theater": "Children's Musical Theaterworks",
+      "city": "Fresno",
+      "distance": 40,
+      "run": "February 12, 2027–February 20, 2027",
+      "next": "Fri, Feb 12",
+      "performanceCount": "See performance calendar",
+      "description": "Spelling Bee - 2027 - Black Box at Sierra Vista Mall. See the official page for the complete schedule and details.",
+      "status": "soon",
+      "sourceUrl": "https://tickets.cmtworks.com/include/widgets/events/performancelist.asp?action=perf&page=1",
+      "detailsUrl": "https://tickets.cmtworks.com/include/widgets/events/performancelist.asp?action=perf&page=1",
+      "organizationId": "cmt-fresno",
+      "aiManaged": true,
+      "evidence": [
+        "\"Event\":\"Spelling Bee - 2027 - Black Box\"",
+        "\"PerformanceDateTime\":\"Friday, February 12, 2027 7:30:00 PM\"",
+        "\"PerformanceDateTime\":\"Saturday, February 20, 2027 7:30:00 PM\"",
+        "\"Venue\":\"Sierra Vista Mall\"",
+        "\"VenueCity\":\"Clovis\""
+      ],
+      "verifiedDate": "2026-12-26"
     }
   ],
   "sources": [
