@@ -2,6 +2,14 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2026-12-27",
+      "result": "Refresh 494c34e current; CMT Spelling Bee remains a single listing. Advanced Shrek to Sunday December 27 at 1:30 PM, distinct from 11 AM brunch and 1 PM preshow. No additions, expirations or eligible new art. 75 listings across 19 organizations.",
+      "evidence": ["https://rogerrockas.com/shows/categories/roger-rockas/shrek-the-musical/", "https://www.encoretulare.org/auditions", "https://app.arts-people.com/index.php?show=388229"],
+      "access": "33 southern, 19 northern and four Fox feeds responded. Four OvationTix shells, three Lindsay Zeffy links 403, Fox Etix 202. Five Selma and five Broadway pages 403; MTI confirmed three Selma runs. Five legacy Fresno links redirect to Events Fresno JS calendar. Simon time, missing June Swan Lake, Lindsay Tigers and Aladdin, GCP and Fresno State conflicts persist.",
+      "schools": "December VAPA recovered via web. All four school homepages, 40 monthly requests through July and both Ludus pages returned 403. COS April 30 vs April 29 form unresolved. TCOE summer dates pending.",
+      "social": "Discovery attempted for all 19. Facebook blocked or inaccessible; Instagram and public searches inconclusive. No new verified permanent post."
+    },
+    {
       "checkedAt": "2026-12-26",
       "result": "Refresh 7039b4d added a duplicate Spelling Bee in Fresno ending February 20. Removed duplicate and registered ticket alias. CMT event 124 confirms eight Clovis performances through February 21 at 2 PM. Shrek December 26 at 8 PM confirmed. No new productions, expirations or eligible artwork. 75 listings, 19 organizations.",
       "evidence": ["https://tickets.cmtworks.com/eventperformances.asp?evt=124", "https://tickets.cmtworks.com/include/widgets/events/performancelist.asp?action=perf&page=1", "https://rogerrockas.com/shows/categories/roger-rockas/shrek-the-musical/"],
