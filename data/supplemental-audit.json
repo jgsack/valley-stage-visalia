@@ -2,6 +2,14 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2026-12-29",
+      "result": "Refresh f82ca62 advanced the check date. Added The Sound of Music from Porterville’s cast announcement, without assuming curtain times. Confirmed counts for Blippi, Sleeping Beauty, Sesame Street and Shen Yun, including the Sunday matinee. 77 listings, 19 organizations. No expirations or newly cleared artwork.",
+      "evidence": ["https://portervillebarntheater.com/the-sound-of-music-cast-announcement/", "https://us.atgtickets.com/events/shen-yun/saroyan-theatre/", "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/"],
+      "access": "33 southern, 20 northern and four Fox feeds responded. Four OvationTix shells, three Zeffy links 403, Fox Etix empty 202. Five Selma and five Broadway feeds 403. MTI confirms three Selma runs; Edison High Frozen still needs public performance confirmation. Five legacy Fresno URLs redirect to Events Fresno’s calendar shell. June Swan Lake not reconfirmed. Simon, Lindsay, Private Lives and Fresno State conflicts persist.",
+      "schools": "VUSD schools, L.J. Williams, VAPA and 40 monthly requests through July returned 403 directly. Web reader recovered December VAPA, venue and all school homepages except Golden West. Both Ludus links 403. TCOE summer undated. COS April 29 vs 30 unresolved.",
+      "social": "Attempted all 19. Facebook blocks or inaccessible posts, Instagram unavailable and indexed discovery inconclusive. No new verified permanent post."
+    },
+    {
       "checkedAt": "2026-12-28",
       "result": "Fallback run 52314312217 produced 5efdadf. Added Fresno State’s young-audiences feed and both free April 17 Maddi’s Fridge performances, excluding school visits. Advanced Shrek to December 31 at 7:30 PM and updated Comedy Bash to $35. No expirations or newly cleared art. 76 listings, 19 organizations.",
       "evidence": ["https://cah.fresnostate.edu/theatrearts/performances/young-audiences.html", "https://rogerrockas.com/shows/categories/roger-rockas/shrek-the-musical/", "https://app.arts-people.com/index.php?show=388229"],

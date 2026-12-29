@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "December 29, 2026",
-  "verifiedAt": "December 28, 2026",
+  "verifiedAt": "December 29, 2026",
   "reviewedAt": "December 29, 2026",
   "reviewSummary": "Last updated: December 29, 2026",
   "socialDiscovery": {
@@ -151,6 +151,26 @@
     ]
   },
   "shows": [
+    {
+      "id": "sound-of-music-porterville-2027",
+      "title": "The Sound of Music",
+      "theater": "Porterville Barn Theater",
+      "city": "Porterville",
+      "distance": 31,
+      "run": "January 29–February 13, 2027",
+      "next": "Fri, Jan 29",
+      "performanceCount": "Run announced",
+      "description": "Maria brings music back into the von Trapp household as the family faces a difficult choice in Austria. The Barn announces Thursday through Sunday performances.",
+      "status": "soon",
+      "sourceUrl": "https://portervillebarntheater.com/",
+      "detailsUrl": "https://portervillebarntheater.com/the-sound-of-music-cast-announcement/",
+      "organizationId": "porterville-barn",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-29",
+      "evidence": [
+        "The Barn’s December 28 cast announcement lists January 29–February 13, 2027, Thursday–Sunday."
+      ]
+    },
     {
       "id": "ice-house-shadowlands-2027",
       "title": "Shadowlands",
@@ -1218,17 +1238,18 @@
       "distance": 44,
       "run": "February 12, 2027",
       "next": "Fri, Feb 12 · 7:00 PM",
-      "performanceCount": "See performance calendar",
-      "description": "World Ballet Company: The Sleeping Beauty at Saroyan Theatre. See the official page for the complete schedule and details.",
+      "performanceCount": "1 performance",
+      "description": "Forty dancers perform the story of Princess Aurora with a live orchestra playing Tchaikovsky’s score. The curtain rises February 12 at 7 PM.",
       "status": "soon",
-      "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
+      "sourceUrl": "https://us.atgtickets.com/events/world-ballet-company-the-sleeping-beauty/saroyan-theatre/",
       "detailsUrl": "https://us.atgtickets.com/events/world-ballet-company-the-sleeping-beauty/saroyan-theatre/",
       "organizationId": "broadway-fresno-saroyan",
       "aiManaged": true,
       "evidence": [
-        "World Ballet Company: The Sleeping Beauty World Ballet Company: The Sleeping Beauty Dance Saroyan Theatre Fri, Feb 12, 2027"
+        "World Ballet Company: The Sleeping Beauty World Ballet Company: The Sleeping Beauty Dance Saroyan Theatre Fri, Feb 12, 2027",
+        "ATG ticket inventory: February 12, 2027 at 7:00 PM."
       ],
-      "verifiedDate": "2026-10-11"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "broadway-fresno-saroyan-d8cbf955c9c2",
@@ -1238,17 +1259,18 @@
       "distance": 44,
       "run": "January 30, 2027",
       "next": "Sat, Jan 30 · 2:00 PM",
-      "performanceCount": "See performance calendar",
-      "description": "Be Like Blippi Tour at Saroyan Theatre. See the official page for the complete schedule and details.",
+      "performanceCount": "1 performance",
+      "description": "Blippi and Meekah invite kids to move, sing and explore along with them in this interactive family show on January 30 at 2 PM.",
       "status": "soon",
-      "sourceUrl": "https://events.fresnoconventioncenter.com/",
+      "sourceUrl": "https://us.atgtickets.com/events/blippi/saroyan-theatre/",
       "detailsUrl": "https://us.atgtickets.com/events/blippi/saroyan-theatre/",
       "organizationId": "broadway-fresno-saroyan",
       "aiManaged": true,
       "evidence": [
-        "Be Like Blippi Tour @Saroyan Theatre January 30, 2027 Show Time : 2:00 PM"
+        "Be Like Blippi Tour @Saroyan Theatre January 30, 2027 Show Time : 2:00 PM",
+        "ATG ticket inventory: January 30, 2027 at 2:00 PM."
       ],
-      "verifiedDate": "2026-10-26"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "broadway-fresno-saroyan-d229abc4b862",
@@ -1258,8 +1280,8 @@
       "distance": 44,
       "run": "February 18, 2027",
       "next": "Thu, Feb 18 · 6:00 PM",
-      "performanceCount": "See performance calendar",
-      "description": "Elmo's Got the Moves: Sesame Street at Saroyan Theatre. See the official page for the complete schedule and details.",
+      "performanceCount": "1 performance",
+      "description": "Elmo and his Sesame Street friends lead a family singalong and dance party on February 18 at 6 PM.",
       "status": "soon",
       "sourceUrl": "https://us.atgtickets.com/events/sesame-street-live-elmos-got-moves/saroyan-theatre/",
       "detailsUrl": "https://us.atgtickets.com/events/sesame-street-live-elmos-got-moves/saroyan-theatre/",
@@ -1267,9 +1289,10 @@
       "aiManaged": false,
       "evidence": [
         "Elmo's Got the Moves: Sesame Street @Saroyan Theatre February 18, 2027 Show Time : 6:00 PM",
-        "December 6 review: ATG Schedule Thurs, Feb 18, 2027 6:00 PM PT; Upcoming performances Thu, Feb 18, 2027 6:00 PM PT; specific Buy tickets label also 6:00 PM PT."
+        "December 6 review: ATG Schedule Thurs, Feb 18, 2027 6:00 PM PT; Upcoming performances Thu, Feb 18, 2027 6:00 PM PT; specific Buy tickets label also 6:00 PM PT.",
+        "ATG ticket inventory: February 18, 2027 at 6:00 PM."
       ],
-      "verifiedDate": "2026-12-06"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "roger-rockas-470a65e55033",
@@ -1300,17 +1323,18 @@
       "distance": 44,
       "run": "March 20, 2027–March 21, 2027",
       "next": "Sat, Mar 20 · 7:30 PM",
-      "performanceCount": "See performance calendar",
-      "description": "Shen Yun at Saroyan Theatre. See the official page for the complete schedule and details.",
+      "performanceCount": "2 performances",
+      "description": "Shen Yun presents classical Chinese dance and music on Saturday, March 20 at 7:30 PM and Sunday, March 21 at 2 PM.",
       "status": "soon",
-      "sourceUrl": "https://us.atgtickets.com/venues/saroyan-theatre/whats-on/",
+      "sourceUrl": "https://us.atgtickets.com/events/shen-yun/saroyan-theatre/",
       "detailsUrl": "https://us.atgtickets.com/events/shen-yun/saroyan-theatre/",
       "organizationId": "broadway-fresno-saroyan",
       "aiManaged": false,
       "evidence": [
-        "Shen Yun Shen Yun Dance Saroyan Theatre Sat, Mar 20 - Sun, Mar 21, 2027"
+        "Shen Yun Shen Yun Dance Saroyan Theatre Sat, Mar 20 - Sun, Mar 21, 2027",
+        "ATG ticket inventory: March 20, 2027 at 7:30 PM and March 21 at 2 PM."
       ],
-      "verifiedDate": "2026-11-27"
+      "verifiedDate": "2026-12-29"
     },
     {
       "id": "gcp-junior-company-january-2027-auditions",
@@ -1560,7 +1584,7 @@
     },
     {
       "name": "Porterville Barn Theater",
-      "note": "December 19: The Christmas Cabaret ended December 18. No new dated production or open audition was verified.",
+      "note": "December 29: The Barn announced the cast of The Sound of Music and a January 29–February 13 run. Individual curtain times were not listed.",
       "waiting": false
     },
     {
@@ -1580,7 +1604,7 @@
     },
     {
       "name": "Saroyan Theatre",
-      "note": "December 23: World Ballet Company’s The Nutcracker ended December 22. ATG still shows conflicting times for The Simon & Garfunkel Story. The June Swan Lake date could not be reconfirmed. Broadway pages returned HTTP 403.",
+      "note": "December 29: ATG confirms two Shen Yun performances but still lists conflicting times for The Simon & Garfunkel Story. The June Swan Lake date could not be reconfirmed. Broadway pages returned HTTP 403.",
       "waiting": false
     },
     {
