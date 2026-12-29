@@ -2,6 +2,14 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2026-12-28",
+      "result": "Fallback run 52314312217 produced 5efdadf. Added Fresno State’s young-audiences feed and both free April 17 Maddi’s Fridge performances, excluding school visits. Advanced Shrek to December 31 at 7:30 PM and updated Comedy Bash to $35. No expirations or newly cleared art. 76 listings, 19 organizations.",
+      "evidence": ["https://cah.fresnostate.edu/theatrearts/performances/young-audiences.html", "https://rogerrockas.com/shows/categories/roger-rockas/shrek-the-musical/", "https://app.arts-people.com/index.php?show=388229"],
+      "access": "33 southern, 19 northern and four Fox feeds responded. Four OvationTix shells, three Zeffy links 403, Fox Etix 202. All five Selma and five Broadway feeds 403. MTI confirms three Selma runs. Five legacy Fresno URLs redirect to Events Fresno’s calendar shell. June Swan Lake not reconfirmed. Simon, Lindsay, Private Lives and Fresno State schedule conflicts remain. Follow up on MTI’s Edison High Fresno Frozen lead for April 8–17.",
+      "schools": "VUSD school sites, L.J. Williams and 40 monthly requests through July returned 403 directly. Web reader recovered December VAPA, Redwood, El Diamante and venue pages. Both Ludus pages 403. COS April 29 vs 30 unresolved. TCOE summer dates pending.",
+      "social": "All 19 attempted. Facebook temporary blocks, login screens or inaccessible posts; Instagram and indexed searches inconclusive. No newly verified permanent post."
+    },
+    {
       "checkedAt": "2026-12-27",
       "result": "Refresh 494c34e current; CMT Spelling Bee remains a single listing. Advanced Shrek to Sunday December 27 at 1:30 PM, distinct from 11 AM brunch and 1 PM preshow. No additions, expirations or eligible new art. 75 listings across 19 organizations.",
       "evidence": ["https://rogerrockas.com/shows/categories/roger-rockas/shrek-the-musical/", "https://www.encoretulare.org/auditions", "https://app.arts-people.com/index.php?show=388229"],

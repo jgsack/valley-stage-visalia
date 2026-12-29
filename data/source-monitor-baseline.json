@@ -757,6 +757,20 @@
       "signalCount": 28,
       "eventCount": 0
     },
+    "https://cah.fresnostate.edu/theatrearts/performances/young-audiences.html": {
+      "status": "ok",
+      "checkedAt": "2026-12-29T03:25:16.774Z",
+      "finalUrl": "https://cah.fresnostate.edu/theatrearts/performances/young-audiences.html",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "contentLength": 30714,
+      "etag": null,
+      "lastModified": null,
+      "consecutiveFailures": 0,
+      "contentHash": "19bde0fbe7c6c1ce2ec38d18e12c4e0290b760198d6ec9973a00b91fdf27a81a",
+      "signalCount": 38,
+      "eventCount": 0
+    },
     "https://cah.fresnostate.edu/theatrearts/students/auditions.html": {
       "status": "ok",
       "checkedAt": "2026-10-13T13:34:41.512Z",

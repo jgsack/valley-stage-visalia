@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "December 28, 2026",
-  "verifiedAt": "December 27, 2026",
+  "verifiedAt": "December 28, 2026",
   "reviewedAt": "December 28, 2026",
   "reviewSummary": "Last updated: December 28, 2026",
   "socialDiscovery": {
@@ -197,15 +197,15 @@
       "run": "January 9, 2027",
       "next": "Sat, Jan 9 · 6:00 PM",
       "performanceCount": "2 performances",
-      "description": "One night of improv at 324 S. N Street, Tulare. The 6 PM show is PG-13. Comedy Bash After Dark starts at 9:30 PM and is for adults only. Tickets are $25 through December 27 and $35 starting December 28.",
+      "description": "One night of improv at 324 S. N Street, Tulare. The 6 PM show is PG-13. Comedy Bash After Dark starts at 9:30 PM and is for adults only. Tickets are $35.",
       "status": "soon",
       "sourceUrl": "https://www.encoretulare.org/",
       "detailsUrl": "https://app.arts-people.com/index.php?show=388229",
       "organizationId": "encore",
       "aiManaged": false,
-      "verifiedDate": "2026-12-17",
+      "verifiedDate": "2026-12-28",
       "evidence": [
-        "Encore and Arts People agree on both start times and prices. Arts People explicitly lists December 28 as the first day at $35."
+        "Arts People confirms both January 9 performances and the increase to $35 on December 28."
       ]
     },
     {
@@ -825,6 +825,26 @@
       "imageMode": "contain"
     },
     {
+      "id": "maddis-fridge-fresno-state-2027",
+      "title": "Maddi's Fridge",
+      "theater": "Fresno State Theatre Arts",
+      "city": "Fresno",
+      "distance": 48,
+      "run": "April 17, 2027",
+      "next": "Sat, Apr 17 · 10:00 AM",
+      "performanceCount": "2 performances",
+      "description": "Sofia has promised to keep a secret, but her friend Maddi needs help. Catch either free Vintage Days performance at 10 AM or 2 PM at the Dennis and Cheryl Woods Theatre in Fresno State’s Speech Arts Building.",
+      "status": "soon",
+      "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/young-audiences.html",
+      "detailsUrl": "https://cah.fresnostate.edu/theatrearts/performances/young-audiences.html",
+      "organizationId": "fresno-state",
+      "aiManaged": false,
+      "verifiedDate": "2026-12-28",
+      "evidence": [
+        "Fresno State lists free public performances on April 17 at 10 AM and 2 PM. April 15–16 are for school groups."
+      ]
+    },
+    {
       "id": "shawshank-fresno-state",
       "title": "The Shawshank Redemption",
       "theater": "Fresno State Theatre Arts",
@@ -943,7 +963,7 @@
       "city": "Fresno",
       "distance": 46,
       "run": "November 20, 2026–January 17, 2027",
-      "next": "Sun, Dec 27 · 1:30 PM",
+      "next": "Thu, Dec 31 · 7:30 PM",
       "performanceCount": "Run announced",
       "description": "The irreverent fairy-tale musical follows Shrek, Donkey, and Princess Fiona on a big-hearted quest that turns storybook expectations upside down.",
       "status": "now",
@@ -1530,7 +1550,7 @@
     },
     {
       "name": "Encore Theatre",
-      "note": "December 17: Encore and its ticket page now agree on the January 9 Comedy Bash shows at 6 and 9:30 PM.",
+      "note": "December 28: The January 9 Comedy Bash shows start at 6 and 9:30 PM. Encore’s ticket page lists $35 for both.",
       "waiting": false
     },
     {
@@ -1555,7 +1575,7 @@
     },
     {
       "name": "Roger Rocka's / GCP",
-      "note": "December 27: Shrek starts at 1:30 PM. Roger Rocka’s recommends arriving between 11 and 11:30 AM for brunch. The preshow starts at 1 PM.",
+      "note": "December 28: Shrek’s December 31 performance starts at 7:30 PM. Dinner seating begins at 5 PM and the preshow starts at 7 PM.",
       "waiting": false
     },
     {
@@ -1570,7 +1590,7 @@
     },
     {
       "name": "Fresno State Theatre Arts",
-      "note": "December 19: January 25, 6–9 PM is the open audition. January 26 and 27 are invitation-only callbacks. The preparation PDF and audition page disagree on year and end time. Yo Te Esperaba’s March 13 curtain remains 2 PM on the audition page versus 7:30 PM in ticket inventory.",
+      "note": "December 28: Maddi’s Fridge has two free public performances on April 17. January 25 is the open audition; January 26–27 callbacks are invitation only. The audition PDF differs on year and end time. Yo Te Esperaba’s March 13 time differs between the audition page and ticket inventory.",
       "waiting": false
     },
     {
