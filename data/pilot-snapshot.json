@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "December 30, 2026",
-  "verifiedAt": "December 29, 2026",
+  "verifiedAt": "December 30, 2026",
   "reviewedAt": "December 30, 2026",
   "reviewSummary": "Last updated: December 30, 2026",
   "socialDiscovery": {
@@ -667,11 +667,11 @@
     },
     {
       "id": "el-diamante-winter-musical-2027",
-      "title": "Winter Musical",
+      "title": "Between the Lines",
       "run": "January 21–23, 2027",
       "next": "Thu, Jan 21 · 7:00 PM",
       "performanceCount": "4 performances",
-      "description": "El Diamante High School’s calendar lists performances at LJ Williams Theater: January 21 and 22 at 7:00 PM, and January 23 at 2:00 and 7:00 PM. The production title has not been announced.",
+      "description": "El Diamante High School’s winter musical plays at LJ Williams Theater on January 21 and 22 at 7 PM and January 23 at 2 and 7 PM.",
       "theater": "El Diamante High School Drama",
       "city": "Visalia",
       "distance": 5,
@@ -679,7 +679,11 @@
       "sourceUrl": "https://eldiamante.vusd.org/calendar?cal_date=2027-01-01",
       "detailsUrl": "https://eldiamante.vusd.org/calendar?cal_date=2027-01-01",
       "organizationId": "el-diamante-high",
-      "verifiedDate": "2026-11-11"
+      "verifiedDate": "2026-12-30",
+      "evidence": [
+        "https://www.mtishows.com/productions-map.php?node_id=19244148 lists Between The Lines at El Diamante High School, Visalia, January 20–23, 2027.",
+        "Four public shows January 21–23 per school calendar verified November 11. January 20 is not a confirmed public performance."
+      ]
     },
     {
       "id": "el-diamante-spring-show-2027",
@@ -705,16 +709,16 @@
       "distance": 31,
       "run": "January 8–30, 2027",
       "next": "Fri, Jan 8",
-      "performanceCount": "Run announced · tickets coming soon",
-      "description": "Selma Arts Center presents the musical Mean Girls, January 8–30, 2027. Cady Heron navigates high-school friendships, popularity, and the Plastics. Individual showtimes have not yet been announced.",
+      "performanceCount": "Run announced",
+      "description": "Cady Heron navigates high-school friendships, popularity, and the Plastics in this musical at Selma Arts Center. Check with the theater for individual showtimes and ticket availability.",
       "status": "soon",
-      "sourceUrl": "https://www.facebook.com/photo/?fbid=1726883946106932&set=pcb.1726883976106929",
+      "sourceUrl": "https://www.mtishows.com/productions-map.php?show_id=19244012",
       "detailsUrl": "https://www.facebook.com/photo/?fbid=1726883946106932&set=pcb.1726883976106929",
       "image": "/posters/selma-mean-girls-2027.jpg",
       "imageMode": "contain",
       "imageCaption": "Official cast announcement from Selma Arts Center.",
       "organizationId": "selma-arts",
-      "verifiedDate": "2026-11-08",
+      "verifiedDate": "2026-12-30",
       "evidence": [
         "Official Selma Arts Center Facebook photo, published October 26: introducing the cast for Selma Arts Center's upcoming production of Mean Girls The Musical; playing January 8–30, 2027 at the Selma Arts Center; tickets coming soon.",
         "Music Theatre International's licensed production list independently identifies Mean Girls, Selma Arts Center, Selma CA, January 8–30, 2027."
@@ -1303,7 +1307,7 @@
       "run": "January 9, 2027",
       "next": "Sat, Jan 9 · 10:00 AM",
       "performanceCount": "Open audition · 10:00 AM–1:00 PM",
-      "description": "OPEN AUDITIONS - Little Shop of Horrors & Clue at Roger Rocka's Dinner Theater. See the official page for the complete schedule and details.",
+      "description": "Open auditions January 9 from 10 AM to 1 PM at Roger Rocka’s Dinner Theater, 1226 N. Wishon Ave., Fresno. For Little Shop of Horrors, prepare 16–32 bars of a song and bring sheet music in your key. Clue auditions use scene readings.",
       "status": "auditions",
       "sourceUrl": "https://www.gcplayers.com/gcp-audition-calendar",
       "detailsUrl": "https://www.gcplayers.com/gcp-audition-calendar/littleshop-clue",
@@ -1311,9 +1315,10 @@
       "aiManaged": false,
       "evidence": [
         "Jan 9 OPEN AUDITIONS - Little Shop of Horrors & Clue Saturday, January 9, 2027 10:00 AM 1:00 PM Roger Rocka's Dinner Theater (map)",
-        "Auditions for Little Shop of Horrors and Clue will be held on January 9, 2027 at Roger Rocka’s Dinner Theater at 10AM."
+        "Auditions for Little Shop of Horrors and Clue will be held on January 9, 2027 at Roger Rocka’s Dinner Theater at 10AM.",
+        "Preparation: https://www.gcplayers.com/general-audition-information"
       ],
-      "verifiedDate": "2026-11-28"
+      "verifiedDate": "2026-12-30"
     },
     {
       "id": "broadway-fresno-saroyan-4e2e08a424d6",
@@ -1594,7 +1599,7 @@
     },
     {
       "name": "Selma Arts Center",
-      "note": "December 14: A Nutty Nutcracker ended December 13. MTI confirms Shrek JR., Frozen and Come From Away. Selma’s five pages returned HTTP 403.",
+      "note": "December 30: MTI confirms the dates for Mean Girls, Shrek JR., Frozen and Come From Away. Selma’s five pages returned HTTP 403, so individual showtimes and ticket availability could not be verified.",
       "waiting": false
     },
     {
@@ -1634,7 +1639,7 @@
     },
     {
       "name": "El Diamante High School",
-      "note": "December 8: direct school/district calendar requests returned HTTP403. The readable homepage recovered without new theater dates; future-calendar alternatives remain inaccessible. Retained prior Winter Musical January 21–23 and Spring Show April 8–10, 2027, without fresh corroboration. Titles remain unannounced; duplicate April 8 entries count once.",
+      "note": "December 30: MTI identifies Between the Lines as the winter musical. The license starts January 20, but the school previously listed public shows January 21–23 only. The calendar returned HTTP 403. The April 8–10 spring title remains unverified.",
       "waiting": false
     },
     {
