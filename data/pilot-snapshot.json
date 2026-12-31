@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "December 31, 2026",
-  "verifiedAt": "December 30, 2026",
+  "verifiedAt": "December 31, 2026",
   "reviewedAt": "December 31, 2026",
   "reviewSummary": "Last updated: December 31, 2026",
   "socialDiscovery": {
@@ -441,13 +441,13 @@
       "run": "March 12–28, 2027",
       "next": "Fri, Mar 12 · 7:00 PM",
       "performanceCount": "10 performances",
-      "description": "Kings Players presents Pat Cook's comedy about five elderly housemates, dark secrets and mysterious deaths, directed by Cyndie Maxwell. At 514 E. Visalia Street, Hanford. See the specific ticket calendar for evening and matinee dates.",
+      "description": "Kings Players presents Pat Cook's comedy about five elderly housemates, dark secrets and mysterious deaths, directed by Cyndie Maxwell. At 514 E. Visalia Street, Hanford. 7 PM: March 12, 13, 19, 25, 26. 2 PM: March 14, 20, 21, 27, 28.",
       "status": "soon",
       "sourceUrl": "https://app.arts-people.com/index.php?preseason=kings",
       "detailsUrl": "https://app.arts-people.com/?show=387305",
       "organizationId": "kings-players",
       "aiManaged": false,
-      "verifiedDate": "2026-12-11",
+      "verifiedDate": "2026-12-31",
       "evidence": [
         "Official ticket selector explicitly prints 2027 on all ten slots: March12/13/19/25/26 at7PM; March14/20/21/27/28 at2PM. Legacy navigation says2026 but individual inventory explicitly identifies2027."
       ]
@@ -461,13 +461,13 @@
       "run": "June 4–20, 2027",
       "next": "Fri, Jun 4 · 7:00 PM",
       "performanceCount": "10 performances",
-      "description": "A mischievous childhood imaginary friend reappears as a woman's job and marriage unravel in this comedy by Wayne Tilley and Melinda Boutte, directed by Boutte. Kings Players performs at 514 E. Visalia Street, Hanford. See the ticket calendar for evening and matinee dates.",
+      "description": "A mischievous childhood imaginary friend reappears as a woman's job and marriage unravel in this comedy by Wayne Tilley and Melinda Boutte, directed by Boutte. Kings Players performs at 514 E. Visalia Street, Hanford. 7 PM: June 4, 5, 11, 17, 18. 2 PM: June 6, 12, 13, 19, 20.",
       "status": "soon",
       "sourceUrl": "https://app.arts-people.com/index.php?preseason=kings",
       "detailsUrl": "https://app.arts-people.com/?show=387306",
       "organizationId": "kings-players",
       "aiManaged": false,
-      "verifiedDate": "2026-12-11",
+      "verifiedDate": "2026-12-31",
       "evidence": [
         "Official ticket selector explicitly prints2027: June4/5/11/17/18 at7PM; June6/12/13/19/20 at2PM. Ten performances; venue514EVisaliaStHanford."
       ]
@@ -481,13 +481,13 @@
       "run": "September 3–19, 2027",
       "next": "Fri, Sep 3 · 7:00 PM",
       "performanceCount": "10 performances",
-      "description": "A presumed-dead opera star and his reluctant impersonator trigger overlapping deceptions in Ken Ludwig's comedy, directed by Dwayne Tubbs. Kings Players performs at 514 E. Visalia Street, Hanford. This is a separate production from COS's spring staging.",
+      "description": "A presumed-dead opera star and his reluctant impersonator trigger overlapping deceptions in Ken Ludwig's comedy, directed by Dwayne Tubbs. Kings Players performs at 514 E. Visalia Street, Hanford. This is a separate production from COS's spring staging. 7 PM: September 3, 4, 10, 16, 17. 2 PM: September 5, 11, 12, 18, 19.",
       "status": "soon",
       "sourceUrl": "https://app.arts-people.com/index.php?preseason=kings",
       "detailsUrl": "https://app.arts-people.com/?show=387307",
       "organizationId": "kings-players",
       "aiManaged": false,
-      "verifiedDate": "2026-12-11",
+      "verifiedDate": "2026-12-31",
       "evidence": [
         "Official ticket selector explicitly prints2027: September3/4/10/16/17 at7PM; September5/11/12/18/19 at2PM. Ten performances; venue514EVisaliaStHanford."
       ]
@@ -501,13 +501,13 @@
       "run": "December 3–19, 2027",
       "next": "Fri, Dec 3 · 7:00 PM",
       "performanceCount": "10 performances",
-      "description": "An understudy and a returning leading actress throw a touring troupe's Dickens performance into chaos in Mark Smith's comedy, directed by Wayne Tilley. Kings Players performs at 514 E. Visalia Street, Hanford. See the ticket calendar for evening and matinee dates.",
+      "description": "An understudy and a returning leading actress throw a touring troupe's Dickens performance into chaos in Mark Smith's comedy, directed by Wayne Tilley. Kings Players performs at 514 E. Visalia Street, Hanford. 7 PM: December 3, 4, 10, 16, 17. 2 PM: December 5, 11, 12, 18, 19.",
       "status": "soon",
       "sourceUrl": "https://app.arts-people.com/index.php?preseason=kings",
       "detailsUrl": "https://app.arts-people.com/?show=387308",
       "organizationId": "kings-players",
       "aiManaged": false,
-      "verifiedDate": "2026-12-11",
+      "verifiedDate": "2026-12-31",
       "evidence": [
         "Official ticket selector explicitly prints2027: December3/4/10/16/17 at7PM; December5/11/12/18/19 at2PM. Ten performances; venue514EVisaliaStHanford."
       ]
@@ -1644,7 +1644,7 @@
     },
     {
       "name": "Kings Players",
-      "note": "December 12: the live homepage now explicitly labels its 2027 season and supplies audition dates for all four productions. Added Dead Giveaway January 11/12, Drop Dead Ned April 5/7, Lend Me A Tenor July 5/7 and Dickens’ Christmas Carol October 4/6. The newer homepage's two-date calls supersede older ticket-page ranges. Times say only 6:30 without AM/PM, so confirm with Kings Players. All four performance inventories remain unchanged.",
+      "note": "December 31: All four 2027 shows now list their evening and matinee dates. Kings Players lists audition times as 6:30 without specifying AM or PM. Confirm with the theater before attending.",
       "waiting": false
     },
     {

@@ -2,6 +2,14 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2026-12-31",
+      "result": "Fallback 52980492546 produced a91fc23. Added 40 verified curtain times to four Kings Players descriptions. Shrek remains December 31 at 7:30 PM, then January 2 at 8 PM. Fox added stand-up, outside scope. 77 listings, 19 organizations; no additions, expirations or newly cleared art.",
+      "evidence": ["https://app.arts-people.com/?show=387305","https://app.arts-people.com/?show=387306","https://app.arts-people.com/?show=387307","https://app.arts-people.com/?show=387308"],
+      "access": "33 southern, 20 northern and four Fox feeds responded. Four OvationTix shells, three Zeffy 403, Etix empty 202. Five Selma and five Broadway pages 403; MTI confirms four Selma runs. Five legacy Fresno links redirect to the Events Fresno calendar shell. June Swan Lake not reconfirmed. Simon, Lindsay, Private Lives and Fresno State discrepancies persist.",
+      "schools": "40 monthly requests through July returned 403. Web recovered four school homepages, venue and December VAPA but not dated calendars or Redwood theater site. MTI confirms Between the Lines. Both Ludus links 403. TCOE summer undated. COS April 29 vs 30 unresolved.",
+      "social": "Attempted all 19. Facebook blocks or inaccessible posts, Instagram unavailable and indexed searches inconclusive. No newly verified permanent post."
+    },
+    {
       "checkedAt": "2026-12-30",
       "result": "Scheduled refresh 0029b52 current. Identified El Diamante’s Between the Lines, retained four public times, clarified January 9 GCP audition preparation, removed stale Mean Girls ticket claim. 77 listings, 19 organizations. No additions, expirations or newly cleared artwork.",
       "evidence": ["https://www.mtishows.com/productions-map.php?node_id=19244148", "https://www.mtishows.com/productions-map.php?show_id=19244012", "https://www.gcplayers.com/general-audition-information", "https://www.gcplayers.com/gcp-audition-calendar/littleshop-clue"],
