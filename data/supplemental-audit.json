@@ -2,6 +2,15 @@
   "checkedAt": "2026-10-31",
   "followups": [
     {
+      "checkedAt": "2027-01-01",
+      "result": "Scheduled refresh bb1bffe current. Advanced Shrek to January 2 at 8 PM, added six Lightning Thief times and prices, linked Lend Me a Tenor to COS. Archived the undated 2026 Selma placeholder, not a confirmed cancellation. No additions or newly cleared artwork. 76 listings, 19 organizations.",
+      "archived": [{"id":"diary-wimpy-kid-selma","title":"Diary of a Wimpy Kid the Musical","theater":"Selma Arts Center","city":"Selma","distance":31,"run":"2026 season · exact dates pending","next":"Exact dates pending","performanceCount":"Season production announced","description":"Selma Arts Center has announced the musical as a 2026 in-house production; performance dates have not yet been published.","status":"soon","sourceUrl":"https://www.selmaartscenter.com/season-2026","detailsUrl":"https://www.selmaartscenter.com/season-2026"}],
+      "evidence": ["https://rogerrockas.com/shows/categories/roger-rockas/shrek-the-musical/", "https://www.lindsaycommunitytheater.com/theater-season/lct-high-school", "https://www.cos.edu/en-us/academics/fine-arts/cos-performances"],
+      "access": "33 southern, 20 northern and four Fox feeds responded. Four OvationTix shells, three Zeffy 403, Etix empty 202. Five Selma and five Broadway pages 403. MTI confirms four Selma runs including Mean Girls; no verified future Diary dates. Five legacy Fresno links redirect to Events Fresno calendar shell. June Swan Lake not reconfirmed. Simon, Lindsay, Private Lives and Fresno State discrepancies persist.",
+      "schools": "35 monthly requests through July returned 403. Web recovered school homepages, venue and December VAPA but not dated calendars or Redwood theater site. Both Ludus links 403. TCOE summer undated. COS April 29 vs 30 unresolved.",
+      "social": "Attempted all 19. Facebook blocks or inaccessible posts, Instagram unavailable, indexed searches inconclusive. No newly verified permanent post."
+    },
+    {
       "checkedAt": "2026-12-31",
       "result": "Fallback 52980492546 produced a91fc23. Added 40 verified curtain times to four Kings Players descriptions. Shrek remains December 31 at 7:30 PM, then January 2 at 8 PM. Fox added stand-up, outside scope. 77 listings, 19 organizations; no additions, expirations or newly cleared art.",
       "evidence": ["https://app.arts-people.com/?show=387305","https://app.arts-people.com/?show=387306","https://app.arts-people.com/?show=387307","https://app.arts-people.com/?show=387308"],
