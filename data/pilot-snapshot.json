@@ -4,7 +4,7 @@
     "radiusMiles": 50
   },
   "checkedAt": "January 2, 2027",
-  "verifiedAt": "January 1, 2027",
+  "verifiedAt": "January 2, 2027",
   "reviewedAt": "January 2, 2027",
   "reviewSummary": "Last updated: January 2, 2027",
   "socialDiscovery": {
@@ -863,7 +863,7 @@
       "run": "April 30–May 8, 2027",
       "next": "Fri, Apr 30 · 7:30 PM",
       "performanceCount": "8 performances",
-      "description": "The stage adaptation follows Andy Dufresne's fight for hope and dignity inside Shawshank prison.",
+      "description": "Andy Dufresne fights for hope and dignity inside Shawshank prison. John Wright Theatre: April 30, May 1 and May 4–8 at 7:30 PM; May 2 at 2 PM. The ticket selector marks April 30 as opening night despite an April 20 heading. General admission $20, Fresno State students $5, other students $10.",
       "status": "soon",
       "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
       "detailsUrl": "https://app.arts-people.com/?show=343672",
@@ -975,7 +975,7 @@
       "run": "November 20, 2026–January 17, 2027",
       "next": "Sat, Jan 2 · 8:00 PM",
       "performanceCount": "Run announced",
-      "description": "The irreverent fairy-tale musical follows Shrek, Donkey, and Princess Fiona on a big-hearted quest that turns storybook expectations upside down.",
+      "description": "Shrek, Donkey and Princess Fiona turn fairy-tale expectations upside down. January curtain times: 8 PM on Jan 2, 8, 9, 15 and 16; 7:30 PM on Jan 3, 7, 10 and 14; 1:30 PM on Jan 3, 10 and 17. Dinner or brunch starts earlier.",
       "status": "now",
       "sourceUrl": "https://www.gcplayers.com/see-a-show/shrekthemusical",
       "detailsUrl": "https://rogerrockas.com/shows/categories/roger-rockas/shrek-the-musical/",
@@ -1007,10 +1007,10 @@
       "run": "January 2–February 21, 2027",
       "next": "Sat, Jan 2 · 8:00 PM",
       "performanceCount": "Thursday–Sunday performances",
-      "description": "Prince Albert, the world's greatest chef, and a case that could stump even Sherlock Holmes converge in this comic mystery.",
-      "status": "soon",
-      "sourceUrl": "https://www.gcplayers.com/seasonlineup27",
-      "detailsUrl": "https://www.gcplayers.com/see-a-show/sherlockholmes-souffle",
+      "description": "Prince Albert, the world's greatest chef, and a case that could stump even Sherlock Holmes converge in this comic mystery. Rated PG-13. Tickets are $24.76–$29.49.",
+      "status": "now",
+      "sourceUrl": "https://www.gcplayers.com/see-a-show/sherlockholmes-souffle",
+      "detailsUrl": "https://www.simpletix.com/e/sherlock-holmes-and-the-adventure-of-the-f-tickets-264799",
       "image": "/posters/gcp-sherlock-fallen-souffle.webp",
       "imageMode": "contain"
     },
@@ -1215,7 +1215,7 @@
       "run": "February 12-20, 2027",
       "next": "Fri, Feb 12 · 7:30 PM",
       "performanceCount": "8 performances",
-      "description": "Fresno State Theatre Arts presents its Contemporary Dance Ensemble in a mainstage concert.",
+      "description": "Fresno State students and faculty collaborate on a contemporary dance concert at John Wright Theatre. February 12, 13 and 16–20 at 7:30 PM; February 14 at 2 PM. General admission $20, Fresno State students $5, other students $10.",
       "status": "soon",
       "sourceUrl": "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
       "detailsUrl": "https://app.arts-people.com/?show=343665"
@@ -1590,7 +1590,7 @@
     },
     {
       "name": "Roger Rocka's / GCP",
-      "note": "January 1: Shrek starts at 8 PM on January 2. Roger Rocka’s recommends arriving between 5:30 and 6:15 PM for dinner. The cabaret starts at 7:30 PM.",
+      "note": "January 2: Sherlock Holmes opens at 8 PM at 2nd Space Theatre. Shrek also starts at 8 PM at Roger Rocka’s, following dinner seating at 5:30 PM and the cabaret at 7:30 PM.",
       "waiting": false
     },
     {
