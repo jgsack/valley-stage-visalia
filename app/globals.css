@@ -169,6 +169,11 @@ a { color: inherit; }
 .show-card:hover { box-shadow: 0 18px 42px rgba(63, 44, 34, 0.12); transform: translateY(-4px); }
 .poster { background: #2a231f; isolation: isolate; min-height: 0; overflow: hidden; position: relative; }
 .poster img { display: block; height: 100%; position: absolute; width: 100%; }
+.show-card.social-poster { grid-template-rows: auto 1fr; }
+.social-poster .poster { display: grid; justify-items: center; gap: 8px; padding: 10px 0; }
+.social-poster .date-flag { position: static; }
+.social-poster iframe { border: 0; width: min(100%, 360px); height: 550px; }
+.social-poster .poster a { color: white; font-size: 14px; }
 .poster-backdrop {
   filter: blur(24px) brightness(0.62) saturate(0.9);
   inset: -12%;

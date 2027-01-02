@@ -23,6 +23,7 @@ type Show = {
   image?: string;
   imageCaption?: string;
   imageMode?: "cover" | "contain";
+  instagramPoster?: string;
   featured?: boolean;
 };
 
@@ -390,7 +391,7 @@ export function TheaterExplorer() {
           {visibleShows.length ? (
             visibleShows.map((show, index) => (
               <article
-                className={`show-card ${show.featured && index < 2 ? "featured" : ""}`}
+                className={`show-card ${show.instagramPoster && !show.image ? "social-poster" : show.featured && index < 2 ? "featured" : ""}`}
                 key={show.id}
               >
                 <div className="poster">
@@ -402,6 +403,15 @@ export function TheaterExplorer() {
                       <img className="poster-backdrop" src={show.image} alt="" aria-hidden="true" />
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img className="poster-art" src={show.image} alt={`${show.title} promotional artwork`} />
+                    </>
+                  ) : show.instagramPoster ? (
+                    <>
+                      <iframe
+                        title={`${show.theater}: ${show.title} poster`}
+                        loading="lazy"
+                        src={`https://www.instagram.com/p/${encodeURIComponent(show.instagramPoster)}/embed/`}
+                      />
+                      <a href={show.sourceUrl} target="_blank" rel="noreferrer">View poster on Instagram</a>
                     </>
                   ) : (
                     <div className="poster-placeholder" aria-label={`${show.title} poster placeholder`}>

@@ -650,7 +650,28 @@
       ]
     },
     {
+      "id": "golden-west-six-2027",
+      "title": "SIX The Musical",
+      "theater": "Golden West High School Drama",
+      "city": "Visalia",
+      "distance": 4,
+      "run": "January 29–30, 2027",
+      "next": "Fri, Jan 29 · 7:30 PM",
+      "performanceCount": "3 performances",
+      "description": "Golden West performs at Rotary Theater, 330 S. Dollner St., Visalia. Friday at 7:30 PM and Saturday at 2 and 7:30 PM.",
+      "status": "soon",
+      "sourceUrl": "https://goldenwesthsperformingarts.ludus.com/show_location.php?show_id=200553692",
+      "detailsUrl": "https://goldenwesthsperformingarts.ludus.com/index.php",
+      "organizationId": "golden-west-high",
+      "aiManaged": false,
+      "verifiedDate": "2027-01-02",
+      "evidence": [
+        "Golden West Performing Arts’ Ludus box office lists all three showtimes and its venue page confirms Rotary Theater."
+      ]
+    },
+    {
       "id": "redwood-little-shop-2027",
+      "instagramPoster": "Df8lNJYRwL3",
       "title": "Little Shop of Horrors",
       "theater": "Redwood High School Theatre",
       "city": "Visalia",
@@ -698,7 +719,7 @@
       "distance": 5,
       "status": "soon",
       "sourceUrl": "https://eldiamante.vusd.org/calendar?cal_date=2027-01-01",
-      "detailsUrl": "https://eldiamante.vusd.org/calendar?cal_date=2027-01-01",
+      "detailsUrl": "https://edhstheater.ludus.com/index.php",
       "organizationId": "el-diamante-high",
       "verifiedDate": "2026-12-30",
       "evidence": [
@@ -1641,7 +1662,7 @@
     },
     {
       "name": "Golden West High School",
-      "note": "December 18: Golden West’s production of The Nutcracker ended December 17 at Rotary Theater.",
+      "note": "January 2: Golden West’s Ludus box office lists three performances of SIX at Rotary Theater, January 29–30.",
       "waiting": false
     },
     {

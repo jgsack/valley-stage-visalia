@@ -3,7 +3,7 @@
   "center": "Visalia, CA 93291",
   "cadence": "daily",
   "publishPolicy": "Publish only when an official source or corroborating ticket page supports the listing.",
-  "socialDiscoveryPolicy": "Review recent posts from every configured official social account on each daily run. For organizations without a configured account, search by organization name for recent Facebook and Instagram posts, then verify that the account is official. Search results are discovery leads only; publish only after opening a permanent post from the official account and verifying its text or artwork.",
+  "socialDiscoveryPolicy": "Review recent posts from every configured official social account on each daily run in the browser. For each missing platform, search by organization name for recent Facebook and Instagram posts, then verify that the account is official. Search results are discovery leads only; publish only after opening a permanent post from the official account and verifying its text or artwork.",
   "sources": [
     {
       "id": "visalia-fox",
@@ -22,6 +22,9 @@
         {"platform":"instagram","handle":"@visaliafox","url":"https://www.instagram.com/visaliafox/"}
       ],
       "socialDiscoveryTerms": ["theater", "theatre", "ballet", "auditions", "An Irish Christmas", "Swan Lake"],
+      "browserReviewUrls": [
+        "https://www.etix.com/ticket/p/36747115/swan-lake-visalia-visalia-fox-theatre"
+      ],
       "secondaryHosts": ["www.etix.com", "www.kerryirishproductions.com", "internationalballetstars.com"],
       "scope": "Include verified theatrical productions and staged dance; exclude films, stand-up, ordinary music/tribute/symphony concerts and medium shows."
     },
@@ -59,7 +62,8 @@
         "open call"
       ],
       "secondaryHosts": [
-        "onthestage.tickets"
+        "onthestage.tickets",
+        "www.onthestage.tickets"
       ]
     },
     {
@@ -94,6 +98,7 @@
         "callback",
         "open call"
       ],
+      "theaterAliases": ["Encore Theatre Company · Stages Musical"],
       "secondaryHosts": [
         "app.arts-people.com"
       ]
@@ -105,11 +110,20 @@
       "distanceMiles": 17,
       "status": "active",
       "officialUrls": [
+        "https://www.lindsaycommunitytheater.com/theater-season/lct-high-school",
         "https://www.lindsaycommunitytheater.com/",
         "https://www.lindsaycommunitytheater.com/theater-season",
         "https://www.lindsaycommunitytheater.com/theater-season/childrens-theater"
       ],
-      "secondaryHosts": []
+      "browserReviewUrls": [
+        "https://www.zeffy.com/en-US/ticketing/lightning-thief-the-percy-jackson-musical",
+        "https://www.zeffy.com/en-US/ticketing/we-are-the-tigers-2",
+        "https://www.zeffy.com/en-US/ticketing/aladdin-dual-language-edition"
+      ],
+      "officialSocialAccounts": [
+        {"platform":"instagram","handle":"@lindsaycommunitytheater","url":"https://www.instagram.com/lindsaycommunitytheater/"}
+      ],
+      "secondaryHosts": ["www.zeffy.com"]
     },
     {
       "id": "porterville-barn",
@@ -118,12 +132,16 @@
       "distanceMiles": 31,
       "status": "active",
       "officialUrls": [
+        "https://portervillebarntheater.com/product-category/events/",
         "https://portervillebarntheater.com/",
         "https://portervillebarntheater.com/2026-season/",
         "https://portervillebarntheater.com/product-category/events/77th-season-2026/",
         "https://portervillebarntheater.com/barnwiki/plays-by-season/",
         "https://portervillebarntheater.com/barnwiki/the-philadelphia-story-2026/",
         "https://portervillebarntheater.com/barnwiki/ride-the-cyclone-2026/"
+      ],
+      "officialSocialAccounts": [
+        {"platform":"instagram","handle":"@barntheaterporterville","url":"https://www.instagram.com/barntheaterporterville/"}
       ],
       "secondaryHosts": []
     },
@@ -141,6 +159,10 @@
         "https://ci.ovationtix.com/36374/production/1264343",
         "https://ci.ovationtix.com/36374/production/1264344",
         "https://ci.ovationtix.com/36374/production/1264345"
+      ],
+      "officialSocialAccounts": [
+        {"platform":"instagram","handle":"@reedleyrivercitytheatre","url":"https://www.instagram.com/reedleyrivercitytheatre/"},
+        {"platform":"facebook","handle":"@ReedleysRiverCityTheatreCompany","url":"https://www.facebook.com/ReedleysRiverCityTheatreCompany/"}
       ],
       "secondaryHosts": [
         "ci.ovationtix.com",
@@ -161,6 +183,7 @@
         "https://www.selmaartscenter.com/audition"
       ],
       "officialSocialAccounts": [
+        {"platform":"instagram","handle":"@selmaartscenter","url":"https://www.instagram.com/selmaartscenter/"},
         {
           "platform": "facebook",
           "handle": "@SelmaArtsCenter",
@@ -180,9 +203,12 @@
       "status": "active",
       "officialUrls": [
         "https://www.cos.edu/en-us/academics/fine-arts/cos-performances",
-        "https://www.facebook.com/COSmusicdancetheatre/",
-        "https://www.facebook.com/COSmusicdancetheatre/posts/pfbid0Mxn6KKD776WyEQSVvCuaX1hCxowNMnYngH29yD59hPaDDreP1P19UdZCrqdDj9cLl",
         "https://app.arts-people.com/index.php?ticketing=cosfd"
+      ],
+      "theaterAliases": ["College of the Sequoias Theatre"],
+      "officialSocialAccounts": [
+        {"platform":"instagram","handle":"@cos.theatre","url":"https://www.instagram.com/cos.theatre/"},
+        {"platform":"facebook","handle":"@COSmusicdancetheatre","url":"https://www.facebook.com/COSmusicdancetheatre/"}
       ],
       "secondaryHosts": [
         "facebook.com",
@@ -196,6 +222,7 @@
       "distanceMiles": 46,
       "status": "active",
       "officialUrls": [
+        "https://rogerrockas.com/shows/categories/roger-rockas/",
         "https://rogerrockas.com/",
         "https://www.gcplayers.com/see-a-show",
         "https://www.gcplayers.com/seasonlineup27",
@@ -204,9 +231,12 @@
         "https://gcplayers.simpletix.com/"
       ],
       "officialSocialAccounts": [
+        {"platform":"instagram","handle":"@rogerrockasfresno","url":"https://www.instagram.com/rogerrockasfresno/"},
+        {"platform":"facebook","handle":"@rogerrockas","url":"https://www.facebook.com/rogerrockas/"},
         { "platform": "facebook", "handle": "@Good.Company.Players", "url": "https://www.facebook.com/Good.Company.Players/" },
         { "platform": "instagram", "handle": "@goodcompanyplayers", "url": "https://www.instagram.com/goodcompanyplayers/" }
       ],
+      "theaterAliases": ["Good Company Players · Roger Rocka's","Good Company Players · 2nd Space Theatre"],
       "secondaryHosts": [
         "tickets.gcplayers.com",
         "gcplayers.simpletix.com",
@@ -251,6 +281,7 @@
       "distanceMiles": 48,
       "status": "active",
       "officialUrls": [
+        "https://app.arts-people.com/index.php?ticketing=fres",
         "https://cah.fresnostate.edu/theatrearts/performances/current-season.html",
         "https://cah.fresnostate.edu/theatrearts/performances/young-audiences.html",
         "https://cah.fresnostate.edu/theatrearts/students/auditions.html"
@@ -301,6 +332,9 @@
         "https://mtwhitney.vusd.org/",
         "https://www.vusd.org/departments/student-services/vapa/calendar"
       ],
+      "officialSocialAccounts": [
+        {"platform":"instagram","handle":"@mt.whitney.drama","url":"https://www.instagram.com/mt.whitney.drama/"}
+      ],
       "secondaryHosts": []
     },
     {
@@ -310,8 +344,13 @@
       "distanceMiles": 4,
       "status": "active",
       "officialUrls": [
+        "https://goldenwesthsperformingarts.ludus.com/index.php",
         "https://goldenwest.vusd.org/",
         "https://www.vusd.org/departments/student-services/vapa/calendar"
+      ],
+      "officialSocialAccounts": [
+        {"platform":"instagram","handle":"@gwhs_drama","url":"https://www.instagram.com/gwhs_drama/"},
+        {"platform":"facebook","handle":"@GoldenWestPerformingArts","url":"https://www.facebook.com/GoldenWestPerformingArts/"}
       ],
       "secondaryHosts": []
     },
@@ -320,10 +359,16 @@
       "name": "El Diamante High School Drama",
       "city": "Visalia",
       "distanceMiles": 5,
-      "status": "watching",
+      "status": "active",
       "officialUrls": [
+        "https://edhstheater.ludus.com/index.php",
+        "https://sites.google.com/vusd.us/edhsdrama",
         "https://eldiamante.vusd.org/",
         "https://www.vusd.org/departments/student-services/vapa/calendar"
+      ],
+      "officialSocialAccounts": [
+        {"platform":"instagram","handle":"@edhsdrama","url":"https://www.instagram.com/edhsdrama/"},
+        {"platform":"facebook","handle":"El Diamante High School Drama","url":"https://www.facebook.com/p/El-Diamante-High-School-Drama-100089281329059/"}
       ],
       "secondaryHosts": []
     },
@@ -341,6 +386,10 @@
         "https://app.arts-people.com/?show=387307",
         "https://app.arts-people.com/?show=387308"
       ],
+      "officialSocialAccounts": [
+        {"platform":"instagram","handle":"@hanfordkingsplayers","url":"https://www.instagram.com/hanfordkingsplayers/"},
+        {"platform":"facebook","handle":"@kingsplayers","url":"https://www.facebook.com/kingsplayers/"}
+      ],
       "secondaryHosts": [
         "app.arts-people.com"
       ]
@@ -352,10 +401,15 @@
       "distanceMiles": 7,
       "status": "active",
       "officialUrls": [
+        "https://tcoessc.ludus.com/",
         "https://www.tcoe.org/TheatreCo",
         "https://www.tcoe.org/TheatreCo/callboard",
         "https://www.tcoe.org/TheatreCo/tickets",
         "https://tcoessc.ludus.com/show_page.php?show_id=200546498"
+      ],
+      "officialSocialAccounts": [
+        {"platform":"instagram","handle":"@tularecoe","url":"https://www.instagram.com/tularecoe/"},
+        {"platform":"facebook","handle":"@tularecountyofficeofeducation","url":"https://www.facebook.com/tularecountyofficeofeducation/"}
       ],
       "secondaryHosts": ["tcoessc.ludus.com"]
     },
@@ -366,6 +420,7 @@
       "distanceMiles": 47,
       "status": "active",
       "officialUrls": [
+        "https://app.arts-people.com/index.php?ticketing=cscct",
         "https://www.centerstageclovis.com/",
         "https://www.centerstageclovis.com/current-season",
         "https://www.centerstageclovis.com/bandstand",
@@ -392,6 +447,7 @@
       "distanceMiles": 40,
       "status": "active",
       "officialUrls": [
+        "https://www.cmtworks.org/tickets",
         "https://www.cmtworks.org/",
         "https://www.cmtworks.org/2020-season",
         "https://www.cmtworks.org/auditions",
@@ -400,7 +456,10 @@
         "https://tickets.cmtworks.com/include/widgets/events/performancelist.asp?action=perf&page=1"
       ],
       "socialDiscoveryTerms": ["audition", "auditions", "casting", "season", "show", "Matilda"],
-      "officialSocialAccounts": [{"platform":"facebook","handle":"@CMTworks","url":"https://www.facebook.com/pg/CMTworks/"}],
+      "officialSocialAccounts": [
+        {"platform":"instagram","handle":"@cmtfresno","url":"https://www.instagram.com/cmtfresno/"},
+        {"platform":"facebook","handle":"@CMTworks","url":"https://www.facebook.com/CMTworks/"}
+      ],
       "secondaryHosts": ["tickets.cmtworks.com"]
     }
   ],

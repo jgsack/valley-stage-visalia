@@ -21,7 +21,7 @@ For each organization, agents check sources in this order:
 
 ### Required official-social discovery
 
-For accounts marked `browserReview: true`, the daily scout must open the public profile in the browser even if search reports it inaccessible. Inspect recent posts and reels, including pinned announcements, and open the permanent post to read both caption and poster. Recheck current listing links and the official ticket page in the browser when direct requests fail. For Redwood, check @redwoodtheater and Redwood Rangers Drama on Ludus. The GitHub report queues these checks; it does not perform browser review. Record what the browser actually showed or the access gap. Never bypass login or scrape social markup.
+Run `node scripts/monitor-sources.mjs --browser-review` on every refresh. For every mapped account, the daily scout must open the public profile in the browser even if search reports it inaccessible. Inspect recent posts and reels, including pinned announcements, and open the permanent post to read both caption and poster. Recheck current listing links and the official ticket page in the browser when direct requests fail. Follow profile ticket links and check permanent box offices even without active listings. Search each missing platform independently. The GitHub report queues these checks; it does not perform browser review. Record what the browser actually showed or the access gap. Never bypass login or scrape social markup.
 
 An unchanged theater website does not mean that nothing was announced. On every daily run, agents must review recent posts from every account in an organization's `officialSocialAccounts` list, using supported browser access, public search indexes, official embeds, or authorized APIs. If no official account has been mapped, agents must search by organization name for recent Facebook and Instagram posts and verify that the account belongs to the organization before trusting it. Use the organization's `socialDiscoveryTerms` to search for auditions, casting calls, new productions, added performances, cancellations, and poster announcements.
 
@@ -42,6 +42,8 @@ Search snippets and thumbnails are leads only. Before publishing, open a permane
 Low-confidence items remain unpublished. Agents retry alternate official sources and re-evaluate them later; routine publication does not depend on a human review queue.
 
 ## Automated poster and image selection
+
+Retry every `posterTasks` item daily, including auditions and unchanged listings. Follow the scout poster discovery ladder, matching artwork to organization, production and dates. For verified public Instagram posters with a working official embed, store the post shortcode as `instagramPoster` and retain the permalink in `sourceUrl`. Never substitute a different production’s artwork. Record blocked attempts and retry.
 
 Images are acquired from the production’s official web presence without asking the theater to upload anything.
 

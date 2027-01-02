@@ -320,6 +320,17 @@ export function buildSocialDiscoveryTasks(monitor, checkedAt, shows = []) {
     const terms = [...new Set(source.socialDiscoveryTerms ?? DEFAULT_SOCIAL_DISCOVERY_TERMS)];
     const termExpression = terms.map(quotedSearchValue).join(" OR ");
 
+    const names = [source.name, ...(source.theaterAliases ?? [])];
+    const listings = shows.filter(show => show.organizationId
+      ? show.organizationId === source.id
+      : names.includes(show.theater));
+    const shared = [...new Set([
+      ...(source.officialUrls ?? []), ...(source.browserReviewUrls ?? []),
+      ...listings.flatMap(show => [show.sourceUrl, show.detailsUrl]),
+    ].filter(url => /^https?:\/\//i.test(url)))];
+    const missingPlatforms = ["facebook", "instagram"].filter(platform =>
+      !accounts.some(account => account.platform === platform));
+
     if (accounts.length === 0) {
       return [
         {
@@ -329,6 +340,7 @@ export function buildSocialDiscoveryTasks(monitor, checkedAt, shows = []) {
           platform: "social search",
           handle: null,
           accountUrl: null,
+          reviewUrls: shared,
           checkedAt,
           searchQueries: [
             `${quotedSearchValue(source.name)} (${termExpression}) (site:facebook.com OR site:instagram.com)`,
@@ -338,19 +350,14 @@ export function buildSocialDiscoveryTasks(monitor, checkedAt, shows = []) {
       ];
     }
 
-    return accounts.map((account) => {
+    return accounts.map((account, index) => {
       const accountUrl = new URL(account.url);
       const accountPath = accountUrl.pathname.replace(/^\/+|\/+$/g, "");
       const siteTarget = accountPath
         ? `site:${accountUrl.hostname}/${accountPath}`
         : `site:${accountUrl.hostname}`;
       // Keep direct links available even when a search engine can't index the post.
-      const reviewUrls = account.browserReview ? [...new Set([
-        account.url,
-        ...shows.filter(show => show.organizationId === source.id)
-          .flatMap(show => [show.sourceUrl, show.detailsUrl])
-          .filter(url => url?.startsWith(account.url) || source.officialUrls?.includes(url)),
-      ])] : [];
+      const reviewUrls = [...new Set([account.url, ...(index === 0 ? shared : [])])];
       return {
         organization: source.name,
         organizationId: source.id,
@@ -367,10 +374,18 @@ export function buildSocialDiscoveryTasks(monitor, checkedAt, shows = []) {
             `site:instagram.com/reel/ "${accountPath}" (${termExpression})`,
           ] : []),
           `${quotedSearchValue(source.name)} (${termExpression})`,
+          ...(index ? [] : missingPlatforms.map(platform =>
+            `site:${platform}.com ${quotedSearchValue(source.name)} ${source.city ?? ""}`.trim())),
         ],
       };
     });
   });
+}
+
+export function buildPosterTasks(shows) {
+  return shows.filter(show => !show.image && !show.instagramPoster)
+    .map(({ id, title, theater, status, sourceUrl, detailsUrl }) =>
+      ({ id, title, theater, status, sourceUrl, detailsUrl }));
 }
 
 function makeMarkdown(report) {
@@ -396,6 +411,11 @@ function makeMarkdown(report) {
       if (change.finalUrl && change.finalUrl !== change.url) lines.push(`  - Final URL: ${change.finalUrl}`);
     }
     lines.push("", "These signals are leads, not publishable facts. Verify them against the official page before changing listings.", "");
+  }
+  if (report.posterTasks.length) {
+    lines.push("## Missing posters — retry official pages, tickets and social attachments daily", "");
+    for (const show of report.posterTasks) lines.push(`- ${show.theater}: ${show.title} (${show.status}) — ${show.id}`);
+    lines.push("");
   }
   if (report.socialDiscoveryTasks.length > 0) {
     lines.push("## Required official-social discovery", "");
@@ -484,6 +504,7 @@ export async function runMonitor(options) {
     },
     changes,
     socialDiscoveryTasks,
+    posterTasks: buildPosterTasks(snapshot.shows),
   };
 
   writeJson(resolve(options.state), { version: STATE_VERSION, checkedAt, sources: nextSources });
@@ -499,6 +520,15 @@ export async function runMonitor(options) {
 }
 
 async function main() {
+  if (process.argv.includes("--browser-review")) {
+    const monitor = JSON.parse(readFileSync("data/monitoring-sources.json", "utf8"));
+    const { shows } = JSON.parse(readFileSync("data/pilot-snapshot.json", "utf8"));
+    console.log(JSON.stringify({
+      socialDiscoveryTasks: buildSocialDiscoveryTasks(monitor, new Date().toISOString(), shows),
+      posterTasks: buildPosterTasks(shows),
+    }, null, 2));
+    return;
+  }
   const options = parseArgs(process.argv.slice(2));
   const report = await runMonitor(options);
   console.log(

@@ -30,6 +30,13 @@ for (const show of snapshot.shows) {
   assert.ok(show.distance <= snapshot.center.radiusMiles, `outside radius: ${show.id}`);
   assert.match(show.sourceUrl, /^https:\/\//, `missing official source: ${show.id}`);
   assert.match(show.detailsUrl, /^https:\/\//, `missing official details: ${show.id}`);
+  if (show.instagramPoster) {
+    assert.match(show.instagramPoster, /^[A-Za-z0-9_-]+$/);
+    const post = new URL(show.sourceUrl);
+    assert.ok(["www.instagram.com", "instagram.com"].includes(post.hostname) &&
+      post.pathname.replace(/\/$/, "").endsWith("/p/" + show.instagramPoster),
+      `poster does not match Instagram source: ${show.id}`);
+  }
   if (show.image?.startsWith("/")) {
     assert.ok(existsSync(resolve("public", show.image.slice(1))), `missing poster: ${show.image}`);
   }

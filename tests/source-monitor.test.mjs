@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 
 import {
+  buildPosterTasks,
   buildSocialDiscoveryTasks,
   canonicalizeHtml,
   classifyChange,
@@ -18,10 +19,36 @@ test("Redwood queues Instagram, reels, active posts and box office even with no 
     { organizationId: "other", sourceUrl: post + "other" },
   ]).filter(task => task.organizationId === "redwood-high");
   const ig = tasks.find(task => task.platform === "instagram");
-  assert.deepEqual(ig.reviewUrls, ["https://www.instagram.com/redwoodtheater/", post, tickets]);
+  for (const url of ["https://www.instagram.com/redwoodtheater/", post, tickets]) assert.ok(ig.reviewUrls.includes(url));
+  assert.ok(!ig.reviewUrls.includes(post + "other"));
   assert.ok(ig.searchQueries.some(query => query.includes("/reel/") && query.includes("redwoodtheater")));
   assert.ok(tasks.some(task => task.handle === "@redwood.rangerdrama"));
   assert.ok(tasks.every(task => task.discoveryMode === "account-review"));
+});
+
+test("every organization queues profiles, missing platforms, and ticket links without a changed feed", () => {
+  const monitor = JSON.parse(readFileSync(new URL("../data/monitoring-sources.json", import.meta.url)));
+  const tasks = buildSocialDiscoveryTasks(monitor, "2027-01-02", [
+    { theater: "College of the Sequoias Theatre", detailsUrl: "https://example.org/tickets" },
+  ]);
+  for (const source of monitor.sources) {
+    const group = tasks.filter(task => task.organizationId === source.id);
+    const urls = group.flatMap(task => task.reviewUrls);
+    for (const account of source.officialSocialAccounts ?? []) assert.ok(urls.includes(account.url));
+    for (const url of source.officialUrls) assert.ok(urls.includes(url), url);
+    for (const platform of ["instagram", "facebook"]) {
+      assert.ok(group.some(task => task.platform === platform ||
+        task.searchQueries.some(q => q.includes("site:" + platform + ".com"))), source.id);
+    }
+  }
+  assert.ok(tasks.some(t => t.organizationId === "cos" && t.reviewUrls.includes("https://example.org/tickets")));
+});
+
+test("retry posters for all uncovered shows and auditions on every check", () => {
+  const shows = [{id:"a",status:"auditions"}, {id:"b",status:"soon"}, {id:"c",image:"/posters/c.jpg"}];
+  assert.deepEqual(buildPosterTasks(shows).map(s => s.id), ["a","b"]);
+  shows[1].instagramPoster = "example";
+  assert.deepEqual(buildPosterTasks(shows).map(s => s.id), ["a"]);
 });
 
 test("official social accounts create mandatory daily discovery tasks", () => {
