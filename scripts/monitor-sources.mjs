@@ -314,7 +314,7 @@ function quotedSearchValue(value) {
   return `"${String(value).replaceAll('"', "").trim()}"`;
 }
 
-export function buildSocialDiscoveryTasks(monitor, checkedAt) {
+export function buildSocialDiscoveryTasks(monitor, checkedAt, shows = []) {
   return monitor.sources.flatMap((source) => {
     const accounts = source.officialSocialAccounts ?? [];
     const terms = [...new Set(source.socialDiscoveryTerms ?? DEFAULT_SOCIAL_DISCOVERY_TERMS)];
@@ -344,6 +344,13 @@ export function buildSocialDiscoveryTasks(monitor, checkedAt) {
       const siteTarget = accountPath
         ? `site:${accountUrl.hostname}/${accountPath}`
         : `site:${accountUrl.hostname}`;
+      // Keep direct links available even when a search engine can't index the post.
+      const reviewUrls = account.browserReview ? [...new Set([
+        account.url,
+        ...shows.filter(show => show.organizationId === source.id)
+          .flatMap(show => [show.sourceUrl, show.detailsUrl])
+          .filter(url => url?.startsWith(account.url) || source.officialUrls?.includes(url)),
+      ])] : [];
       return {
         organization: source.name,
         organizationId: source.id,
@@ -351,9 +358,14 @@ export function buildSocialDiscoveryTasks(monitor, checkedAt) {
         discoveryMode: "account-review",
         handle: account.handle ?? null,
         accountUrl: account.url,
+        reviewUrls,
         checkedAt,
         searchQueries: [
           `${siteTarget} (${termExpression})`,
+          ...(account.platform === "instagram" ? [
+            `site:instagram.com/p/ "${accountPath}" (${termExpression})`,
+            `site:instagram.com/reel/ "${accountPath}" (${termExpression})`,
+          ] : []),
           `${quotedSearchValue(source.name)} (${termExpression})`,
         ],
       };
@@ -395,6 +407,10 @@ function makeMarkdown(report) {
       const identity = task.handle ? `${task.platform} ${task.handle}` : task.platform;
       const target = task.accountUrl ? `[${identity}](${task.accountUrl})` : identity;
       lines.push(`- **${task.organization}** — ${target}`);
+      if (task.reviewUrls?.length) {
+        lines.push("  - Browser review required: check recent posts, reels, captions and posters, even if search returns nothing. Record access failures.");
+        for (const url of task.reviewUrls) lines.push(`  - Open: ${url}`);
+      }
       for (const query of task.searchQueries) lines.push(`  - Search: \`${query}\``);
     }
     lines.push("");
@@ -407,7 +423,8 @@ export async function runMonitor(options) {
   const monitor = JSON.parse(readFileSync(monitorPath, "utf8"));
   const previousState = loadState(resolve(options.state));
   const checkedAt = new Date().toISOString();
-  const socialDiscoveryTasks = buildSocialDiscoveryTasks(monitor, checkedAt);
+  const snapshot = JSON.parse(readFileSync(resolve("data/pilot-snapshot.json"), "utf8"));
+  const socialDiscoveryTasks = buildSocialDiscoveryTasks(monitor, checkedAt, snapshot.shows);
   const feeds = monitor.sources.flatMap((source) =>
     source.officialUrls.map((url) => ({ organizationId: source.id, organization: source.name, url })),
   );

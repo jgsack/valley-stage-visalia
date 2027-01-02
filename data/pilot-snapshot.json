@@ -650,6 +650,27 @@
       ]
     },
     {
+      "id": "redwood-little-shop-2027",
+      "title": "Little Shop of Horrors",
+      "theater": "Redwood High School Theatre",
+      "city": "Visalia",
+      "distance": 1,
+      "run": "February 18–20, 2027",
+      "next": "Thu, Feb 18 · 7:00 PM",
+      "performanceCount": "4 performances",
+      "description": "Redwood Theatre at L.J. Williams Theater. February 18, 19 and 20 at 7 PM, plus a February 20 matinee at 2 PM. ASL/HOH services at every show. Students $10, general admission $15, preferred seating $20.",
+      "status": "soon",
+      "sourceUrl": "https://www.instagram.com/redwoodtheater/p/Df8lNJYRwL3/",
+      "detailsUrl": "https://redwoodrangersdrama.ludus.com/index.php",
+      "organizationId": "redwood-high",
+      "aiManaged": false,
+      "verifiedDate": "2027-01-02",
+      "evidence": [
+        "Redwood Theatre’s November 19 poster and caption agree on all four public performances. The poster supplies prices, accessibility and the Ludus address.",
+        "https://www.instagram.com/redwoodtheater/reel/DhpNUGetggc/ reconfirms the February production. The venue-only MTI entry for February 11–13 is not Redwood’s advertised public schedule."
+      ]
+    },
+    {
       "id": "redwood-drama-one-acts-2027",
       "title": "Drama One Acts",
       "theater": "Redwood High School Theatre",
@@ -1610,7 +1631,7 @@
     },
     {
       "name": "Redwood High School",
-      "note": "December 8: direct school and district calendar requests returned HTTP403. A readable homepage supplies no new theater dates; future-calendar alternatives remain inaccessible. Retained previously verified Drama One Acts May 26–28, 2027, without claiming reconfirmation today. Its all-day entries supply no curtain times or venue.",
+      "note": "January 2: Redwood’s poster and caption confirm Little Shop of Horrors on February 18–20 at L.J. Williams Theater. The school box office had no tickets listed when checked.",
       "waiting": false
     },
     {

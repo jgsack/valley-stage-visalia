@@ -266,12 +266,27 @@
       "name": "Redwood High School Theatre",
       "city": "Visalia",
       "distanceMiles": 1,
-      "status": "watching",
+      "status": "active",
       "officialUrls": [
         "https://redwood.vusd.org/",
+        "https://redwoodrangersdrama.ludus.com/index.php",
         "https://www.vusd.org/departments/student-services/vapa/calendar",
         "https://www.vusd.org/departments/business-services/business-functions/facilities/construction-projects/vusd-invests/lj-williams-theater"
       ],
+      "officialSocialAccounts": [
+        {
+          "platform": "instagram",
+          "handle": "@redwoodtheater",
+          "url": "https://www.instagram.com/redwoodtheater/",
+          "browserReview": true
+        },
+        {
+          "platform": "facebook",
+          "handle": "@redwood.rangerdrama",
+          "url": "https://www.facebook.com/redwood.rangerdrama/"
+        }
+      ],
+      "socialDiscoveryTerms": ["musical", "play", "auditions", "casting", "tickets", "matinee", "LJ Williams", "postponed", "cancelled"],
       "secondaryHosts": [
         "redwoodgigantea.com"
       ]

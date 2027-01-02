@@ -21,6 +21,8 @@ For each organization, agents check sources in this order:
 
 ### Required official-social discovery
 
+For accounts marked `browserReview: true`, the daily scout must open the public profile in the browser even if search reports it inaccessible. Inspect recent posts and reels, including pinned announcements, and open the permanent post to read both caption and poster. Recheck current listing links and the official ticket page in the browser when direct requests fail. For Redwood, check @redwoodtheater and Redwood Rangers Drama on Ludus. The GitHub report queues these checks; it does not perform browser review. Record what the browser actually showed or the access gap. Never bypass login or scrape social markup.
+
 An unchanged theater website does not mean that nothing was announced. On every daily run, agents must review recent posts from every account in an organization's `officialSocialAccounts` list, using supported browser access, public search indexes, official embeds, or authorized APIs. If no official account has been mapped, agents must search by organization name for recent Facebook and Instagram posts and verify that the account belongs to the organization before trusting it. Use the organization's `socialDiscoveryTerms` to search for auditions, casting calls, new productions, added performances, cancellations, and poster announcements.
 
 Search snippets and thumbnails are leads only. Before publishing, open a permanent post from the configured official account and verify the relevant text or clearly legible artwork. Store that permanent post URL as evidence. If an account cannot be reached, record the access failure and retry it on the next run; do not silently treat the social check as having found no announcements.

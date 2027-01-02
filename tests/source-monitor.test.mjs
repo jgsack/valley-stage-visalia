@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 
 import {
@@ -7,6 +8,21 @@ import {
   classifyChange,
   fingerprintContent,
 } from "../scripts/monitor-sources.mjs";
+
+test("Redwood queues Instagram, reels, active posts and box office even with no website changes", () => {
+  const monitor = JSON.parse(readFileSync(new URL("../data/monitoring-sources.json", import.meta.url)));
+  const post = "https://www.instagram.com/redwoodtheater/p/example/";
+  const tickets = "https://redwoodrangersdrama.ludus.com/index.php";
+  const tasks = buildSocialDiscoveryTasks(monitor, "2027-01-02", [
+    { organizationId: "redwood-high", sourceUrl: post, detailsUrl: tickets },
+    { organizationId: "other", sourceUrl: post + "other" },
+  ]).filter(task => task.organizationId === "redwood-high");
+  const ig = tasks.find(task => task.platform === "instagram");
+  assert.deepEqual(ig.reviewUrls, ["https://www.instagram.com/redwoodtheater/", post, tickets]);
+  assert.ok(ig.searchQueries.some(query => query.includes("/reel/") && query.includes("redwoodtheater")));
+  assert.ok(tasks.some(task => task.handle === "@redwood.rangerdrama"));
+  assert.ok(tasks.every(task => task.discoveryMode === "account-review"));
+});
 
 test("official social accounts create mandatory daily discovery tasks", () => {
   const tasks = buildSocialDiscoveryTasks(

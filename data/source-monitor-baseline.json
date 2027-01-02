@@ -785,6 +785,14 @@
       "signalCount": 17,
       "eventCount": 0
     },
+    "https://redwoodrangersdrama.ludus.com/index.php": {
+      "status": "failed",
+      "checkedAt": "2027-01-02T15:41:30.188Z",
+      "finalUrl": "https://redwoodrangersdrama.ludus.com/index.php",
+      "httpStatus": 403,
+      "error": "HTTP 403",
+      "consecutiveFailures": 1
+    },
     "https://redwood.vusd.org/": {
       "status": "ok",
       "checkedAt": "2026-10-13T13:34:41.512Z",
